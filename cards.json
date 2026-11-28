@@ -1,0 +1,2193 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "codes",
+    "repo_name": "codes",
+    "title": "Geometric Codes & Proportions",
+    "base_url": "https://geometor.github.io/codes",
+    "github_url": "https://github.com/geometor/codes",
+    "emblem": "https://geometor.github.io/codes/_static/medallion.svg"
+  },
+  "cards": {
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/codes/bibliography.html",
+      "description": "Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-euclidheath1908",
+        "euclidheath1908",
+        "cite-byrne1847",
+        "byrne1847",
+        "cite-rougeux2018",
+        "rougeux2018",
+        "cite-hilbert1899",
+        "hilbert1899",
+        "cite-lemoine1902",
+        "lemoine1902",
+        "cite-hoenen1954",
+        "hoenen1954",
+        "cite-schwabhauser1983",
+        "schwabhauser1983",
+        "cite-chougaozhang1994",
+        "chougaozhang1994",
+        "cite-kimberling1998",
+        "kimberling1998",
+        "cite-wildberger2005",
+        "wildberger2005",
+        "cite-dorstfontijnemann2007",
+        "dorstfontijnemann2007",
+        "cite-avigaddeanmumma2009",
+        "avigaddeanmumma2009",
+        "cite-yechougao2011",
+        "yechougao2011",
+        "cite-richtergebert2011",
+        "richtergebert2011",
+        "cite-boutry2019",
+        "boutry2019",
+        "cite-gunn2020",
+        "gunn2020",
+        "cite-mathlib2020",
+        "mathlib2020",
+        "cite-murphy2024",
+        "murphy2024",
+        "cite-trinh2024",
+        "trinh2024",
+        "cite-sicca2024",
+        "sicca2024"
+      ]
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "article",
+      "title": "Principle Catalog",
+      "url": "https://geometor.github.io/codes/catalog/",
+      "description": "667 candidate principles (107 realized in two or more systems), discovered from 1425 declarations mined from the base systems. Search by text, filter by family or system; principles with an exact witness link to their entry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/aa_similarity.svg",
+      "image_alt": "aa_similarity",
+      "labels": [
+        "catalog-index"
+      ]
+    },
+    "catalog/witnesses/aa_similarity/index": {
+      "id": "catalog/witnesses/aa_similarity/index",
+      "docname": "catalog/witnesses/aa_similarity/index",
+      "type": "article",
+      "title": "aa_similarity",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/aa_similarity/",
+      "description": "aa similarity · kind: theorem · family: similarity · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/aa_similarity.svg",
+      "image_alt": "aa_similarity",
+      "labels": [
+        "aa_similarity"
+      ]
+    },
+    "catalog/witnesses/angle_bisector/index": {
+      "id": "catalog/witnesses/angle_bisector/index",
+      "docname": "catalog/witnesses/angle_bisector/index",
+      "type": "article",
+      "title": "angle_bisector",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/angle_bisector/",
+      "description": "angle bisector · kind: construction · family: congruence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/angle_bisector.svg",
+      "image_alt": "angle_bisector",
+      "labels": [
+        "angle_bisector"
+      ]
+    },
+    "catalog/witnesses/asa_aas_congruence/index": {
+      "id": "catalog/witnesses/asa_aas_congruence/index",
+      "docname": "catalog/witnesses/asa_aas_congruence/index",
+      "type": "article",
+      "title": "asa_aas_congruence",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/asa_aas_congruence/",
+      "description": "asa aas congruence · kind: theorem · family: congruence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/asa_aas_congruence.svg",
+      "image_alt": "asa_aas_congruence",
+      "labels": [
+        "asa_aas_congruence"
+      ]
+    },
+    "catalog/witnesses/betweenness_symmetry/index": {
+      "id": "catalog/witnesses/betweenness_symmetry/index",
+      "docname": "catalog/witnesses/betweenness_symmetry/index",
+      "type": "article",
+      "title": "betweenness_symmetry",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/betweenness_symmetry/",
+      "description": "betweenness symmetry · kind: axiom · family: order · verification: gap",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "betweenness_symmetry",
+      "labels": [
+        "betweenness_symmetry"
+      ]
+    },
+    "catalog/witnesses/betweenness_transitivity/index": {
+      "id": "catalog/witnesses/betweenness_transitivity/index",
+      "docname": "catalog/witnesses/betweenness_transitivity/index",
+      "type": "article",
+      "title": "betweenness_transitivity",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/betweenness_transitivity/",
+      "description": "betweenness transitivity · kind: axiom · family: order · verification: gap",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "betweenness_transitivity",
+      "labels": [
+        "betweenness_transitivity"
+      ]
+    },
+    "catalog/witnesses/centroid_concurrence/index": {
+      "id": "catalog/witnesses/centroid_concurrence/index",
+      "docname": "catalog/witnesses/centroid_concurrence/index",
+      "type": "article",
+      "title": "centroid_concurrence",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/centroid_concurrence/",
+      "description": "centroid concurrence · kind: theorem · family: triangle_center · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/centroid_concurrence.svg",
+      "image_alt": "centroid_concurrence",
+      "labels": [
+        "centroid_concurrence"
+      ]
+    },
+    "catalog/witnesses/circumcenter_concurrence/index": {
+      "id": "catalog/witnesses/circumcenter_concurrence/index",
+      "docname": "catalog/witnesses/circumcenter_concurrence/index",
+      "type": "article",
+      "title": "circumcenter_concurrence",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/circumcenter_concurrence/",
+      "description": "circumcenter concurrence · kind: theorem · family: triangle_center · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/circumcenter_concurrence.svg",
+      "image_alt": "circumcenter_concurrence",
+      "labels": [
+        "circumcenter_concurrence"
+      ]
+    },
+    "catalog/witnesses/equilateral_apex/index": {
+      "id": "catalog/witnesses/equilateral_apex/index",
+      "docname": "catalog/witnesses/equilateral_apex/index",
+      "type": "article",
+      "title": "equilateral_apex",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/equilateral_apex/",
+      "description": "equilateral apex · kind: construction · family: congruence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/equilateral_apex.svg",
+      "image_alt": "equilateral_apex",
+      "labels": [
+        "equilateral_apex"
+      ]
+    },
+    "catalog/witnesses/incenter_concurrence/index": {
+      "id": "catalog/witnesses/incenter_concurrence/index",
+      "docname": "catalog/witnesses/incenter_concurrence/index",
+      "type": "article",
+      "title": "incenter_concurrence",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/incenter_concurrence/",
+      "description": "incenter concurrence · kind: theorem · family: triangle_center · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/incenter_concurrence.svg",
+      "image_alt": "incenter_concurrence",
+      "labels": [
+        "incenter_concurrence"
+      ]
+    },
+    "catalog/witnesses/index": {
+      "id": "catalog/witnesses/index",
+      "docname": "catalog/witnesses/index",
+      "type": "article",
+      "title": "Exact Witness Entries",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/",
+      "description": "23 catalog principles with an exact geometor.model witness (or a documented gap).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/aa_similarity.svg",
+      "image_alt": "aa_similarity",
+      "labels": [
+        "witnesses-index"
+      ]
+    },
+    "catalog/witnesses/inscribed_angles_same_arc/index": {
+      "id": "catalog/witnesses/inscribed_angles_same_arc/index",
+      "docname": "catalog/witnesses/inscribed_angles_same_arc/index",
+      "type": "article",
+      "title": "inscribed_angles_same_arc",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/inscribed_angles_same_arc/",
+      "description": "inscribed angles same arc · kind: theorem · family: circle · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/inscribed_angles_same_arc.svg",
+      "image_alt": "inscribed_angles_same_arc",
+      "labels": [
+        "inscribed_angles_same_arc"
+      ]
+    },
+    "catalog/witnesses/isosceles_base_angles/index": {
+      "id": "catalog/witnesses/isosceles_base_angles/index",
+      "docname": "catalog/witnesses/isosceles_base_angles/index",
+      "type": "article",
+      "title": "isosceles_base_angles",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/isosceles_base_angles/",
+      "description": "isosceles base angles · kind: theorem · family: congruence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/isosceles_base_angles.svg",
+      "image_alt": "isosceles_base_angles",
+      "labels": [
+        "isosceles_base_angles"
+      ]
+    },
+    "catalog/witnesses/midpoint/index": {
+      "id": "catalog/witnesses/midpoint/index",
+      "docname": "catalog/witnesses/midpoint/index",
+      "type": "article",
+      "title": "midpoint",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/midpoint/",
+      "description": "midpoint · kind: construction · family: incidence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/midpoint.svg",
+      "image_alt": "midpoint",
+      "labels": [
+        "midpoint"
+      ]
+    },
+    "catalog/witnesses/orthocenter_concurrence/index": {
+      "id": "catalog/witnesses/orthocenter_concurrence/index",
+      "docname": "catalog/witnesses/orthocenter_concurrence/index",
+      "type": "article",
+      "title": "orthocenter_concurrence",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/orthocenter_concurrence/",
+      "description": "orthocenter concurrence · kind: theorem · family: triangle_center · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/orthocenter_concurrence.svg",
+      "image_alt": "orthocenter_concurrence",
+      "labels": [
+        "orthocenter_concurrence"
+      ]
+    },
+    "catalog/witnesses/parallel_alternate_angles/index": {
+      "id": "catalog/witnesses/parallel_alternate_angles/index",
+      "docname": "catalog/witnesses/parallel_alternate_angles/index",
+      "type": "article",
+      "title": "parallel_alternate_angles",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/parallel_alternate_angles/",
+      "description": "parallel alternate angles · kind: theorem · family: parallel · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/parallel_alternate_angles.svg",
+      "image_alt": "parallel_alternate_angles",
+      "labels": [
+        "parallel_alternate_angles"
+      ]
+    },
+    "catalog/witnesses/pasch/index": {
+      "id": "catalog/witnesses/pasch/index",
+      "docname": "catalog/witnesses/pasch/index",
+      "type": "article",
+      "title": "pasch",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/pasch/",
+      "description": "pasch · kind: axiom · family: order · verification: gap",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "pasch",
+      "labels": [
+        "pasch"
+      ]
+    },
+    "catalog/witnesses/perpendicular_foot/index": {
+      "id": "catalog/witnesses/perpendicular_foot/index",
+      "docname": "catalog/witnesses/perpendicular_foot/index",
+      "type": "article",
+      "title": "perpendicular_foot",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/perpendicular_foot/",
+      "description": "perpendicular foot · kind: construction · family: congruence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/perpendicular_foot.svg",
+      "image_alt": "perpendicular_foot",
+      "labels": [
+        "perpendicular_foot"
+      ]
+    },
+    "catalog/witnesses/pythagorean/index": {
+      "id": "catalog/witnesses/pythagorean/index",
+      "docname": "catalog/witnesses/pythagorean/index",
+      "type": "article",
+      "title": "pythagorean",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/pythagorean/",
+      "description": "pythagorean · kind: theorem · family: area · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/pythagorean.svg",
+      "image_alt": "pythagorean",
+      "labels": [
+        "pythagorean"
+      ]
+    },
+    "catalog/witnesses/sas_congruence/index": {
+      "id": "catalog/witnesses/sas_congruence/index",
+      "docname": "catalog/witnesses/sas_congruence/index",
+      "type": "article",
+      "title": "sas_congruence",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/sas_congruence/",
+      "description": "sas congruence · kind: theorem · family: congruence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/sas_congruence.svg",
+      "image_alt": "sas_congruence",
+      "labels": [
+        "sas_congruence"
+      ]
+    },
+    "catalog/witnesses/simson_line/index": {
+      "id": "catalog/witnesses/simson_line/index",
+      "docname": "catalog/witnesses/simson_line/index",
+      "type": "article",
+      "title": "simson_line",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/simson_line/",
+      "description": "simson line · kind: theorem · family: circle · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/simson_line.svg",
+      "image_alt": "simson_line",
+      "labels": [
+        "simson_line"
+      ]
+    },
+    "catalog/witnesses/sss_congruence/index": {
+      "id": "catalog/witnesses/sss_congruence/index",
+      "docname": "catalog/witnesses/sss_congruence/index",
+      "type": "article",
+      "title": "sss_congruence",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/sss_congruence/",
+      "description": "sss congruence · kind: theorem · family: congruence · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/sss_congruence.svg",
+      "image_alt": "sss_congruence",
+      "labels": [
+        "sss_congruence"
+      ]
+    },
+    "catalog/witnesses/thales_intercept/index": {
+      "id": "catalog/witnesses/thales_intercept/index",
+      "docname": "catalog/witnesses/thales_intercept/index",
+      "type": "article",
+      "title": "thales_intercept",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/thales_intercept/",
+      "description": "thales intercept · kind: theorem · family: similarity · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/thales_intercept.svg",
+      "image_alt": "thales_intercept",
+      "labels": [
+        "thales_intercept"
+      ]
+    },
+    "catalog/witnesses/thales_semicircle/index": {
+      "id": "catalog/witnesses/thales_semicircle/index",
+      "docname": "catalog/witnesses/thales_semicircle/index",
+      "type": "article",
+      "title": "thales_semicircle",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/thales_semicircle/",
+      "description": "thales semicircle · kind: theorem · family: circle · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/thales_semicircle.svg",
+      "image_alt": "thales_semicircle",
+      "labels": [
+        "thales_semicircle"
+      ]
+    },
+    "catalog/witnesses/triangle_angle_sum/index": {
+      "id": "catalog/witnesses/triangle_angle_sum/index",
+      "docname": "catalog/witnesses/triangle_angle_sum/index",
+      "type": "article",
+      "title": "triangle_angle_sum",
+      "url": "https://geometor.github.io/codes/catalog/witnesses/triangle_angle_sum/",
+      "description": "triangle angle sum · kind: theorem · family: parallel · verification: verified",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/triangle_angle_sum.svg",
+      "image_alt": "triangle_angle_sum",
+      "labels": [
+        "triangle_angle_sum"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "Changelog",
+      "url": "https://geometor.github.io/codes/changelog.html",
+      "description": "added Truth Foundations model (resources/foundations.toml, geometor.codes.foundations): a seven-layer Trust Stack and a Truth Ladder (L0 Plausible → L5 Foundational, plus H Human) placing 12 systems, 12 trusted components, 11 bridges, and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Changelog"
+    },
+    "foundations/cards/alphageometry": {
+      "id": "foundations/cards/alphageometry",
+      "docname": "foundations/cards/alphageometry",
+      "type": "article",
+      "title": "AlphaGeometry",
+      "url": "https://geometor.github.io/codes/foundations/cards/alphageometry.html",
+      "description": "<span class=\"codes-status\" style=\"background:#f6b26b\">L3 Rule-closed</span> · Archetype: rule-engine · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "AlphaGeometry",
+      "labels": [
+        "card-alphageometry"
+      ]
+    },
+    "foundations/cards/cindyjs": {
+      "id": "foundations/cards/cindyjs",
+      "docname": "foundations/cards/cindyjs",
+      "type": "article",
+      "title": "CindyJS",
+      "url": "https://geometor.github.io/codes/foundations/cards/cindyjs.html",
+      "description": "<span class=\"codes-status\" style=\"background:#dcdcdc\">L0 Plausible</span> · Archetype: numeric-interactive · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "CindyJS",
+      "labels": [
+        "card-cindyjs"
+      ]
+    },
+    "foundations/cards/euclid": {
+      "id": "foundations/cards/euclid",
+      "docname": "foundations/cards/euclid",
+      "type": "article",
+      "title": "Euclid, Elements (Heath)",
+      "url": "https://geometor.github.io/codes/foundations/cards/euclid.html",
+      "description": "<span class=\"codes-status\" style=\"background:#e8d9b5\">H Human</span> · Archetype: synthetic-human · upstream",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Euclid, Elements (Heath)",
+      "labels": [
+        "card-euclid"
+      ]
+    },
+    "foundations/cards/galgebra": {
+      "id": "foundations/cards/galgebra",
+      "docname": "foundations/cards/galgebra",
+      "type": "article",
+      "title": "galgebra (geometric algebra)",
+      "url": "https://geometor.github.io/codes/foundations/cards/galgebra.html",
+      "description": "<span class=\"codes-status\" style=\"background:#7fd1c7\">L2 Generic</span> · Archetype: geometric-algebra · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "galgebra (geometric algebra)",
+      "labels": [
+        "card-galgebra"
+      ]
+    },
+    "foundations/cards/geocoq": {
+      "id": "foundations/cards/geocoq",
+      "docname": "foundations/cards/geocoq",
+      "type": "article",
+      "title": "GeoCoq",
+      "url": "https://geometor.github.io/codes/foundations/cards/geocoq.html",
+      "description": "<span class=\"codes-status\" style=\"background:#9fd8a8\">L4 Axiom-checked</span> · Archetype: synthetic-formal · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "GeoCoq",
+      "labels": [
+        "card-geocoq"
+      ]
+    },
+    "foundations/cards/geometor_model": {
+      "id": "foundations/cards/geometor_model",
+      "docname": "foundations/cards/geometor_model",
+      "type": "article",
+      "title": "geometor.model",
+      "url": "https://geometor.github.io/codes/foundations/cards/geometor_model.html",
+      "description": "<span class=\"codes-status\" style=\"background:#9cc3f0\">L1 Instance</span> · Archetype: analytic-cas · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.model",
+      "labels": [
+        "card-geometor_model"
+      ]
+    },
+    "foundations/cards/index": {
+      "id": "foundations/cards/index",
+      "docname": "foundations/cards/index",
+      "type": "article",
+      "title": "System Cards",
+      "url": "https://geometor.github.io/codes/foundations/cards/",
+      "description": "One card per system, all with the same template: the seven-layer trust chain, comparison axes, a real statement in the system’s own language, findings from source audits, and references.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "System Cards",
+      "labels": [
+        "cards-index"
+      ]
+    },
+    "foundations/cards/jgex": {
+      "id": "foundations/cards/jgex",
+      "docname": "foundations/cards/jgex",
+      "type": "article",
+      "title": "Java Geometry Expert (JGEX)",
+      "url": "https://geometor.github.io/codes/foundations/cards/jgex.html",
+      "description": "<span class=\"codes-status\" style=\"background:#7fd1c7\">L2 Generic</span> · Archetype: algebraic-decision · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Java Geometry Expert (JGEX)",
+      "labels": [
+        "card-jgex"
+      ]
+    },
+    "foundations/cards/kingdon": {
+      "id": "foundations/cards/kingdon",
+      "docname": "foundations/cards/kingdon",
+      "type": "article",
+      "title": "kingdon (geometric algebra)",
+      "url": "https://geometor.github.io/codes/foundations/cards/kingdon.html",
+      "description": "<span class=\"codes-status\" style=\"background:#7fd1c7\">L2 Generic</span> · Archetype: geometric-algebra · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "kingdon (geometric algebra)",
+      "labels": [
+        "card-kingdon"
+      ]
+    },
+    "foundations/cards/leaneuclid": {
+      "id": "foundations/cards/leaneuclid",
+      "docname": "foundations/cards/leaneuclid",
+      "type": "article",
+      "title": "LeanEuclid (System E in Lean 4)",
+      "url": "https://geometor.github.io/codes/foundations/cards/leaneuclid.html",
+      "description": "<span class=\"codes-status\" style=\"background:#f6b26b\">L3 Rule-closed</span> · Archetype: synthetic-formal · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "LeanEuclid (System E in Lean 4)",
+      "labels": [
+        "card-leaneuclid"
+      ]
+    },
+    "foundations/cards/mathlib4": {
+      "id": "foundations/cards/mathlib4",
+      "docname": "foundations/cards/mathlib4",
+      "type": "article",
+      "title": "mathlib4 Euclidean geometry",
+      "url": "https://geometor.github.io/codes/foundations/cards/mathlib4.html",
+      "description": "<span class=\"codes-status\" style=\"background:#c5b3e6\">L5 Foundational</span> · Archetype: analytic-formal · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "mathlib4 Euclidean geometry",
+      "labels": [
+        "card-mathlib4"
+      ]
+    },
+    "foundations/cards/newclid": {
+      "id": "foundations/cards/newclid",
+      "docname": "foundations/cards/newclid",
+      "type": "article",
+      "title": "Newclid",
+      "url": "https://geometor.github.io/codes/foundations/cards/newclid.html",
+      "description": "<span class=\"codes-status\" style=\"background:#f6b26b\">L3 Rule-closed</span> · Archetype: rule-engine · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Newclid",
+      "labels": [
+        "card-newclid"
+      ]
+    },
+    "foundations/cards/sympy": {
+      "id": "foundations/cards/sympy",
+      "docname": "foundations/cards/sympy",
+      "type": "article",
+      "title": "SymPy geometry",
+      "url": "https://geometor.github.io/codes/foundations/cards/sympy.html",
+      "description": "<span class=\"codes-status\" style=\"background:#9cc3f0\">L1 Instance</span> · Archetype: analytic-cas · upstream · dossier",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "SymPy geometry",
+      "labels": [
+        "card-sympy"
+      ]
+    },
+    "foundations/compare": {
+      "id": "foundations/compare",
+      "docname": "foundations/compare",
+      "type": "article",
+      "title": "Side by Side",
+      "url": "https://geometor.github.io/codes/foundations/compare.html",
+      "description": "The same questions asked of every system. Systems are ordered from the strongest claim (top of the ladder) down. For an interactive version, use the Atlas on the home page.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Side by Side",
+      "labels": [
+        "foundations-compare"
+      ]
+    },
+    "foundations/connections": {
+      "id": "foundations/connections",
+      "docname": "foundations/connections",
+      "type": "article",
+      "title": "Connections",
+      "url": "https://geometor.github.io/codes/foundations/connections.html",
+      "description": "How the systems relate: who descends from whom, who formalizes whom, what they share in their ontology, and how much of the principle catalog they realize in common.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Connections",
+      "labels": [
+        "foundations-connections"
+      ]
+    },
+    "foundations/findings": {
+      "id": "foundations/findings",
+      "docname": "foundations/findings",
+      "type": "article",
+      "title": "Findings",
+      "url": "https://geometor.github.io/codes/foundations/findings.html",
+      "description": "Results of the source audits behind CODES. Each finding is tied to a file and line in a pinned clone of the system’s repository (see the system cards for links).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Findings",
+      "labels": [
+        "foundations-findings"
+      ]
+    },
+    "foundations/index": {
+      "id": "foundations/index",
+      "docname": "foundations/index",
+      "type": "article",
+      "title": "Truth Foundations",
+      "url": "https://geometor.github.io/codes/foundations/",
+      "description": "Every geometric system answers one question differently: why should I believe this is true? CODES compares systems by their truth foundation — what exists, what is assumed, how truths are derived, what evidence remains, and what must be…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Truth Foundations",
+      "labels": [
+        "foundations-index"
+      ]
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/codes/glossary.html",
+      "description": "Foundational terms, logical paradigms, and algebraic invariants referenced across GEOMETOR Codes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Glossary",
+      "labels": [
+        "glossary"
+      ]
+    },
+    "hierarchy/geometor-architecture": {
+      "id": "hierarchy/geometor-architecture",
+      "docname": "hierarchy/geometor-architecture",
+      "type": "article",
+      "title": "The 7-Layer GEOMETOR Architecture & 11 Blueprints from codes",
+      "url": "https://geometor.github.io/codes/hierarchy/geometor-architecture.html",
+      "description": "How do 33 repositories—ranging from polytonic Greek treatises of Aristotle and Proclus to four-color plates of Oliver Byrne, 53,000 triangle centers of Clark Kimberling, Rational Trigonometry of Norman J. Wildberger, botanical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/07-vesica-golden-poles.svg",
+      "image_alt": "The 7-Layer GEOMETOR Architecture & 11 Blueprints from codes",
+      "labels": [
+        "hierarchy-geometor"
+      ]
+    },
+    "hierarchy/index": {
+      "id": "hierarchy/index",
+      "docname": "hierarchy/index",
+      "type": "article",
+      "title": "Hierarchy",
+      "url": "https://geometor.github.io/codes/hierarchy/",
+      "description": "Before comparing syntax or counting theorems, one must map the epistemological and mathematical strata across which formal geometry operates—and see where GEOMETOR stands in relation to two millennia of geometric thought and fifty years…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/07-vesica-golden-poles.svg",
+      "image_alt": "Hierarchy",
+      "labels": [
+        "hierarchy-index"
+      ]
+    },
+    "hierarchy/paradigms": {
+      "id": "hierarchy/paradigms",
+      "docname": "hierarchy/paradigms",
+      "type": "article",
+      "title": "The Eight Paradigms of Formal & Visual Geometry",
+      "url": "https://geometor.github.io/codes/hierarchy/paradigms.html",
+      "description": "Why do eleven major formalizations of Euclidean and projective geometry look as if they come from eleven different planets? Because a formal language for geometry must simultaneously answer four questions that pull in opposite directions:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/01-seven-ontologies.svg",
+      "image_alt": "The Eight Paradigms of Formal & Visual Geometry",
+      "labels": [
+        "hierarchy-paradigms"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Geometric Codes & Proportions",
+      "url": "https://geometor.github.io/codes/",
+      "description": "Why should I believe this is true? Every geometric system answers that question differently. Euclid points to the postulates and the reader. LeanEuclid and GeoCoq point to a proof kernel and a set of geometric axioms. mathlib points to…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/01-seven-ontologies.svg",
+      "image_alt": "Geometric Codes & Proportions"
+    },
+    "log/26.316-initial-study": {
+      "id": "log/26.316-initial-study",
+      "docname": "log/26.316-initial-study",
+      "type": "log",
+      "title": "Initial Comparative Study Across 11 Formal, Visual & Symbolic Geometry Systems",
+      "url": "https://geometor.github.io/codes/log/26.316-initial-study.html",
+      "description": "Launched geometor.codes v0.1.0 at Layer 2 of the GEOMETOR ecosystem, conducting a forensic source-level comparison across 11 formal, visual, and symbolic geometry architectures: LeanEuclid (Murphy2024), GeoCoq (Boutry2019), mathlib4…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Initial Comparative Study Across 11 Formal, Visual & Symbolic Geometry Systems",
+      "facets": {
+        "date": "2026-11-12",
+        "tags": [
+          "formal-systems",
+          "syntax",
+          "opus",
+          "rosetta",
+          "byrne",
+          "sympy",
+          "geometor-model"
+        ]
+      }
+    },
+    "log/26.321-principles-catalog": {
+      "id": "log/26.321-principles-catalog",
+      "docname": "log/26.321-principles-catalog",
+      "type": "log",
+      "title": "26.321 — Principles Catalog & Cross-System Linker",
+      "url": "https://geometor.github.io/codes/log/26.321-principles-catalog.html",
+      "description": "Implemented the end-to-end GEOMETOR Principles Catalog (v0.2.0):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "26.321 — Principles Catalog & Cross-System Linker",
+      "facets": {
+        "author": "phi",
+        "date": "26.321-113400"
+      }
+    },
+    "log/26.322-truth-foundations": {
+      "id": "log/26.322-truth-foundations",
+      "docname": "log/26.322-truth-foundations",
+      "type": "log",
+      "title": "26.322 — Truth Foundations: Ladder, Stack, Graphs",
+      "url": "https://geometor.github.io/codes/log/26.322-truth-foundations.html",
+      "description": "Regrouped CODES around one question — why should I believe this is true? — and rebuilt the site around each system’s truth foundation (v0.3.0):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "26.322 — Truth Foundations: Ladder, Stack, Graphs",
+      "facets": {
+        "author": "phi",
+        "date": "26.322-111500"
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/codes/log/",
+      "description": "Chronological research and engineering log for geometor.codes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/codes/__main__/index": {
+      "id": "modules/api/geometor/codes/__main__/index",
+      "docname": "modules/api/geometor/codes/__main__/index",
+      "type": "article",
+      "title": "geometor.codes.__main__",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/__main__/",
+      "description": "Executable module entry point (python -m geometor.codes).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.__main__"
+    },
+    "modules/api/geometor/codes/cli/index": {
+      "id": "modules/api/geometor/codes/cli/index",
+      "docname": "modules/api/geometor/codes/cli/index",
+      "type": "article",
+      "title": "geometor.codes.cli",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/cli/",
+      "description": "Command-line interface (codes) for GEOMETOR Codes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.cli"
+    },
+    "modules/api/geometor/codes/context/index": {
+      "id": "modules/api/geometor/codes/context/index",
+      "docname": "modules/api/geometor/codes/context/index",
+      "type": "article",
+      "title": "geometor.codes.context",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/context/",
+      "description": "Context manifest loader and base-context mining orchestrator.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.context"
+    },
+    "modules/api/geometor/codes/discover/cluster/index": {
+      "id": "modules/api/geometor/codes/discover/cluster/index",
+      "docname": "modules/api/geometor/codes/discover/cluster/index",
+      "type": "article",
+      "title": "geometor.codes.discover.cluster",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/discover/cluster/",
+      "description": "Cluster normalized base declarations into proposed principles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.discover.cluster"
+    },
+    "modules/api/geometor/codes/discover/fingerprint/index": {
+      "id": "modules/api/geometor/codes/discover/fingerprint/index",
+      "docname": "modules/api/geometor/codes/discover/fingerprint/index",
+      "type": "article",
+      "title": "geometor.codes.discover.fingerprint",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/discover/fingerprint/",
+      "description": "Relabeling-invariant structural fingerprints for canonical forms.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.discover.fingerprint"
+    },
+    "modules/api/geometor/codes/discover/index": {
+      "id": "modules/api/geometor/codes/discover/index",
+      "docname": "modules/api/geometor/codes/discover/index",
+      "type": "article",
+      "title": "geometor.codes.discover",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/discover/",
+      "description": "Discovery pipeline: normalize base declarations, fingerprint, and cluster into principles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.discover"
+    },
+    "modules/api/geometor/codes/discover/normalize/index": {
+      "id": "modules/api/geometor/codes/discover/normalize/index",
+      "docname": "modules/api/geometor/codes/discover/normalize/index",
+      "type": "article",
+      "title": "geometor.codes.discover.normalize",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/discover/normalize/",
+      "description": "Normalize base declarations into canonical predicate atoms.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.discover.normalize"
+    },
+    "modules/api/geometor/codes/figures/index": {
+      "id": "modules/api/geometor/codes/figures/index",
+      "docname": "modules/api/geometor/codes/figures/index",
+      "type": "article",
+      "title": "geometor.codes.figures",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/figures/",
+      "description": "Exact geometor.model SVG figure generators for GEOMETOR Codes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.figures"
+    },
+    "modules/api/geometor/codes/foundations/index": {
+      "id": "modules/api/geometor/codes/foundations/index",
+      "docname": "modules/api/geometor/codes/foundations/index",
+      "type": "article",
+      "title": "geometor.codes.foundations",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/foundations/",
+      "description": "Truth foundations: the trust stack, truth ladder, bridges, and showcase data.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.foundations"
+    },
+    "modules/api/geometor/codes/generic/index": {
+      "id": "modules/api/geometor/codes/generic/index",
+      "docname": "modules/api/geometor/codes/generic/index",
+      "type": "article",
+      "title": "geometor.codes.generic",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/generic/",
+      "description": "Generic (L2) witnesses: showcase theorems checked with free symbolic parameters.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.generic"
+    },
+    "modules/api/geometor/codes/graphs/index": {
+      "id": "modules/api/geometor/codes/graphs/index",
+      "docname": "modules/api/geometor/codes/graphs/index",
+      "type": "article",
+      "title": "geometor.codes.graphs",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/graphs/",
+      "description": "Graphviz DOT builders for the foundations views.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.graphs"
+    },
+    "modules/api/geometor/codes/lexicon/index": {
+      "id": "modules/api/geometor/codes/lexicon/index",
+      "docname": "modules/api/geometor/codes/lexicon/index",
+      "type": "article",
+      "title": "geometor.codes.lexicon",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/lexicon/",
+      "description": "Canonical lexicon: one name per geometric concept, aliased across systems.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.lexicon"
+    },
+    "modules/api/geometor/codes/link/index": {
+      "id": "modules/api/geometor/codes/link/index",
+      "docname": "modules/api/geometor/codes/link/index",
+      "type": "article",
+      "title": "geometor.codes.link",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/link/",
+      "description": "Linked-library indexing and candidate-matching for Phase 3.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.link"
+    },
+    "modules/api/geometor/codes/link/indexers/index": {
+      "id": "modules/api/geometor/codes/link/indexers/index",
+      "docname": "modules/api/geometor/codes/link/indexers/index",
+      "type": "article",
+      "title": "geometor.codes.link.indexers",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/link/indexers/",
+      "description": "Lightweight pure-Python indexers for the linked libraries.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.link.indexers"
+    },
+    "modules/api/geometor/codes/link/match/index": {
+      "id": "modules/api/geometor/codes/link/match/index",
+      "docname": "modules/api/geometor/codes/link/match/index",
+      "type": "article",
+      "title": "geometor.codes.link.match",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/link/match/",
+      "description": "Match discovered principles against indexed linked libraries.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.link.match"
+    },
+    "modules/api/geometor/codes/mine/ag/index": {
+      "id": "modules/api/geometor/codes/mine/ag/index",
+      "docname": "modules/api/geometor/codes/mine/ag/index",
+      "type": "article",
+      "title": "geometor.codes.mine.ag",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/ag/",
+      "description": "AlphaGeometry miner: deduction rules (rules.txt) and constructions (defs.txt).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine.ag"
+    },
+    "modules/api/geometor/codes/mine/euclid/index": {
+      "id": "modules/api/geometor/codes/mine/euclid/index",
+      "docname": "modules/api/geometor/codes/mine/euclid/index",
+      "type": "article",
+      "title": "geometor.codes.mine.euclid",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/euclid/",
+      "description": "Euclid (Heath) loader: every enunciation as a base declaration.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine.euclid"
+    },
+    "modules/api/geometor/codes/mine/geometor_model/index": {
+      "id": "modules/api/geometor/codes/mine/geometor_model/index",
+      "docname": "modules/api/geometor/codes/mine/geometor_model/index",
+      "type": "article",
+      "title": "geometor.codes.mine.geometor_model",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/geometor_model/",
+      "description": "geometor.model miner: proof predicates, invariants, constructions, and spg foundation map.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine.geometor_model"
+    },
+    "modules/api/geometor/codes/mine/index": {
+      "id": "modules/api/geometor/codes/mine/index",
+      "docname": "modules/api/geometor/codes/mine/index",
+      "type": "article",
+      "title": "geometor.codes.mine",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/",
+      "description": "Mining layer: extract declarations from the base-context systems.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine"
+    },
+    "modules/api/geometor/codes/mine/lean/index": {
+      "id": "modules/api/geometor/codes/mine/lean/index",
+      "docname": "modules/api/geometor/codes/mine/lean/index",
+      "type": "article",
+      "title": "geometor.codes.mine.lean",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/lean/",
+      "description": "LeanEuclid miner: System E sorts, relations and axioms; Book I; UniGeo.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine.lean"
+    },
+    "modules/api/geometor/codes/mine/newclid/index": {
+      "id": "modules/api/geometor/codes/mine/newclid/index",
+      "docname": "modules/api/geometor/codes/mine/newclid/index",
+      "type": "article",
+      "title": "geometor.codes.mine.newclid",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/newclid/",
+      "description": "Newclid miner: AST extraction of all_rules.py without importing Newclid.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine.newclid"
+    },
+    "modules/api/geometor/codes/mine/schema/index": {
+      "id": "modules/api/geometor/codes/mine/schema/index",
+      "docname": "modules/api/geometor/codes/mine/schema/index",
+      "type": "article",
+      "title": "geometor.codes.mine.schema",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/schema/",
+      "description": "Shared record types and deterministic snapshot I/O for miners.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine.schema"
+    },
+    "modules/api/geometor/codes/mine/sympy_geo/index": {
+      "id": "modules/api/geometor/codes/mine/sympy_geo/index",
+      "docname": "modules/api/geometor/codes/mine/sympy_geo/index",
+      "type": "article",
+      "title": "geometor.codes.mine.sympy_geo",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/mine/sympy_geo/",
+      "description": "SymPy geometry miner: inspect sympy.geometry classes, methods, and functions.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.mine.sympy_geo"
+    },
+    "modules/api/geometor/codes/present/index": {
+      "id": "modules/api/geometor/codes/present/index",
+      "docname": "modules/api/geometor/codes/present/index",
+      "type": "article",
+      "title": "geometor.codes.present",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/present/",
+      "description": "Generate the CODES documentation views from curated data and the catalog.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.present"
+    },
+    "modules/api/geometor/codes/registry/index": {
+      "id": "modules/api/geometor/codes/registry/index",
+      "docname": "modules/api/geometor/codes/registry/index",
+      "type": "article",
+      "title": "geometor.codes.registry",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/registry/",
+      "description": "Typed registries, cross-system query helpers, and optional _refs/ inspector.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.registry"
+    },
+    "modules/api/geometor/codes/render/index": {
+      "id": "modules/api/geometor/codes/render/index",
+      "docname": "modules/api/geometor/codes/render/index",
+      "type": "article",
+      "title": "geometor.codes.render",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/render/",
+      "description": "Interactive .euclid-graphic SVG renderer for GEOMETOR Codes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.render"
+    },
+    "modules/api/geometor/codes/verify/index": {
+      "id": "modules/api/geometor/codes/verify/index",
+      "docname": "modules/api/geometor/codes/verify/index",
+      "type": "article",
+      "title": "geometor.codes.verify",
+      "url": "https://geometor.github.io/codes/modules/api/geometor/codes/verify/",
+      "description": "Phase 4: Exact symbolic verification of principles in geometor.model.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "geometor.codes.verify"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/codes/modules/",
+      "description": "geometor.codes is organized into focused data-registry, exact symbolic modeling, SVG rendering, and CLI exploration modules:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "opus/index": {
+      "id": "opus/index",
+      "docname": "opus/index",
+      "type": "article",
+      "title": "Opus Coverage Matrix (69 Topics x 11 Systems)",
+      "url": "https://geometor.github.io/codes/opus/",
+      "description": "What portion of the classical and modern geometric canon—the Opus—has actually been formalized across interactive theorem provers, Olympiad deduction engines, Clifford algebras, visual pseudocodes, and symbolic CAS libraries? Below is our…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Opus Coverage Matrix (69 Topics x 11 Systems)",
+      "labels": [
+        "opus-index"
+      ]
+    },
+    "people/avigad": {
+      "id": "people/avigad",
+      "docname": "people/avigad",
+      "type": "person",
+      "title": "Avigad",
+      "url": "https://geometor.github.io/codes/people/avigad.html",
+      "description": "Co-creator (with Edward Dean and John Mumma, 2009) of Formal System E, rehabilitating the rigor of Euclidean diagrammatic proofs.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Avigad",
+      "labels": [
+        "person-avigad",
+        "avigad"
+      ]
+    },
+    "people/boutry": {
+      "id": "people/boutry",
+      "docname": "people/boutry",
+      "type": "person",
+      "title": "Pierre Boutry",
+      "url": "https://geometor.github.io/codes/people/boutry.html",
+      "description": "Co-author and core developer of GeoCoq, formalizing Tarski’s geometry, Euclid’s Elements, and Hilbert’s axioms in Coq.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Pierre Boutry",
+      "facets": {
+        "death_year": "2019",
+        "death_year_sort": 2019,
+        "death_label": "fl. 2019",
+        "lifespan": "fl. 2019"
+      },
+      "labels": [
+        "person-boutry"
+      ]
+    },
+    "people/buzzard": {
+      "id": "people/buzzard",
+      "docname": "people/buzzard",
+      "type": "person",
+      "title": "Kevin Buzzard",
+      "url": "https://geometor.github.io/codes/people/buzzard.html",
+      "description": "Professor of Pure Mathematics at Imperial College London and a leading advocate and contributor to formalizing mathematics in Lean and mathlib4.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Kevin Buzzard",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "1968 –",
+        "lifespan": "1968 –"
+      },
+      "labels": [
+        "person-buzzard"
+      ]
+    },
+    "people/byrne": {
+      "id": "people/byrne",
+      "docname": "people/byrne",
+      "type": "person",
+      "title": "Byrne",
+      "url": "https://geometor.github.io/codes/people/byrne.html",
+      "description": "Irish civil engineer and mathematician whose landmark The First Six Books of the Elements of Euclid (Pickering / Chiswick Press, 1847) replaced vertex-letter pointers with four-color inline geometric",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Byrne",
+      "facets": {
+        "site_url": "https://geometor.github.io/byrne/",
+        "github_url": "https://github.com/geometor/byrne"
+      },
+      "labels": [
+        "person-byrne",
+        "byrne"
+      ]
+    },
+    "people/cayley": {
+      "id": "people/cayley",
+      "docname": "people/cayley",
+      "type": "person",
+      "title": "Cayley",
+      "url": "https://geometor.github.io/codes/people/cayley.html",
+      "description": "Unified Euclidean and non-Euclidean metrics inside complex projective geometry via an absolute conic (Sixth Memoir upon Quantics, 1859).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Cayley",
+      "labels": [
+        "person-cayley",
+        "cayley"
+      ]
+    },
+    "people/certik": {
+      "id": "people/certik",
+      "docname": "people/certik",
+      "type": "person",
+      "title": "Ondřej Čertík",
+      "url": "https://geometor.github.io/codes/people/certik.html",
+      "description": "Founder of SymPy. Founder of SymPy (2006), the open-source Python symbolic mathematics library underlying sympy.geometry and geometor.model.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Ondřej Čertík",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2006–2025",
+        "lifespan": "fl. 2006–2025"
+      },
+      "labels": [
+        "person-certik"
+      ]
+    },
+    "people/chou": {
+      "id": "people/chou",
+      "docname": "people/chou",
+      "type": "person",
+      "title": "Chou",
+      "url": "https://geometor.github.io/codes/people/chou.html",
+      "description": "Pioneer of mechanical geometry theorem proving; co-creator with Xiao-Shan Gao and Jing-Zhong Zhang of the coordinate-free Area Method, Full-Angle Method, and Deductive Database (JGEX).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Chou",
+      "labels": [
+        "person-chou",
+        "chou"
+      ]
+    },
+    "people/clifford": {
+      "id": "people/clifford",
+      "docname": "people/clifford",
+      "type": "person",
+      "title": "Clifford",
+      "url": "https://geometor.github.io/codes/people/clifford.html",
+      "description": "Unified Grassmann’s exterior algebra and Hamilton’s quaternions into geometric (Clifford) algebra (1878), after whom the kingdon Python library is named.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Clifford",
+      "labels": [
+        "person-clifford",
+        "clifford"
+      ]
+    },
+    "people/de-keninck": {
+      "id": "people/de-keninck",
+      "docname": "people/de-keninck",
+      "type": "person",
+      "title": "Steven De Keninck",
+      "url": "https://geometor.github.io/codes/people/de-keninck.html",
+      "description": "Creator of bivector.net & ganja.js. Creator of bivector.net and ganja.js, advancing Projective and Conformal Geometric Algebra tooling across C++, JavaScript, and Python.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Steven De Keninck",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2018–2025",
+        "lifespan": "fl. 2018–2025"
+      },
+      "labels": [
+        "person-de-keninck"
+      ]
+    },
+    "people/gao": {
+      "id": "people/gao",
+      "docname": "people/gao",
+      "type": "person",
+      "title": "Gao",
+      "url": "https://geometor.github.io/codes/people/gao.html",
+      "description": "Co-author of Machine Proofs in Geometry (1994) and lead architect of Geometry Expert (GEX / JGEX).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Gao",
+      "labels": [
+        "person-gao",
+        "gao"
+      ]
+    },
+    "people/grassmann": {
+      "id": "people/grassmann",
+      "docname": "people/grassmann",
+      "type": "person",
+      "title": "Grassmann",
+      "url": "https://geometor.github.io/codes/people/grassmann.html",
+      "description": "Created exterior algebra (Ausdehnungslehre, 1844) with progressive (wedge ^) and regressive (vee &) products for geometric subspaces.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Grassmann",
+      "labels": [
+        "person-grassmann",
+        "grassmann"
+      ]
+    },
+    "people/gunn": {
+      "id": "people/gunn",
+      "docname": "people/gunn",
+      "type": "person",
+      "title": "Charles Gunn",
+      "url": "https://geometor.github.io/codes/people/gunn.html",
+      "description": "Pioneer of Projective Geometric Algebra (TU Berlin / bivector.net). Mathematician and computer scientist who pioneered modern 2D/3D Projective Geometric Algebra (PGA) for Euclidean and non-Euclidean geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Charles Gunn",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2011–2025",
+        "lifespan": "fl. 2011–2025"
+      },
+      "labels": [
+        "person-gunn"
+      ]
+    },
+    "people/hilbert": {
+      "id": "people/hilbert",
+      "docname": "people/hilbert",
+      "type": "person",
+      "title": "Hilbert",
+      "url": "https://geometor.github.io/codes/people/hilbert.html",
+      "description": "Author of Grundlagen der Geometrie (1899), partitioning synthetic geometry into five independent axiom groups and constructing field arithmetic from Pappus and Desargues.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Hilbert",
+      "facets": {
+        "site_url": "https://geometor.github.io/hilbert/",
+        "github_url": "https://github.com/geometor/hilbert"
+      },
+      "labels": [
+        "person-hilbert",
+        "hilbert"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/codes/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/kimberling": {
+      "id": "people/kimberling",
+      "docname": "people/kimberling",
+      "type": "person",
+      "title": "Kimberling",
+      "url": "https://geometor.github.io/codes/people/kimberling.html",
+      "description": "Creator of the Encyclopedia of Triangle Centers (ETC), indexing more than 53,000 algebraic triangle centers X(1)–X(53144).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Kimberling",
+      "labels": [
+        "person-kimberling",
+        "kimberling"
+      ]
+    },
+    "people/luong": {
+      "id": "people/luong",
+      "docname": "people/luong",
+      "type": "person",
+      "title": "Thang Luong",
+      "url": "https://geometor.github.io/codes/people/luong.html",
+      "description": "Staff Research Scientist at Google DeepMind and senior author of AlphaGeometry (Nature, 2024), uniting neuro-symbolic language models with deductive geometry engines.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Thang Luong",
+      "facets": {
+        "death_year": "2024",
+        "death_year_sort": 2024,
+        "death_label": "fl. 2024",
+        "lifespan": "fl. 2024"
+      },
+      "labels": [
+        "person-luong"
+      ]
+    },
+    "people/murphy": {
+      "id": "people/murphy",
+      "docname": "people/murphy",
+      "type": "person",
+      "title": "Logan Murphy",
+      "url": "https://geometor.github.io/codes/people/murphy.html",
+      "description": "Lead author of LeanEuclid (University of Toronto / ICML 2024), autoformalizing Euclidean geometry from SystemE into Lean 4 with SMT-backed diagrammatic reasoning.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Logan Murphy",
+      "facets": {
+        "death_year": "2024",
+        "death_year_sort": 2024,
+        "death_label": "fl. 2024",
+        "lifespan": "fl. 2024"
+      },
+      "labels": [
+        "person-murphy"
+      ]
+    },
+    "people/myers": {
+      "id": "people/myers",
+      "docname": "people/myers",
+      "type": "person",
+      "title": "Joseph Myers",
+      "url": "https://geometor.github.io/codes/people/myers.html",
+      "description": "Primary author of mathlib4’s Mathlib.Geometry.Euclidean library, formalizing Euclidean inner-product spaces, triangles, spheres, and inversion in Lean 4.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Joseph Myers",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2020–2025",
+        "lifespan": "fl. 2020–2025"
+      },
+      "labels": [
+        "person-myers"
+      ]
+    },
+    "people/narboux": {
+      "id": "people/narboux",
+      "docname": "people/narboux",
+      "type": "person",
+      "title": "Julien Narboux",
+      "url": "https://geometor.github.io/codes/people/narboux.html",
+      "description": "Lead architect of the GeoCoq formalization library and researcher in automated theorem proving and interactive geometry in Coq.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Julien Narboux",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2007–2025",
+        "lifespan": "fl. 2007–2025"
+      },
+      "labels": [
+        "person-narboux"
+      ]
+    },
+    "people/phi": {
+      "id": "people/phi",
+      "docname": "people/phi",
+      "type": "person",
+      "title": "phi ARCHITECT",
+      "url": "https://geometor.github.io/codes/people/phi.html",
+      "description": "Creator of GEOMETOR, geometor.model & geometor.codes. Founder of the GEOMETOR open-source initiative and creator of geometor.model, geometor.explorer, and geometor.codes.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "phi ARCHITECT",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2023–2025",
+        "lifespan": "fl. 2023–2025"
+      },
+      "labels": [
+        "person-phi"
+      ]
+    },
+    "people/richtergebert": {
+      "id": "people/richtergebert",
+      "docname": "people/richtergebert",
+      "type": "person",
+      "title": "Richtergebert",
+      "url": "https://geometor.github.io/codes/people/richtergebert.html",
+      "description": "Author of Perspectives on Projective Geometry (2011) and co-creator of Cinderella and CindyJS, pioneering Riemann-surface homotopy tracing in dynamic geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Richtergebert",
+      "labels": [
+        "person-richtergebert",
+        "richtergebert"
+      ]
+    },
+    "people/roelfs": {
+      "id": "people/roelfs",
+      "docname": "people/roelfs",
+      "type": "person",
+      "title": "Martin Roelfs",
+      "url": "https://geometor.github.io/codes/people/roelfs.html",
+      "description": "Creator of kingdon (Python Geometric Algebra). Creator of the kingdon Python library for symbolic and numerical Projective and Conformal Geometric Algebra.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Martin Roelfs",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2022–2025",
+        "lifespan": "fl. 2022–2025"
+      },
+      "labels": [
+        "person-roelfs"
+      ]
+    },
+    "people/rougeux": {
+      "id": "people/rougeux",
+      "docname": "people/rougeux",
+      "type": "person",
+      "title": "Rougeux",
+      "url": "https://geometor.github.io/codes/people/rougeux.html",
+      "description": "Information designer whose acclaimed interactive web reconstruction of Oliver Byrne’s 1847 Elements (c82.net/euclid, 2018) linked inline SVG visual value-tokens to synchronized diagram highlighting.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Rougeux",
+      "labels": [
+        "person-rougeux",
+        "rougeux"
+      ]
+    },
+    "people/sicca": {
+      "id": "people/sicca",
+      "docname": "people/sicca",
+      "type": "person",
+      "title": "Vladislav Sicca",
+      "url": "https://geometor.github.io/codes/people/sicca.html",
+      "description": "Lead author of Newclid and Yuclid (2024–2025), building modular open-source neuro-symbolic Olympiad geometry solvers.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Vladislav Sicca",
+      "facets": {
+        "death_year": "2025",
+        "death_year_sort": 2025,
+        "death_label": "fl. 2024–2025",
+        "lifespan": "fl. 2024–2025"
+      },
+      "labels": [
+        "person-sicca"
+      ]
+    },
+    "people/tarski": {
+      "id": "people/tarski",
+      "docname": "people/tarski",
+      "type": "person",
+      "title": "Tarski",
+      "url": "https://geometor.github.io/codes/people/tarski.html",
+      "description": "Logician who formulated first-order point-only Euclidean geometry (Bet and Cong, 1926–1959) and proved the decidability of elementary Euclidean geometry via real-closed quantifier elimination.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Tarski",
+      "labels": [
+        "person-tarski",
+        "tarski"
+      ]
+    },
+    "people/trinh": {
+      "id": "people/trinh",
+      "docname": "people/trinh",
+      "type": "person",
+      "title": "Trinh",
+      "url": "https://geometor.github.io/codes/people/trinh.html",
+      "description": "Lead author of DeepMind’s AlphaGeometry (Nature, 2024), coupling symbolic DD+AR saturation with neural auxiliary-point synthesis on Olympiad geometry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Trinh",
+      "labels": [
+        "person-trinh",
+        "trinh"
+      ]
+    },
+    "people/wildberger": {
+      "id": "people/wildberger",
+      "docname": "people/wildberger",
+      "type": "person",
+      "title": "Wildberger",
+      "url": "https://geometor.github.io/codes/people/wildberger.html",
+      "description": "Formulated Rational Trigonometry (Divine Proportions, 2005) and Chromogeometry, replacing irrational distance and transcendental angle with polynomial quadrance Q and spread s.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Wildberger",
+      "facets": {
+        "site_url": "https://geometor.github.io/wildberger/",
+        "github_url": "https://github.com/geometor/wildberger"
+      },
+      "labels": [
+        "person-wildberger",
+        "wildberger"
+      ]
+    },
+    "people/wu": {
+      "id": "people/wu",
+      "docname": "people/wu",
+      "type": "person",
+      "title": "Wu",
+      "url": "https://geometor.github.io/codes/people/wu.html",
+      "description": "Transformed automated geometric theorem proving in 1978 with Wu’s Characteristic Set method via Ritt polynomial triangulation.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Wu",
+      "labels": [
+        "person-wu",
+        "wu"
+      ]
+    },
+    "people/zhang": {
+      "id": "people/zhang",
+      "docname": "people/zhang",
+      "type": "person",
+      "title": "Zhang",
+      "url": "https://geometor.github.io/codes/people/zhang.html",
+      "description": "Chinese mathematician whose signed-area pedagogy inspired the coordinate-free Area Method (Chou–Gao–Zhang, 1994).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Zhang",
+      "labels": [
+        "person-zhang",
+        "zhang"
+      ]
+    },
+    "rosetta/01-equidistant-poles": {
+      "id": "rosetta/01-equidistant-poles",
+      "docname": "rosetta/01-equidistant-poles",
+      "type": "article",
+      "title": "Benchmark 1: Equidistant Poles & Equilateral Triangle",
+      "url": "https://geometor.github.io/codes/rosetta/01-equidistant-poles.html",
+      "description": "Canonical GEOMETOR Signature: equidistant_poles(A, B) -> (F, E)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/01-seven-ontologies.svg",
+      "image_alt": "Benchmark 1: Equidistant Poles & Equilateral Triangle",
+      "labels": [
+        "rosetta-01-equidistant-poles"
+      ]
+    },
+    "rosetta/02-perpendicular-bisector-midpoint": {
+      "id": "rosetta/02-perpendicular-bisector-midpoint",
+      "docname": "rosetta/02-perpendicular-bisector-midpoint",
+      "type": "article",
+      "title": "Benchmark 2: Perpendicular Bisector & Midpoint",
+      "url": "https://geometor.github.io/codes/rosetta/02-perpendicular-bisector-midpoint.html",
+      "description": "Canonical GEOMETOR Signature: perpendicular_bisector(A, B) -> (bisector, midpoint)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/02-topological-selectors.svg",
+      "image_alt": "Benchmark 2: Perpendicular Bisector & Midpoint",
+      "labels": [
+        "rosetta-02-perpendicular-bisector-midpoint"
+      ]
+    },
+    "rosetta/03-parallel-line": {
+      "id": "rosetta/03-parallel-line",
+      "docname": "rosetta/03-parallel-line",
+      "type": "article",
+      "title": "Benchmark 3: Parallel Line Through an External Point",
+      "url": "https://geometor.github.io/codes/rosetta/03-parallel-line.html",
+      "description": "Canonical GEOMETOR Signature: parallel_line(line_AB, P) -> line_parallel",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/02-topological-selectors.svg",
+      "image_alt": "Benchmark 3: Parallel Line Through an External Point",
+      "labels": [
+        "rosetta-03-parallel-line"
+      ]
+    },
+    "rosetta/04-pythagoras": {
+      "id": "rosetta/04-pythagoras",
+      "docname": "rosetta/04-pythagoras",
+      "type": "article",
+      "title": "Benchmark 4: Pythagorean Theorem & Right-Triangle Orthogonality",
+      "url": "https://geometor.github.io/codes/rosetta/04-pythagoras.html",
+      "description": "Canonical GEOMETOR Signature: pythagoras(A, B, C) -> Q(A, B) == Q(A, C) + Q(B, C)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/04-torsor-oangle-spread.svg",
+      "image_alt": "Benchmark 4: Pythagorean Theorem & Right-Triangle Orthogonality",
+      "labels": [
+        "rosetta-04-pythagoras"
+      ]
+    },
+    "rosetta/05-triangle-centers": {
+      "id": "rosetta/05-triangle-centers",
+      "docname": "rosetta/05-triangle-centers",
+      "type": "article",
+      "title": "Benchmark 5: Classical Triangle Centers X(1)-X(5) & Euler Line",
+      "url": "https://geometor.github.io/codes/rosetta/05-triangle-centers.html",
+      "description": "Canonical GEOMETOR Signature: triangle_centers(A, B, C) -> (X1, X2, X3, X4, X5, euler_line)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Benchmark 5: Classical Triangle Centers X(1)-X(5) & Euler Line",
+      "labels": [
+        "rosetta-05-triangle-centers"
+      ]
+    },
+    "rosetta/06-circle-power-inversion-polar": {
+      "id": "rosetta/06-circle-power-inversion-polar",
+      "docname": "rosetta/06-circle-power-inversion-polar",
+      "type": "article",
+      "title": "Benchmark 6: Circle Power, Radical Axis, Inversion & Pole-Polar",
+      "url": "https://geometor.github.io/codes/rosetta/06-circle-power-inversion-polar.html",
+      "description": "Canonical GEOMETOR Signature: circle_inversion_polar(omega, P) -> (power, P_inv, polar_line)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/06-pga-cga-inversion.svg",
+      "image_alt": "Benchmark 6: Circle Power, Radical Axis, Inversion & Pole-Polar",
+      "labels": [
+        "rosetta-06-circle-power-inversion-polar"
+      ]
+    },
+    "rosetta/07-projective-harmonic": {
+      "id": "rosetta/07-projective-harmonic",
+      "docname": "rosetta/07-projective-harmonic",
+      "type": "article",
+      "title": "Benchmark 7: Projective Collinearity, Cross-Ratio & Pappus Hexagon",
+      "url": "https://geometor.github.io/codes/rosetta/07-projective-harmonic.html",
+      "description": "Canonical GEOMETOR Signature: pappus_hexagon(A1, B1, C1, A2, B2, C2) -> collinear(X, Y, Z)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/09-rosetta-pappus-harmonic.svg",
+      "image_alt": "Benchmark 7: Projective Collinearity, Cross-Ratio & Pappus Hexagon",
+      "labels": [
+        "rosetta-07-projective-harmonic"
+      ]
+    },
+    "rosetta/index": {
+      "id": "rosetta/index",
+      "docname": "rosetta/index",
+      "type": "article",
+      "title": "Rosetta Stone Benchmarks",
+      "url": "https://geometor.github.io/codes/rosetta/",
+      "description": "Abstract descriptions of formal languages only go so far. To expose the true ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode seven canonical geometric constructions and theorems side-by-side…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/01-seven-ontologies.svg",
+      "image_alt": "Rosetta Stone Benchmarks",
+      "labels": [
+        "rosetta-index"
+      ]
+    },
+    "showcase/index": {
+      "id": "showcase/index",
+      "docname": "showcase/index",
+      "type": "article",
+      "title": "Showcase: One Theorem, Many Foundations",
+      "url": "https://geometor.github.io/codes/showcase/",
+      "description": "Each theorem is realized side by side. The cell says what kind of truth each system assigns to it — a proof, an axiom, an engine rule, an exact witness, a generic algebraic certificate — or why it cannot.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/isosceles_base_angles1.svg",
+      "image_alt": "isosceles_base_angles",
+      "labels": [
+        "showcase-index"
+      ]
+    },
+    "showcase/isosceles_base_angles": {
+      "id": "showcase/isosceles_base_angles",
+      "docname": "showcase/isosceles_base_angles",
+      "type": "article",
+      "title": "I.5 · Pons asinorum",
+      "url": "https://geometor.github.io/codes/showcase/isosceles_base_angles.html",
+      "description": "Why this theorem: Every system can say it, so it is the clean baseline. The differences are entirely in why each system believes it: a proof, a rule, a junk-value convention, or an exact figure.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/isosceles_base_angles1.svg",
+      "image_alt": "isosceles_base_angles",
+      "labels": [
+        "showcase-isosceles_base_angles"
+      ]
+    },
+    "showcase/pasch": {
+      "id": "showcase/pasch",
+      "docname": "showcase/pasch",
+      "type": "article",
+      "title": "Pasch’s axiom",
+      "url": "https://geometor.github.io/codes/showcase/pasch.html",
+      "description": "Why this theorem: The foundations themselves disagree. Euclid uses it silently, System E and Tarski assume it, a rule engine sees order only numerically, and exact algebra over a field cannot express it at all.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Pasch’s axiom",
+      "labels": [
+        "showcase-pasch"
+      ]
+    },
+    "showcase/pythagorean": {
+      "id": "showcase/pythagorean",
+      "docname": "showcase/pythagorean",
+      "type": "article",
+      "title": "I.47 · Pythagorean theorem",
+      "url": "https://geometor.github.io/codes/showcase/pythagorean.html",
+      "description": "Why this theorem: Splits the field: area/analytic methods find it trivial, Euclid needs the Bride’s Chair, and the AlphaGeometry rule calculus cannot even state a² + b² = c².",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/pythagorean1.svg",
+      "image_alt": "pythagorean",
+      "labels": [
+        "showcase-pythagorean"
+      ]
+    },
+    "showcase/simson_line": {
+      "id": "showcase/simson_line",
+      "docname": "showcase/simson_line",
+      "type": "article",
+      "title": "Simson line",
+      "url": "https://geometor.github.io/codes/showcase/simson_line.html",
+      "description": "Why this theorem: Post-Euclidean and the native territory of algebraic provers. A rule engine can hard-code it, and Newclid then removes it again as redundant.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/simson_line1.svg",
+      "image_alt": "simson_line",
+      "labels": [
+        "showcase-simson_line"
+      ]
+    },
+    "showcase/thales_semicircle": {
+      "id": "showcase/thales_semicircle",
+      "docname": "showcase/thales_semicircle",
+      "type": "article",
+      "title": "III.31 · Angle in a semicircle",
+      "url": "https://geometor.github.io/codes/showcase/thales_semicircle.html",
+      "description": "Why this theorem: A theorem in one system is an axiom in another: in GeoCoq’s neutral geometry, Thales’ statement is one of the equivalent forms of the parallel postulate.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_images/thales_semicircle1.svg",
+      "image_alt": "thales_semicircle",
+      "labels": [
+        "showcase-thales_semicircle"
+      ]
+    },
+    "syntax/index": {
+      "id": "syntax/index",
+      "docname": "syntax/index",
+      "type": "article",
+      "title": "Syntax Field Guide & Symbol Decoder",
+      "url": "https://geometor.github.io/codes/syntax/",
+      "description": "To a working geometer or Python engineer, opening a file in LeanEuclid, GeoCoq, mathlib4, AlphaGeometry, kingdon, or Oliver Byrne’s 1847 Coloured Euclid can feel like reading cuneiform. Symbols like -ᵥ, (2 : ℤ) • ∡, |(a─b)|, Bet, FSC…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/02-topological-selectors.svg",
+      "image_alt": "Syntax Field Guide & Symbol Decoder",
+      "labels": [
+        "syntax-index"
+      ]
+    },
+    "systems/alphageometry-newclid": {
+      "id": "systems/alphageometry-newclid",
+      "docname": "systems/alphageometry-newclid",
+      "type": "article",
+      "title": "AlphaGeometry, Newclid & Yuclid: Neuro-Symbolic Clause DD + AR",
+      "url": "https://geometor.github.io/codes/systems/alphageometry-newclid.html",
+      "description": "Repositories: _refs/alphageometry (https://github.com/google-deepmind/alphageometry, Apache-2.0, Trinh2024) & _refs/Newclid (https://github.com/LMCRC/Newclid, Apache-2.0, Sicca2024)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "AlphaGeometry, Newclid & Yuclid: Neuro-Symbolic Clause DD + AR",
+      "labels": [
+        "system-alphageometry"
+      ]
+    },
+    "systems/byrne-1847": {
+      "id": "systems/byrne-1847",
+      "docname": "systems/byrne-1847",
+      "type": "article",
+      "title": "Oliver Byrne (1847) & Rougeux (2018): Pointer-Free Visual Pseudocode",
+      "url": "https://geometor.github.io/codes/systems/byrne-1847.html",
+      "description": "Primary Editions: Oliver Byrne, The First Six Books of the Elements of Euclid in which Coloured Diagrams and Symbols are Used Instead of Letters for the Greater Ease of Learners (Pickering / Chiswick Press, 1847, Byrne1847); interactive…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Oliver Byrne (1847) & Rougeux (2018): Pointer-Free Visual Pseudocode",
+      "labels": [
+        "system-byrne-1847"
+      ]
+    },
+    "systems/cindyjs": {
+      "id": "systems/cindyjs",
+      "docname": "systems/cindyjs",
+      "type": "article",
+      "title": "CindyJS: Complex Projective \\mathbb{CP}^2, Cayley–Klein & PSLQ",
+      "url": "https://geometor.github.io/codes/systems/cindyjs.html",
+      "description": "Repository: _refs/CindyJS (https://github.com/CindyJS/CindyJS, Apache-2.0, RichterGebert2011)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "CindyJS: Complex Projective \\mathbb{CP}^2, Cayley–Klein & PSLQ",
+      "labels": [
+        "system-cindyjs"
+      ]
+    },
+    "systems/geocoq": {
+      "id": "systems/geocoq",
+      "docname": "systems/geocoq",
+      "type": "article",
+      "title": "GeoCoq: Tarski, Hilbert, Euclid & 34 Parallel Postulates",
+      "url": "https://geometor.github.io/codes/systems/geocoq.html",
+      "description": "Repository: _refs/GeoCoq (https://github.com/GeoCoq/GeoCoq, LGPL-3.0-only, Boutry2019)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "GeoCoq: Tarski, Hilbert, Euclid & 34 Parallel Postulates",
+      "labels": [
+        "system-geocoq"
+      ]
+    },
+    "systems/geometor-model": {
+      "id": "systems/geometor-model",
+      "docname": "systems/geometor-model",
+      "type": "article",
+      "title": "GEOMETOR (geometor.model + Ecosystem): Exact Constructive Synthesis",
+      "url": "https://geometor.github.io/codes/systems/geometor-model.html",
+      "description": "Core Kernel: model/src/geometor/model/ (v0.6.0, MIT) + 32 sister repositories across 7 layers",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "GEOMETOR (geometor.model + Ecosystem): Exact Constructive Synthesis",
+      "labels": [
+        "system-geometor"
+      ]
+    },
+    "systems/index": {
+      "id": "systems/index",
+      "docname": "systems/index",
+      "type": "article",
+      "title": "Systems",
+      "url": "https://geometor.github.io/codes/systems/",
+      "description": "Deep architectural and forensic dossiers on all 11 formal, visual, and symbolic geometry systems surveyed in GEOMETOR Codes—each audited directly from source code on disk down to exact file paths, line numbers, verification kernels, opus…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
+      "labels": [
+        "systems-index"
+      ]
+    },
+    "systems/jgex-area-method": {
+      "id": "systems/jgex-area-method",
+      "docname": "systems/jgex-area-method",
+      "type": "article",
+      "title": "Java Geometry Expert (JGEX) & Chou–Gao–Zhang’s Area Method",
+      "url": "https://geometor.github.io/codes/systems/jgex-area-method.html",
+      "description": "Repository: _refs/Java-Geometry-Expert (https://github.com/yezheng1981/Java-Geometry-Expert, GPL-3.0-only, ChouGaoZhang1994, YeChouGao2011)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Java Geometry Expert (JGEX) & Chou–Gao–Zhang’s Area Method",
+      "labels": [
+        "system-jgex"
+      ]
+    },
+    "systems/leaneuclid": {
+      "id": "systems/leaneuclid",
+      "docname": "systems/leaneuclid",
+      "type": "article",
+      "title": "LeanEuclid & Formal System E",
+      "url": "https://geometor.github.io/codes/systems/leaneuclid.html",
+      "description": "Repository: _refs/LeanEuclid (https://github.com/loganrjmurphy/LeanEuclid, MIT, Murphy2024)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "LeanEuclid & Formal System E",
+      "labels": [
+        "system-leaneuclid"
+      ]
+    },
+    "systems/mathlib4": {
+      "id": "systems/mathlib4",
+      "docname": "systems/mathlib4",
+      "type": "article",
+      "title": "Lean 4 Mathlib: Dimension-Polymorphic Affine Torsors",
+      "url": "https://geometor.github.io/codes/systems/mathlib4.html",
+      "description": "Repository: _refs/mathlib4 (https://github.com/leanprover-community/mathlib4, Apache-2.0, Mathlib2020)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Lean 4 Mathlib: Dimension-Polymorphic Affine Torsors",
+      "labels": [
+        "system-mathlib4"
+      ]
+    },
+    "systems/pga-cga": {
+      "id": "systems/pga-cga",
+      "docname": "systems/pga-cga",
+      "type": "article",
+      "title": "Projective & Conformal Geometric Algebra (kingdon vs galgebra)",
+      "url": "https://geometor.github.io/codes/systems/pga-cga.html",
+      "description": "Repositories: _refs/kingdon (https://github.com/tBuLi/kingdon, MIT, Gunn2020) & _refs/galgebra (https://github.com/pygae/galgebra, BSD-3-Clause)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "Projective & Conformal Geometric Algebra (kingdon vs galgebra)",
+      "labels": [
+        "system-pga-cga"
+      ]
+    },
+    "systems/sympy-geometry": {
+      "id": "systems/sympy-geometry",
+      "docname": "systems/sympy-geometry",
+      "type": "article",
+      "title": "SymPy Geometry (1.14.0): Symbolic CAS Architecture & Live Bug Audit",
+      "url": "https://geometor.github.io/codes/systems/sympy-geometry.html",
+      "description": "Location Audited: .venv/lib/python3.13/site-packages/sympy/geometry/ (11 modules, 12,071 LOC) + sympy/combinatorics/polyhedron.py (1,020 LOC), BSD-3-Clause",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
+      "image_alt": "SymPy Geometry (1.14.0): Symbolic CAS Architecture & Live Bug Audit",
+      "labels": [
+        "system-sympy"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-euclidheath1908": "bibliography",
+    "euclidheath1908": "bibliography",
+    "cite-byrne1847": "bibliography",
+    "byrne1847": "bibliography",
+    "cite-rougeux2018": "bibliography",
+    "rougeux2018": "bibliography",
+    "cite-hilbert1899": "bibliography",
+    "hilbert1899": "bibliography",
+    "cite-lemoine1902": "bibliography",
+    "lemoine1902": "bibliography",
+    "cite-hoenen1954": "bibliography",
+    "hoenen1954": "bibliography",
+    "cite-schwabhauser1983": "bibliography",
+    "schwabhauser1983": "bibliography",
+    "cite-chougaozhang1994": "bibliography",
+    "chougaozhang1994": "bibliography",
+    "cite-kimberling1998": "bibliography",
+    "kimberling1998": "bibliography",
+    "cite-wildberger2005": "bibliography",
+    "wildberger2005": "bibliography",
+    "cite-dorstfontijnemann2007": "bibliography",
+    "dorstfontijnemann2007": "bibliography",
+    "cite-avigaddeanmumma2009": "bibliography",
+    "avigaddeanmumma2009": "bibliography",
+    "cite-yechougao2011": "bibliography",
+    "yechougao2011": "bibliography",
+    "cite-richtergebert2011": "bibliography",
+    "richtergebert2011": "bibliography",
+    "cite-boutry2019": "bibliography",
+    "boutry2019": "bibliography",
+    "cite-gunn2020": "bibliography",
+    "gunn2020": "bibliography",
+    "cite-mathlib2020": "bibliography",
+    "mathlib2020": "bibliography",
+    "cite-murphy2024": "bibliography",
+    "murphy2024": "bibliography",
+    "cite-trinh2024": "bibliography",
+    "trinh2024": "bibliography",
+    "cite-sicca2024": "bibliography",
+    "sicca2024": "bibliography",
+    "catalog-index": "catalog/index",
+    "aa_similarity": "catalog/witnesses/aa_similarity/index",
+    "angle_bisector": "catalog/witnesses/angle_bisector/index",
+    "asa_aas_congruence": "catalog/witnesses/asa_aas_congruence/index",
+    "betweenness_symmetry": "catalog/witnesses/betweenness_symmetry/index",
+    "betweenness_transitivity": "catalog/witnesses/betweenness_transitivity/index",
+    "centroid_concurrence": "catalog/witnesses/centroid_concurrence/index",
+    "circumcenter_concurrence": "catalog/witnesses/circumcenter_concurrence/index",
+    "equilateral_apex": "catalog/witnesses/equilateral_apex/index",
+    "incenter_concurrence": "catalog/witnesses/incenter_concurrence/index",
+    "witnesses-index": "catalog/witnesses/index",
+    "inscribed_angles_same_arc": "catalog/witnesses/inscribed_angles_same_arc/index",
+    "isosceles_base_angles": "catalog/witnesses/isosceles_base_angles/index",
+    "midpoint": "catalog/witnesses/midpoint/index",
+    "orthocenter_concurrence": "catalog/witnesses/orthocenter_concurrence/index",
+    "parallel_alternate_angles": "catalog/witnesses/parallel_alternate_angles/index",
+    "pasch": "catalog/witnesses/pasch/index",
+    "perpendicular_foot": "catalog/witnesses/perpendicular_foot/index",
+    "pythagorean": "catalog/witnesses/pythagorean/index",
+    "sas_congruence": "catalog/witnesses/sas_congruence/index",
+    "simson_line": "catalog/witnesses/simson_line/index",
+    "sss_congruence": "catalog/witnesses/sss_congruence/index",
+    "thales_intercept": "catalog/witnesses/thales_intercept/index",
+    "thales_semicircle": "catalog/witnesses/thales_semicircle/index",
+    "triangle_angle_sum": "catalog/witnesses/triangle_angle_sum/index",
+    "card-alphageometry": "foundations/cards/alphageometry",
+    "card-cindyjs": "foundations/cards/cindyjs",
+    "card-euclid": "foundations/cards/euclid",
+    "card-galgebra": "foundations/cards/galgebra",
+    "card-geocoq": "foundations/cards/geocoq",
+    "card-geometor_model": "foundations/cards/geometor_model",
+    "cards-index": "foundations/cards/index",
+    "card-jgex": "foundations/cards/jgex",
+    "card-kingdon": "foundations/cards/kingdon",
+    "card-leaneuclid": "foundations/cards/leaneuclid",
+    "card-mathlib4": "foundations/cards/mathlib4",
+    "card-newclid": "foundations/cards/newclid",
+    "card-sympy": "foundations/cards/sympy",
+    "foundations-compare": "foundations/compare",
+    "foundations-connections": "foundations/connections",
+    "foundations-findings": "foundations/findings",
+    "foundations-index": "foundations/index",
+    "glossary": "glossary",
+    "hierarchy-geometor": "hierarchy/geometor-architecture",
+    "hierarchy-index": "hierarchy/index",
+    "hierarchy-paradigms": "hierarchy/paradigms",
+    "opus-index": "opus/index",
+    "person-avigad": "people/avigad",
+    "avigad": "people/avigad",
+    "person-boutry": "people/boutry",
+    "person-buzzard": "people/buzzard",
+    "person-byrne": "people/byrne",
+    "byrne": "people/byrne",
+    "person-cayley": "people/cayley",
+    "cayley": "people/cayley",
+    "person-certik": "people/certik",
+    "person-chou": "people/chou",
+    "chou": "people/chou",
+    "person-clifford": "people/clifford",
+    "clifford": "people/clifford",
+    "person-de-keninck": "people/de-keninck",
+    "person-gao": "people/gao",
+    "gao": "people/gao",
+    "person-grassmann": "people/grassmann",
+    "grassmann": "people/grassmann",
+    "person-gunn": "people/gunn",
+    "person-hilbert": "people/hilbert",
+    "hilbert": "people/hilbert",
+    "persons": "people/index",
+    "person-kimberling": "people/kimberling",
+    "kimberling": "people/kimberling",
+    "person-luong": "people/luong",
+    "person-murphy": "people/murphy",
+    "person-myers": "people/myers",
+    "person-narboux": "people/narboux",
+    "person-phi": "people/phi",
+    "person-richtergebert": "people/richtergebert",
+    "richtergebert": "people/richtergebert",
+    "person-roelfs": "people/roelfs",
+    "person-rougeux": "people/rougeux",
+    "rougeux": "people/rougeux",
+    "person-sicca": "people/sicca",
+    "person-tarski": "people/tarski",
+    "tarski": "people/tarski",
+    "person-trinh": "people/trinh",
+    "trinh": "people/trinh",
+    "person-wildberger": "people/wildberger",
+    "wildberger": "people/wildberger",
+    "person-wu": "people/wu",
+    "wu": "people/wu",
+    "person-zhang": "people/zhang",
+    "zhang": "people/zhang",
+    "rosetta-01-equidistant-poles": "rosetta/01-equidistant-poles",
+    "rosetta-02-perpendicular-bisector-midpoint": "rosetta/02-perpendicular-bisector-midpoint",
+    "rosetta-03-parallel-line": "rosetta/03-parallel-line",
+    "rosetta-04-pythagoras": "rosetta/04-pythagoras",
+    "rosetta-05-triangle-centers": "rosetta/05-triangle-centers",
+    "rosetta-06-circle-power-inversion-polar": "rosetta/06-circle-power-inversion-polar",
+    "rosetta-07-projective-harmonic": "rosetta/07-projective-harmonic",
+    "rosetta-index": "rosetta/index",
+    "showcase-index": "showcase/index",
+    "showcase-isosceles_base_angles": "showcase/isosceles_base_angles",
+    "showcase-pasch": "showcase/pasch",
+    "showcase-pythagorean": "showcase/pythagorean",
+    "showcase-simson_line": "showcase/simson_line",
+    "showcase-thales_semicircle": "showcase/thales_semicircle",
+    "syntax-index": "syntax/index",
+    "system-alphageometry": "systems/alphageometry-newclid",
+    "system-byrne-1847": "systems/byrne-1847",
+    "system-cindyjs": "systems/cindyjs",
+    "system-geocoq": "systems/geocoq",
+    "system-geometor": "systems/geometor-model",
+    "systems-index": "systems/index",
+    "system-jgex": "systems/jgex-area-method",
+    "system-leaneuclid": "systems/leaneuclid",
+    "system-mathlib4": "systems/mathlib4",
+    "system-pga-cga": "systems/pga-cga",
+    "system-sympy": "systems/sympy-geometry"
+  }
+}

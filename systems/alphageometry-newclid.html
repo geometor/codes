@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/codes/codes.css?v=f4f20763" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -107,14 +107,14 @@
         <section class="level-1" id="alphageometry-newclid-yuclid-neuro-symbolic-clause-dd-ar">
         <span id="system-alphageometry"></span><h1>AlphaGeometry, Newclid &amp; Yuclid: Neuro-Symbolic Clause DD + AR<a class="headerlink" href="#alphageometry-newclid-yuclid-neuro-symbolic-clause-dd-ar" title="Link to this heading">¶</a></h1>
         <ul class="simple">
-        <li><p><strong>Repositories</strong>: <code class="docutils literal notranslate"><span class="pre">_refs/alphageometry</span></code> (<cite>https://github.com/google-deepmind/alphageometry</cite>, Apache-2.0, <a class="citation-ref" id="occ-cite-trinh2024-1" href="../bibliography.html#cite-trinh2024" data-cite="trinh2024" title="Citation: trinh2024">Trinh2024</a>) &amp; <code class="docutils literal notranslate"><span class="pre">_refs/Newclid</span></code> (<cite>https://github.com/LMCRC/Newclid</cite>, Apache-2.0, <a class="citation-ref" id="occ-cite-sicca2024-1" href="../bibliography.html#cite-sicca2024" data-cite="sicca2024" title="Citation: sicca2024">Sicca2024</a>)</p></li>
+        <li><p><strong>Repositories</strong>: <code class="docutils literal notranslate"><span class="pre">_refs/alphageometry</span></code> (<cite>https://github.com/google-deepmind/alphageometry</cite>, Apache-2.0, <a class="citation-ref" id="occ-cite-trinh2024-1" href="../bibliography.html#cite-trinh2024" data-cite="trinh2024" title="Bibliography: Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.">Trinh2024</a>) &amp; <code class="docutils literal notranslate"><span class="pre">_refs/Newclid</span></code> (<cite>https://github.com/LMCRC/Newclid</cite>, Apache-2.0, <a class="citation-ref" id="occ-cite-sicca2024-1" href="../bibliography.html#cite-sicca2024" data-cite="sicca2024" title="Bibliography: Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.">Sicca2024</a>)</p></li>
         <li><p><strong>Scale Audited</strong>: <cite>68</cite> construction stanzas (<cite>defs.txt</cite>), <cite>43</cite> Horn rules (<cite>rules.txt</cite>), <cite>30</cite> IMO benchmarks (<cite>imo_ag_30.txt</cite>), plus <code class="docutils literal notranslate"><span class="pre">Newclid</span></code>’s <cite>88</cite> constructions, <cite>92</cite> rules, GeoGebra <cite>.ggb</cite> loader, and C++20 <code class="docutils literal notranslate"><span class="pre">Yuclid</span></code> engine</p></li>
         </ul>
         <section class="level-2" id="architecture-of-dd-ar">
         <h2>1. Architecture of <code class="docutils literal notranslate"><span class="pre">DD</span> <span class="pre">+</span> <span class="pre">AR</span></code><a class="headerlink" href="#architecture-of-dd-ar" title="Link to this heading">¶</a></h2>
-        <p><a class="person-ref" id="occ-person-trinh-1" href="../people/trinh.html#person-trinh" data-person="trinh" title="Person: trinh">Trieu H. Trinh</a> et al.’s <code class="docutils literal notranslate"><span class="pre">AlphaGeometry</span></code> splits Olympiad theorem proving into two halves:</p>
+        <p><a class="person-ref" id="occ-person-trinh-1" href="../people/trinh.html" data-person="trinh" title="Trinh: Lead author of DeepMind’s AlphaGeometry (Nature, 2024), coupling symbolic DD+AR saturation with neural auxiliary-point synthesis on…">Trieu H. Trinh</a> et al.’s <code class="docutils literal notranslate"><span class="pre">AlphaGeometry</span></code> splits Olympiad theorem proving into two halves:</p>
         <ol class="arabic simple">
-        <li><p><strong>Deterministic Symbolic Closure (`DD + AR`)</strong>: Forward-chaining <a class="term-ref glossary-term" id="occ-term-deductive-database-1" href="../glossary.html#term-deductive-database" data-term="deductive-database" title="Term: deductive-database">Deductive Database</a> saturation over <cite>43</cite> Horn rules (<cite>dd.py</cite>) interleaved with sparse <cite>Fraction</cite> Gaussian elimination (<cite>ar.py</cite>) across three linear tables:</p>
+        <li><p><strong>Deterministic Symbolic Closure (`DD + AR`)</strong>: Forward-chaining <a class="term-ref glossary-term" id="occ-term-deductive-database-1" href="../glossary.html#term-deductive-database" data-term="deductive-database" title="Glossary: Foundational terms, logical paradigms, and algebraic invariants referenced across GEOMETOR Codes.">Deductive Database</a> saturation over <cite>43</cite> Horn rules (<cite>dd.py</cite>) interleaved with sparse <cite>Fraction</cite> Gaussian elimination (<cite>ar.py</cite>) across three linear tables:</p>
         <ul class="simple">
         <li><p><code class="docutils literal notranslate"><span class="pre">AngleTable</span></code> — directed line angles modulo <span class="math notranslate nohighlight">\(\pi\)</span> (<cite>d(AB) - d(CD)</cite>), making cyclic quadrilateral and parallel-angle chasing linear algebra;</p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">RatioTable</span></code> — logarithmic segment lengths (<cite>log|AB| - log|CD|</cite>), turning multiplicative <code class="docutils literal notranslate"><span class="pre">eqratio</span></code> proportions into linear equations;</p></li>
@@ -246,9 +246,10 @@
   <script src="../_static/documentation_options.js?v=e259d695"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../_static/codes/codes.js?v=2fc1b9c9"></script>

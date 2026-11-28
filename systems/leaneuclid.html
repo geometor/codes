@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=6f74f1da" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=74ac3328" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/codes/codes.css?v=f4f20763" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -107,13 +107,13 @@
         <section class="level-1" id="leaneuclid-formal-system-e">
         <span id="system-leaneuclid"></span><h1>LeanEuclid &amp; Formal System E<a class="headerlink" href="#leaneuclid-formal-system-e" title="Link to this heading">¶</a></h1>
         <ul class="simple">
-        <li><p><strong>Repository</strong>: <code class="docutils literal notranslate"><span class="pre">_refs/LeanEuclid</span></code> (<cite>https://github.com/loganrjmurphy/LeanEuclid</cite>, MIT, <a class="citation-ref" id="occ-cite-murphy2024-1" href="../bibliography.html#cite-murphy2024" data-cite="murphy2024" title="Citation: murphy2024">Murphy2024</a>)</p></li>
+        <li><p><strong>Repository</strong>: <code class="docutils literal notranslate"><span class="pre">_refs/LeanEuclid</span></code> (<cite>https://github.com/loganrjmurphy/LeanEuclid</cite>, MIT, <a class="citation-ref" id="occ-cite-murphy2024-1" href="../bibliography.html#cite-murphy2024" data-cite="murphy2024" title="Bibliography: Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.">Murphy2024</a>)</p></li>
         <li><p><strong>Scale Audited</strong>: <cite>235</cite> <code class="docutils literal notranslate"><span class="pre">.lean</span></code> files, <cite>206</cite> theorems, <cite>108</cite> axioms (<cite>SystemE/</cite>, <cite>Book/Prop01.lean</cite>–<cite>Prop48.lean</cite>, <cite>UniGeo/</cite>)</p></li>
-        <li><p><strong>Mathematical Foundation</strong>: <a class="person-ref" id="occ-person-avigad-1" href="../people/avigad.html#person-avigad" data-person="avigad" title="Person: avigad">Jeremy Avigad</a>, Edward Dean, and John Mumma’s <a class="term-ref glossary-term" id="occ-term-formal-system-e-1" href="../glossary.html#term-formal-system-e" data-term="formal-system-e" title="Term: formal-system-e">Formal System E</a> (<a class="citation-ref" id="occ-cite-avigaddeanmumma2009-1" href="../bibliography.html#cite-avigaddeanmumma2009" data-cite="avigaddeanmumma2009" title="Citation: avigaddeanmumma2009">AvigadDeanMumma2009</a>)</p></li>
+        <li><p><strong>Mathematical Foundation</strong>: <a class="person-ref" id="occ-person-avigad-1" href="../people/avigad.html" data-person="avigad" title="Avigad: Co-creator (with Edward Dean and John Mumma, 2009) of Formal System E, rehabilitating the rigor of Euclidean diagrammatic proofs.">Jeremy Avigad</a>, Edward Dean, and John Mumma’s <a class="term-ref glossary-term" id="occ-term-formal-system-e-1" href="../glossary.html#term-formal-system-e" data-term="formal-system-e" title="Glossary: Foundational terms, logical paradigms, and algebraic invariants referenced across GEOMETOR Codes.">Formal System E</a> (<a class="citation-ref" id="occ-cite-avigaddeanmumma2009-1" href="../bibliography.html#cite-avigaddeanmumma2009" data-cite="avigaddeanmumma2009" title="Bibliography: Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.">AvigadDeanMumma2009</a>)</p></li>
         </ul>
         <section class="level-2" id="ontological-deductive-architecture">
         <h2>1. Ontological &amp; Deductive Architecture<a class="headerlink" href="#ontological-deductive-architecture" title="Link to this heading">¶</a></h2>
-        <p>For two centuries after Pasch and <a class="person-ref" id="occ-person-hilbert-1" href="../people/hilbert.html#person-hilbert" data-person="hilbert" title="Person: hilbert">David Hilbert</a>, logicians treated Euclid’s reliance on diagrams—such as assuming in <cite>Book I, Proposition 1</cite> that two congruent circles intersect—as a logical flaw. Avigad, Dean, and Mumma (<cite>2009</cite>) overturned that verdict: Euclid’s diagrammatic inferences are governed by a <strong>decidable, purely topological algebra of plane separation</strong> that can be separated cleanly from explicit ruler-and-compass constructions and linear magnitude equations.</p>
+        <p>For two centuries after Pasch and <a class="person-ref" id="occ-person-hilbert-1" href="../people/hilbert.html" data-person="hilbert" title="Hilbert: Author of Grundlagen der Geometrie (1899), partitioning synthetic geometry into five independent axiom groups and constructing field…">David Hilbert</a>, logicians treated Euclid’s reliance on diagrams—such as assuming in <cite>Book I, Proposition 1</cite> that two congruent circles intersect—as a logical flaw. Avigad, Dean, and Mumma (<cite>2009</cite>) overturned that verdict: Euclid’s diagrammatic inferences are governed by a <strong>decidable, purely topological algebra of plane separation</strong> that can be separated cleanly from explicit ruler-and-compass constructions and linear magnitude equations.</p>
         <p><code class="docutils literal notranslate"><span class="pre">LeanEuclid</span></code> embeds Formal System E into Lean 4 across three distinct axiom strata (<cite>SystemE/Theory/</cite>):</p>
         <ol class="arabic simple">
         <li><p><strong>Six Primitive Sorts</strong> (<cite>Point</cite>, <cite>Line</cite>, <cite>Circle</cite>, <cite>Segment</cite>, <cite>Angle</cite>, <cite>Triangle</cite>) + <strong>30 Construction Rules</strong> (<cite>Constructions/Points.lean</cite>, <cite>Lines.lean</cite>, <cite>Circles.lean</cite>, <cite>Intersections.lean</cite>) invoked explicitly by the user via <code class="docutils literal notranslate"><span class="pre">euclid_apply</span> <span class="pre">(...)</span> <span class="pre">as</span> <span class="pre">x</span></code>.</p></li>
@@ -243,9 +243,10 @@
   <script src="../_static/documentation_options.js?v=e259d695"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-  <script src="../_static/js/collection_controls.js?v=b6b5297a"></script>
+  <script src="../_static/js/collection_controls.js?v=35d67a15"></script>
   <script src="../_static/js/collection_directory.js?v=0928c9d3"></script>
   <script src="../_static/js/geometor_interactive.js?v=219c1955"></script>
+  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../_static/codes/codes.js?v=2fc1b9c9"></script>
