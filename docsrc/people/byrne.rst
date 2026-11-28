@@ -1,4 +1,5 @@
 :type: person
+:card_ref: byrne:index
 :site_url: https://geometor.github.io/byrne/
 :github_url: https://github.com/geometor/byrne
 :excerpt: Irish civil engineer and mathematician whose landmark The First Six Books of the Elements of Euclid (Pickering / Chiswick Press, 1847) replaced vertex-letter pointers with four-color inline geometric 
