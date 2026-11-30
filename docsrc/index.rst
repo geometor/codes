@@ -16,7 +16,7 @@
    opus/index
    glossary
    people/index
-   bibliography
+   bibliography/index
    log/index
    modules/index
    changelog
