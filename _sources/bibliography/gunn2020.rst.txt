@@ -1,0 +1,17 @@
+:type: reference
+:year: 2020
+:edition_year: 2025
+:citation_key: gunn2020
+:description: Gunn, Charles, and Steven De Keninck. 'Projective Geometric Algebra: A New Framework for Doing Euclidean Geometry.' bivector.net & kingdon library, 2020–2025.
+
+.. _cite-Gunn2020:
+.. _Gunn2020:
+
+Gunn2020
+========
+
+Gunn, Charles, and Steven De Keninck. 'Projective Geometric Algebra: A New Framework for Doing Euclidean Geometry.' ``bivector.net`` & ``kingdon`` library, 2020–2025.
+
+.. citation-formats::
+
+.. backlinks::

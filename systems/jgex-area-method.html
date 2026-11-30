@@ -71,7 +71,7 @@
           <a href="../people/index.html"  >People</a>
         </li>
         <li>
-          <a href="../bibliography.html"  >Bibliography</a>
+          <a href="../bibliography/index.html"  >Bibliography</a>
         </li>
         <li>
           <a href="../glossary.html"  >Glossary</a>
@@ -108,7 +108,7 @@
         <section class="level-1" id="java-geometry-expert-jgex-chougaozhang-s-area-method">
         <span id="system-jgex"></span><h1>Java Geometry Expert (JGEX) &amp; Chou–Gao–Zhang’s Area Method<a class="headerlink" href="#java-geometry-expert-jgex-chougaozhang-s-area-method" title="Link to this heading">¶</a></h1>
         <ul class="simple">
-        <li><p><strong>Repository</strong>: <code class="docutils literal notranslate"><span class="pre">_refs/Java-Geometry-Expert</span></code> (<cite>https://github.com/yezheng1981/Java-Geometry-Expert</cite>, GPL-3.0-only, <a class="citation-ref" id="occ-cite-chougaozhang1994-1" href="../bibliography.html#cite-chougaozhang1994" data-cite="chougaozhang1994" title="Bibliography: Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.">ChouGaoZhang1994</a>, <a class="citation-ref" id="occ-cite-yechougao2011-1" href="../bibliography.html#cite-yechougao2011" data-cite="yechougao2011" title="Bibliography: Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.">YeChouGao2011</a>)</p></li>
+        <li><p><strong>Repository</strong>: <code class="docutils literal notranslate"><span class="pre">_refs/Java-Geometry-Expert</span></code> (<cite>https://github.com/yezheng1981/Java-Geometry-Expert</cite>, GPL-3.0-only, <a class="citation-ref" id="occ-cite-chougaozhang1994-1" href="../bibliography/chougaozhang1994.html" data-cite="chougaozhang1994" title="ChouGaoZhang1994 (1994): Chou, Shang-Ching, Xiao-Shan Gao, and Jing-Zhong Zhang. Machine Proofs in Geometry: Automated Production of Readable Proofs for Geometry…">ChouGaoZhang1994</a>, <a class="citation-ref" id="occ-cite-yechougao2011-1" href="../bibliography/yechougao2011.html" data-cite="yechougao2011" title="YeChouGao2011 (2008): Ye, Zheng, Shang-Ching Chou, and Xiao-Shan Gao. ‘An Introduction to Java Geometry Expert.’ In Automated Deduction in Geometry (ADG 2008)…">YeChouGao2011</a>)</p></li>
         <li><p><strong>Scale Audited</strong>: <code class="docutils literal notranslate"><span class="pre">src/main/java/gprover/</span></code> (<cite>GDD</cite>, <cite>Full</cite>, <cite>Area</cite>, <cite>Elim</cite>, <cite>CharSet</cite> Wu, <cite>PanelGB</cite> Gröbner) + hundreds of <cite>.gex</cite> theorems (<cite>exs-book/</cite>, <cite>3_JAR/</cite>, <cite>4_PYTH/</cite>)</p></li>
         <li><p><strong>Mathematical Foundation</strong>: Multi-engine synthesis uniting Deductive Databases, Full-Angles, Coordinate-Free Area/Pythagoras Elimination, Ritt–Wu Characteristic Sets, and Gröbner Bases</p></li>
         </ul>
@@ -118,7 +118,7 @@
         </section>
         <section class="level-2" id="mathematical-jewel-the-coordinate-free-area-method">
         <h2>2. Mathematical Jewel: The Coordinate-Free Area Method<a class="headerlink" href="#mathematical-jewel-the-coordinate-free-area-method" title="Link to this heading">¶</a></h2>
-        <p>Formulated by Chou, Gao, and <a class="person-ref" id="occ-person-zhang-1" href="../people/zhang.html" data-person="zhang" title="Zhang: Chinese mathematician whose signed-area pedagogy inspired the coordinate-free Area Method (Chou–Gao–Zhang, 1994).">Jing-Zhong Zhang</a> (<a class="citation-ref" id="occ-cite-chougaozhang1994-2" href="../bibliography.html#cite-chougaozhang1994" data-cite="chougaozhang1994" title="Bibliography: Primary treatises, foundational monographs, and software repositories audited in GEOMETOR Codes.">ChouGaoZhang1994</a>), the <a class="term-ref glossary-term" id="occ-term-area-method-1" href="../glossary.html#term-area-method" data-term="area-method" title="Glossary: Foundational terms, logical paradigms, and algebraic invariants referenced across GEOMETOR Codes.">Area Method</a> proves theorems <strong>without introducing Cartesian coordinates</strong> and <strong>without guessing auxiliary points</strong>, using three coordinate-free geometric quantities:</p>
+        <p>Formulated by Chou, Gao, and <a class="person-ref" id="occ-person-zhang-1" href="../people/zhang.html" data-person="zhang" title="Zhang: Chinese mathematician whose signed-area pedagogy inspired the coordinate-free Area Method (Chou–Gao–Zhang, 1994).">Jing-Zhong Zhang</a> (<a class="citation-ref" id="occ-cite-chougaozhang1994-2" href="../bibliography/chougaozhang1994.html" data-cite="chougaozhang1994" title="ChouGaoZhang1994 (1994): Chou, Shang-Ching, Xiao-Shan Gao, and Jing-Zhong Zhang. Machine Proofs in Geometry: Automated Production of Readable Proofs for Geometry…">ChouGaoZhang1994</a>), the <a class="term-ref glossary-term" id="occ-term-area-method-1" href="../glossary.html#term-area-method" data-term="area-method" title="Glossary: Foundational terms, logical paradigms, and algebraic invariants referenced across GEOMETOR Codes.">Area Method</a> proves theorems <strong>without introducing Cartesian coordinates</strong> and <strong>without guessing auxiliary points</strong>, using three coordinate-free geometric quantities:</p>
         <ol class="arabic">
         <li><p><strong>Signed Parallel Ratio</strong> <span class="math notranslate nohighlight">\(r = \overline{AB} / \overline{CD}\)</span> for parallel directed segments <span class="math notranslate nohighlight">\(AB \parallel CD\)</span>.</p></li>
         <li><p><strong>Signed Polygon Area</strong> <span class="math notranslate nohighlight">\(S_{ABC}\)</span> (and quadrilateral <span class="math notranslate nohighlight">\(S_{ABCD} = S_{ABC} + S_{ACD}\)</span>), vanishing iff <span class="math notranslate nohighlight">\(A, B, C\)</span> are collinear and satisfying the <strong>Co-Side Theorem</strong>: if <span class="math notranslate nohighlight">\(M = AB \cap PQ\)</span>, then <span class="math notranslate nohighlight">\(\overline{PM}/\overline{QM} = S_{PAB}/S_{QAB}\)</span>.</p></li>
@@ -211,6 +211,7 @@
       <ul>
         <li><a href="../types/log.html">log</a></li>
         <li><a href="../types/person.html">person</a></li>
+        <li><a href="../types/reference.html">reference</a></li>
       </ul>
     </aside>
   </div>
