@@ -1,3 +1,7 @@
+:order: 4
+:kicker: Level L3 · DD+AR Engine
+:description: Derived from 43 deduction rules with non-degeneracy side conditions verified against numeric diagrams.
+
 .. role:: raw-html(raw)
    :format: html
 

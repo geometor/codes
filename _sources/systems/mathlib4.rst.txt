@@ -1,3 +1,7 @@
+:order: 3
+:kicker: Dependent Affine Torsors · Lean 4 Kernel
+:description: General n-dimensional real inner-product and affine-space geometry verified in Lean 4.
+
 .. _system-mathlib4:
 
 ======================================================

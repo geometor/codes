@@ -1,3 +1,7 @@
+:order: 1
+:kicker: Level H · Human Readers
+:description: Follows step by step from five postulates and five common notions, checked by human readers with diagrammatic intuition.
+
 .. role:: raw-html(raw)
    :format: html
 

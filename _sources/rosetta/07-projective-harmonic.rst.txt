@@ -1,4 +1,6 @@
 :order: 7
+:kicker: Benchmark 7 · Pappus & Cross-Ratio
+:description: Pappus hexagon collinearity and projective cross-ratio invariance separating projective-native engines from metric ones.
 
 .. _rosetta-07-projective-harmonic:
 

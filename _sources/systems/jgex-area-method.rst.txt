@@ -1,3 +1,7 @@
+:order: 5
+:kicker: Coordinate-Free Invariant Elimination · Java
+:description: GDD, Full-Angle, Area Method, Wu's Method, and Gröbner basis automated theorem provers.
+
 .. _system-jgex:
 
 ====================================================================

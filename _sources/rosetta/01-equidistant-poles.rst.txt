@@ -1,4 +1,6 @@
 :order: 1
+:kicker: Benchmark 1 · Euclid I.1
+:description: Construct the equilateral triangle from two congruent circles — testing circle-circle intersection existence and root selection.
 
 .. _rosetta-01-equidistant-poles:
 

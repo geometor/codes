@@ -1,5 +1,6 @@
 :navigation: footer
-:order: 20
+:order: 25
+:nav_title: Syntax
 
 .. _syntax-index:
 

@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/codes/foundations/cards/" />
-  <meta name="description" content="One card per system, all with the same template: the seven-layer trust chain, comparison axes, a real statement in the system’s own language, findings from source audits, and references." />
+  <meta name="description" content="One card per system following a single uniform template: the seven-layer trust chain, comparison axes, a real theorem in the system’s own language, findings from source audits, and references." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="System Cards — Geometric Codes &amp; Proportions • GEOMETOR" />
-  <meta property="og:description" content="One card per system, all with the same template: the seven-layer trust chain, comparison axes, a real statement in the system’s own language, findings from source audits, and references." />
+  <meta property="og:description" content="One card per system following a single uniform template: the seven-layer trust chain, comparison axes, a real theorem in the system’s own language, findings from source audits, and references." />
   <meta property="og:url" content="https://geometor.github.io/codes/foundations/cards/" />
   <meta property="og:image" content="https://geometor.github.io/codes/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Geometric Codes &amp; Proportions — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="System Cards — Geometric Codes &amp; Proportions • GEOMETOR" />
-  <meta name="twitter:description" content="One card per system, all with the same template: the seven-layer trust chain, comparison axes, a real statement in the system’s own language, findings from source audits, and references." />
+  <meta name="twitter:description" content="One card per system following a single uniform template: the seven-layer trust chain, comparison axes, a real theorem in the system’s own language, findings from source audits, and references." />
   <meta name="twitter:image" content="https://geometor.github.io/codes/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Geometric Codes &amp; Proportions — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=7a4e6df1" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" type="text/css" href="../../_static/codes/codes.css?v=f4f20763" />
@@ -107,87 +107,309 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="system-cards">
         <span id="cards-index"></span><h1>System Cards<a class="headerlink" href="#system-cards" title="Link to this heading">¶</a></h1>
-        <p>One card per system, all with the same template: the seven-layer trust chain, comparison axes, a real statement in the system’s own language, findings from source audits, and references.</p>
-        <table class="docutils align-default">
-        <colgroup>
-        <col style="width: 16.0%" />
-        <col style="width: 9.0%" />
-        <col style="width: 16.0%" />
-        <col style="width: 59.0%" />
-        </colgroup>
-        <thead>
-        <tr class="row-odd"><th class="head"><p>System</p></th>
-        <th class="head"><p>Level</p></th>
-        <th class="head"><p>Trusted core</p></th>
-        <th class="head"><p>Why believe it?</p></th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr class="row-even"><td><p><a class="reference internal" href="euclid.html"><span class="doc">Euclid</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#e8d9b5">H</span></span></p></td>
-        <td><p>Human readers</p></td>
-        <td><p>Believe it because it follows, step by step, from five postulates and five common notions — as checked by readers, with the diagram doing silent work.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="mathlib4.html"><span class="doc">mathlib4</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#c5b3e6">L5</span></span></p></td>
-        <td><p>Lean 4 kernel</p></td>
-        <td><p>Believe it because geometry is defined from real inner-product spaces and every theorem is a kernel-checked consequence of Lean’s logic alone.</p></td>
-        </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="geocoq.html"><span class="doc">GeoCoq</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#9fd8a8">L4</span></span></p></td>
-        <td><p>Coq kernel</p></td>
-        <td><p>Believe it because the Coq kernel checked it from Tarski’s (or Hilbert’s, or Euclid’s) axioms — and GeoCoq proves those axiom systems interpret one another and hold in ℝ².</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="alphageometry.html"><span class="doc">AlphaGeometry</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#f6b26b">L3</span></span></p></td>
-        <td><p>AG DD+AR engine, Numeric diagram</p></td>
-        <td><p>Believe it because a deduction engine derived it from 43 assumed rules — with side conditions (non-collinear, same side) read off a random numeric diagram.</p></td>
-        </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="leaneuclid.html"><span class="doc">LeanEuclid</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#f6b26b">L3</span></span></p></td>
-        <td><p>Lean 4 kernel, SMT_VERIF oracle</p></td>
-        <td><p>Believe it because Lean’s kernel checked every rule application from System E’s axioms — except that premise-discharging steps are admitted by an SMT oracle axiom.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="newclid.html"><span class="doc">Newclid</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#f6b26b">L3</span></span></p></td>
-        <td><p>Newclid DDARN, SymPy simplification, Numeric diagram</p></td>
-        <td><p>Believe it because the DDARN engine derived it from a curated rule set descended from AlphaGeometry — again with numerically checked side conditions.</p></td>
-        </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="jgex.html"><span class="doc">JGEX</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#7fd1c7">L2</span></span></p></td>
-        <td><p>JGEX gprover</p></td>
-        <td><p>Believe it because the hypothesis polynomials reduce the conclusion to zero (Wu / Gröbner) — true generically, provided the printed non-degeneracy conditions hold.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="galgebra.html"><span class="doc">galgebra</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#7fd1c7">L2</span></span></p></td>
-        <td><p>GA product engines, SymPy simplification</p></td>
-        <td><p>Believe it because the multivector difference simplifies to zero for an arbitrary (possibly symbolic) metric — as far as SymPy’s simplify can tell.</p></td>
-        </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="kingdon.html"><span class="doc">kingdon</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#7fd1c7">L2</span></span></p></td>
-        <td><p>GA product engines, SymPy simplification</p></td>
-        <td><p>Believe it because the identity expands to zero in the Clifford algebra — universally, when computed symbolically without division.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="geometor_model.html"><span class="doc">geometor.model</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#9cc3f0">L1</span></span></p></td>
-        <td><p>model zero_test, SymPy simplification</p></td>
-        <td><p>Believe it because the figure is built exactly — algebraic coordinates from ruler-and-compass intersections — and every asserted relation reduces to zero.</p></td>
-        </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="sympy.html"><span class="doc">SymPy</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#9cc3f0">L1</span></span></p></td>
-        <td><p>SymPy simplification</p></td>
-        <td><p>Believe it because exact arithmetic on concrete coordinates evaluates the predicate to True — subject to SymPy’s simplification heuristics.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="cindyjs.html"><span class="doc">CindyJS</span></a></p></td>
-        <td><p><span class="raw-html"><span class="codes-status" style="background:#dcdcdc">L0</span></span></p></td>
-        <td><p>IEEE-754 floats</p></td>
-        <td><p>Believe it because it keeps looking true while you drag — floating-point projective geometry with randomized conjecture checks, and no proof.</p></td>
-        </tr>
-        </tbody>
-        </table>
-        <div class="toctree-wrapper compound">
-        </div>
-        </section>
+        <p>One card per system following a single uniform template: the seven-layer trust chain, comparison axes, a real theorem in the system’s own language, findings from source audits, and references.</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/euclid"
+                 data-card-type="article"
+                 data-title="Euclid, Elements (Heath)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Euclid, Elements (Heath) Follows step by step from five postulates and five common notions, checked by human readers with diagrammatic intuition.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="euclid.html">Euclid, Elements (Heath)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Follows step by step from five postulates and five common notions, checked by human readers with diagrammatic intuition.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/mathlib4"
+                 data-card-type="article"
+                 data-title="mathlib4 Euclidean geometry"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="mathlib4 Euclidean geometry Geometry defined from real inner-product spaces with every theorem kernel-checked in Lean’s logic alone.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="mathlib4.html">mathlib4 Euclidean geometry</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Geometry defined from real inner-product spaces with every theorem kernel-checked in Lean’s logic alone.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/geocoq"
+                 data-card-type="article"
+                 data-title="GeoCoq"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="GeoCoq Coq kernel verification over Tarski, Hilbert, and Euclid axiom systems with mutual interpretation proofs.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="geocoq.html">GeoCoq</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Coq kernel verification over Tarski, Hilbert, and Euclid axiom systems with mutual interpretation proofs.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/alphageometry"
+                 data-card-type="article"
+                 data-title="AlphaGeometry"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="AlphaGeometry Derived from 43 deduction rules with non-degeneracy side conditions verified against numeric diagrams.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="alphageometry.html">AlphaGeometry</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Derived from 43 deduction rules with non-degeneracy side conditions verified against numeric diagrams.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/leaneuclid"
+                 data-card-type="article"
+                 data-title="LeanEuclid (System E in Lean 4)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="LeanEuclid (System E in Lean 4) Lean kernel checks System E rule applications while premise discharge relies on an SMT_VERIF oracle axiom.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="leaneuclid.html">LeanEuclid (System E in Lean 4)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Lean kernel checks System E rule applications while premise discharge relies on an SMT_VERIF oracle axiom.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/newclid"
+                 data-card-type="article"
+                 data-title="Newclid"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Newclid Curated rule deduction descended from AlphaGeometry with symbolic arithmetic and numeric diagram checks.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="newclid.html">Newclid</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Curated rule deduction descended from AlphaGeometry with symbolic arithmetic and numeric diagram checks.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/jgex"
+                 data-card-type="article"
+                 data-title="Java Geometry Expert (JGEX)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Java Geometry Expert (JGEX) Hypothesis polynomials reduce the conclusion to zero generically under printed non-degeneracy conditions.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="jgex.html">Java Geometry Expert (JGEX)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Hypothesis polynomials reduce the conclusion to zero generically under printed non-degeneracy conditions.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/galgebra"
+                 data-card-type="article"
+                 data-title="galgebra (geometric algebra)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="galgebra (geometric algebra) Multivector identities simplify symbolically to zero over arbitrary metrics via SymPy.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="galgebra.html">galgebra (geometric algebra)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Multivector identities simplify symbolically to zero over arbitrary metrics via SymPy.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/kingdon"
+                 data-card-type="article"
+                 data-title="kingdon (geometric algebra)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="kingdon (geometric algebra) Clifford multivector expansion reduces identities universally to zero symbolically without division.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="kingdon.html">kingdon (geometric algebra)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Clifford multivector expansion reduces identities universally to zero symbolically without division.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/geometor_model"
+                 data-card-type="article"
+                 data-title="geometor.model"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="geometor.model Exact algebraic coordinates from ruler-and-compass intersections with asserted relations proved to zero.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="geometor_model.html">geometor.model</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Exact algebraic coordinates from ruler-and-compass intersections with asserted relations proved to zero.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/sympy"
+                 data-card-type="article"
+                 data-title="SymPy geometry"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="SymPy geometry Exact Cartesian coordinate predicates evaluated via SymPy algebraic simplification.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="sympy.html">SymPy geometry</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Exact Cartesian coordinate predicates evaluated via SymPy algebraic simplification.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="foundations/cards/cindyjs"
+                 data-card-type="article"
+                 data-title="CindyJS"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="CindyJS Interactive dynamic projective geometry using floating-point coordinates and randomized conjecture tests.">
+          <div class="content card-inner">
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="cindyjs.html">CindyJS</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Interactive dynamic projective geometry using floating-point coordinates and randomized conjecture tests.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
 
       </div>
       <footer class="book-footer">
@@ -259,9 +481,9 @@
       <ul>
         <li><a href="../../hierarchy/index.html"  >Hierarchy</a></li>
         <li><a href="../../changelog.html"  >Changelog</a></li>
-        <li><a href="../../syntax/index.html"  >Syntax Field Guide & Symbol Decoder</a></li>
-        <li><a href="../../rosetta/index.html"  >Rosetta Stone Benchmarks</a></li>
-        <li><a href="../../opus/index.html"  >Opus Coverage Matrix (69 Topics x 11 Systems)</a></li>
+        <li><a href="../../syntax/index.html"  >Syntax</a></li>
+        <li><a href="../../rosetta/index.html"  >Rosetta</a></li>
+        <li><a href="../../opus/index.html"  >Opus</a></li>
         <li><a href="https://github.com/geometor/codes" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://github.com/geometor/codes/issues" target="_blank" rel="noopener">Support</a></li>
       </ul>
@@ -283,6 +505,7 @@
   <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../../_static/codes/codes.js?v=2fc1b9c9"></script>
   <script src="../../_static/js/search_highlight.js"></script>

@@ -1,3 +1,7 @@
+:order: 12
+:kicker: Level L0 · IEEE-754 Floats
+:description: Interactive dynamic projective geometry using floating-point coordinates and randomized conjecture tests.
+
 .. role:: raw-html(raw)
    :format: html
 

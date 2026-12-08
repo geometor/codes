@@ -1,4 +1,6 @@
 :order: 5
+:kicker: Benchmark 5 · X(1)-X(5) & Euler Line
+:description: Construct incenter, centroid, circumcenter, orthocenter, and nine-point center and verify Euler line collinearity.
 
 .. _rosetta-05-triangle-centers:
 

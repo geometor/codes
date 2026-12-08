@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/codes/rosetta/" />
-  <meta name="description" content="Abstract descriptions of formal languages only go so far. To expose the true ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode seven canonical geometric…" />
+  <meta name="description" content="Abstract descriptions of formal languages only go so far. To expose the ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode seven canonical geometric…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Rosetta Stone Benchmarks — Geometric Codes &amp; Proportions • GEOMETOR" />
-  <meta property="og:description" content="Abstract descriptions of formal languages only go so far. To expose the true ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode seven canonical geometric…" />
+  <meta property="og:description" content="Abstract descriptions of formal languages only go so far. To expose the ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode seven canonical geometric…" />
   <meta property="og:url" content="https://geometor.github.io/codes/rosetta/" />
   <meta property="og:image" content="https://geometor.github.io/codes/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Geometric Codes &amp; Proportions — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Rosetta Stone Benchmarks — Geometric Codes &amp; Proportions • GEOMETOR" />
-  <meta name="twitter:description" content="Abstract descriptions of formal languages only go so far. To expose the true ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode seven canonical geometric…" />
+  <meta name="twitter:description" content="Abstract descriptions of formal languages only go so far. To expose the ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode seven canonical geometric…" />
   <meta name="twitter:image" content="https://geometor.github.io/codes/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Geometric Codes &amp; Proportions — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=7a4e6df1" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" type="text/css" href="../_static/codes/codes.css?v=f4f20763" />
@@ -88,7 +88,7 @@
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
-            <span class="book-crumb-current is-section-root" aria-current="page">Rosetta Stone Benchmarks</span>
+            <span class="book-crumb-current is-section-root" aria-current="page">Rosetta</span>
           </nav>
         </div>
         <div class="book-header-nav">
@@ -105,62 +105,1538 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="rosetta-stone-benchmarks">
         <span id="rosetta-index"></span><h1>Rosetta Stone Benchmarks<a class="headerlink" href="#rosetta-stone-benchmarks" title="Link to this heading">¶</a></h1>
-        <p>Abstract descriptions of formal languages only go so far. To expose the true ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode <strong>seven canonical geometric constructions and theorems</strong> side-by-side across all <strong>11 surveyed systems</strong> (<code class="docutils literal notranslate"><span class="pre">77</span></code> annotated implementations) paired with exact <code class="docutils literal notranslate"><span class="pre">geometor.model</span></code> <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs.</p>
-        <table class="docutils align-default">
-        <colgroup>
-        <col style="width: 8.0%" />
-        <col style="width: 28.0%" />
-        <col style="width: 30.0%" />
-        <col style="width: 34.0%" />
-        </colgroup>
-        <thead>
-        <tr class="row-odd"><th class="head"><p>#</p></th>
-        <th class="head"><p>Benchmark</p></th>
-        <th class="head"><p>GEOMETOR Signature</p></th>
-        <th class="head"><p>Architectural Stress Test</p></th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr class="row-even"><td><p>1</p></td>
-        <td><p><a class="reference internal" href="01-equidistant-poles.html#rosetta-01-equidistant-poles"><span class="std std-ref">Equidistant Poles &amp; Equilateral Triangle</span></a></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">equidistant_poles(A,</span> <span class="pre">B)</span> <span class="pre">-&gt;</span> <span class="pre">(F,</span> <span class="pre">E)</span></code></p></td>
-        <td><p>From two distinct seed points A and B, construct the two congruent circles (A, B) and (B, A) and select their intersection poles F and E to form equilateral triangle ABF. Tests whether a system can actually prove circle-circle intersection existence and select one of the two quadratic roots.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p>2</p></td>
-        <td><p><a class="reference internal" href="02-perpendicular-bisector-midpoint.html#rosetta-02-perpendicular-bisector-midpoint"><span class="std std-ref">Perpendicular Bisector &amp; Midpoint</span></a></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">perpendicular_bisector(A,</span> <span class="pre">B)</span> <span class="pre">-&gt;</span> <span class="pre">(bisector,</span> <span class="pre">midpoint)</span></code></p></td>
-        <td><p>Join the two equidistant vesica poles F and E of (A, B) and (B, A) to obtain the perpendicular bisector [E F] and intersect with [A B] to obtain the midpoint M. Contrasts synthetic kite/congruence proofs against 1-subtraction conformal duals.</p></td>
-        </tr>
-        <tr class="row-even"><td><p>3</p></td>
-        <td><p><a class="reference internal" href="03-parallel-line.html#rosetta-03-parallel-line"><span class="std std-ref">Parallel Line Through an External Point</span></a></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">parallel_line(line_AB,</span> <span class="pre">P)</span> <span class="pre">-&gt;</span> <span class="pre">line_parallel</span></code></p></td>
-        <td><p>Construct the unique Euclidean line through external point P parallel to line AB. Exposes how each system treats the Parallel Postulate, points at infinity, alternate interior angles, or rhombus symmetry.</p></td>
-        </tr>
-        <tr class="row-odd"><td><p>4</p></td>
-        <td><p><a class="reference internal" href="04-pythagoras.html#rosetta-04-pythagoras"><span class="std std-ref">Pythagorean Theorem &amp; Right-Triangle Orthogonality</span></a></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">pythagoras(A,</span> <span class="pre">B,</span> <span class="pre">C)</span> <span class="pre">-&gt;</span> <span class="pre">Q(A,</span> <span class="pre">B)</span> <span class="pre">==</span> <span class="pre">Q(A,</span> <span class="pre">C)</span> <span class="pre">+</span> <span class="pre">Q(B,</span> <span class="pre">C)</span></code></p></td>
-        <td><p>For right-angled triangle ABC (orthogonality at C), the quadrance on the hypotenuse equals the sum of the quadrances on the legs—and geometrically, the area of the hypotenuse square equals the sum of the two leg squares (Euclid’s Bride’s Chair). Exposes a stunning expressiveness cliff in AlphaGeometry!</p></td>
-        </tr>
-        <tr class="row-even"><td><p>5</p></td>
-        <td><p><a class="reference internal" href="05-triangle-centers.html#rosetta-05-triangle-centers"><span class="std std-ref">Classical Triangle Centers X(1)-X(5) &amp; Euler Line</span></a></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">triangle_centers(A,</span> <span class="pre">B,</span> <span class="pre">C)</span> <span class="pre">-&gt;</span> <span class="pre">(X1,</span> <span class="pre">X2,</span> <span class="pre">X3,</span> <span class="pre">X4,</span> <span class="pre">X5,</span> <span class="pre">euler_line)</span></code></p></td>
-        <td><p>Construct Incenter X(1), Centroid X(2), Circumcenter X(3), Orthocenter X(4), and Nine-Point Center X(5), verifying concurrency of bisectors/medians/altitudes, the 9-point circle, and the Euler line relation X(4) - X(3) = 3(X(2) - X(3)).</p></td>
-        </tr>
-        <tr class="row-odd"><td><p>6</p></td>
-        <td><p><a class="reference internal" href="06-circle-power-inversion-polar.html#rosetta-06-circle-power-inversion-polar"><span class="std std-ref">Circle Power, Radical Axis, Inversion &amp; Pole-Polar</span></a></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">circle_inversion_polar(omega,</span> <span class="pre">P)</span> <span class="pre">-&gt;</span> <span class="pre">(power,</span> <span class="pre">P_inv,</span> <span class="pre">polar_line)</span></code></p></td>
-        <td><p>For circle Ω(O, R) and point P: Steiner power |OP|^2 - R^2, radical axis of two circles, inverse point P’ on ray OP with |OP|·|OP’| = R^2, and polar line through P’ perpendicular to OP satisfying La Hire’s reciprocity (Q on polar(P) &lt;=&gt; P on polar(Q)) and harmonic range (R-, R+; P’, P) = -1.</p></td>
-        </tr>
-        <tr class="row-even"><td><p>7</p></td>
-        <td><p><a class="reference internal" href="07-projective-harmonic.html#rosetta-07-projective-harmonic"><span class="std std-ref">Projective Collinearity, Cross-Ratio &amp; Pappus Hexagon</span></a></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">pappus_hexagon(A1,</span> <span class="pre">B1,</span> <span class="pre">C1,</span> <span class="pre">A2,</span> <span class="pre">B2,</span> <span class="pre">C2)</span> <span class="pre">-&gt;</span> <span class="pre">collinear(X,</span> <span class="pre">Y,</span> <span class="pre">Z)</span></code></p></td>
-        <td><p>Given collinear triples (A1, B1, C1) and (A2, B2, C2), opposite-side intersections X = A1B2 ∩ A2B1, Y = A1C2 ∩ A2C1, Z = B1C2 ∩ B2C1 lie on the Pappus axis, and central projection preserves the 4-point cross-ratio CR(A, B; C, D). Separates projective-native engines from metric-bound ones!</p></td>
-        </tr>
-        </tbody>
-        </table>
-        <div class="toctree-wrapper compound">
-        </div>
-        </section>
+        <p>Abstract descriptions of formal languages only go so far. To expose the ontology, elegance, verbosity, and expressiveness ceilings of each architecture, we encode <strong>seven canonical geometric constructions and theorems</strong> side-by-side across all <strong>11 surveyed systems</strong> (77 annotated implementations) paired with exact <code class="docutils literal notranslate"><span class="pre">geometor.model</span></code> vector diagrams.</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="rosetta/01-equidistant-poles"
+                 data-card-type="article"
+                 data-title="Benchmark 1: Equidistant Poles &amp; Equilateral Triangle"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Benchmark 1: Equidistant Poles &amp; Equilateral Triangle Construct the equilateral triangle from two congruent circles — testing circle-circle intersection existence and root selection.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="01-equidistant-poles.html" aria-label="Benchmark 1: Equidistant Poles &amp; Equilateral Triangle">
+                <svg class="euclid-graphic euclid-thumbnail codes-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="-3.1000 -3.6000 7.7000 6.9500" width="600" height="541.6" data-graphic-id="01-seven-ontologies" data-svg-scope="s-76ea1c69">
+          <style>
+            svg[data-svg-scope="s-76ea1c69"].codes-diagram { user-select: none }
+            body.light-mode svg[data-svg-scope="s-76ea1c69"] .Point, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .Point { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-76ea1c69"] .Point.given, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .Point.given { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-76ea1c69"] .label-halo, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .label-halo { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-76ea1c69"] .label-fill, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .label-fill { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-76ea1c69"] .Line, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .Line, body.light-mode svg[data-svg-scope="s-76ea1c69"] .Segment, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .Segment { stroke: #4c566a }
+            body.light-mode svg[data-svg-scope="s-76ea1c69"] .callout-box, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .callout-box { fill: rgba(255, 255, 255, 0.92) }
+            body.light-mode svg[data-svg-scope="s-76ea1c69"] .callout-text, [data-theme="light"] svg[data-svg-scope="s-76ea1c69"] .callout-text { fill: #1a1d24 }
+            svg[data-svg-scope="s-76ea1c69"] .Line, svg[data-svg-scope="s-76ea1c69"] .Segment { stroke: #9aa5b4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.35px; fill: none; opacity: 0.84; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-76ea1c69"] .Circle { stroke: #c678dd; vector-effect: non-scaling-stroke; stroke-width: 1.45px; fill: none; opacity: 0.86; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-76ea1c69"] .Polygon { fill: rgba(97, 175, 239, 0.09); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1.85px; stroke-linejoin: round; transition: stroke-width 0.15s ease, fill-opacity 0.15s ease }
+            svg[data-svg-scope="s-76ea1c69"] .Polygon.golden { fill: rgba(229, 192, 123, 0.14); stroke: #e5c07b }
+            svg[data-svg-scope="s-76ea1c69"] .Point { fill: #e5c07b; stroke: #111318; vector-effect: non-scaling-stroke; stroke-width: 1.4px; transition: r 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-76ea1c69"] .Point.given { fill: #ffffff }
+            svg[data-svg-scope="s-76ea1c69"] .Point.result, svg[data-svg-scope="s-76ea1c69"] .Point.center, svg[data-svg-scope="s-76ea1c69"] .Point.target { fill: #00e5ff }
+            svg[data-svg-scope="s-76ea1c69"] .Point.golden { fill: #f0c674 }
+            svg[data-svg-scope="s-76ea1c69"] .Point.midpoint, svg[data-svg-scope="s-76ea1c69"] .Point.foot { fill: #98c379 }
+            svg[data-svg-scope="s-76ea1c69"] .Line.guide, svg[data-svg-scope="s-76ea1c69"] .Circle.guide, svg[data-svg-scope="s-76ea1c69"] .Segment.guide, svg[data-svg-scope="s-76ea1c69"] .Point.guide { stroke-dasharray: 4 4; opacity: 0.42; stroke-width: 0.95px }
+            svg[data-svg-scope="s-76ea1c69"] .Line.axis, svg[data-svg-scope="s-76ea1c69"] .Segment.axis, svg[data-svg-scope="s-76ea1c69"] .Line.euler, svg[data-svg-scope="s-76ea1c69"] .Segment.euler { stroke: #e06c75; stroke-width: 1.9px; opacity: 0.94 }
+            svg[data-svg-scope="s-76ea1c69"] .Line.bisector, svg[data-svg-scope="s-76ea1c69"] .Segment.bisector, svg[data-svg-scope="s-76ea1c69"] .Line.altitude, svg[data-svg-scope="s-76ea1c69"] .Segment.altitude, svg[data-svg-scope="s-76ea1c69"] .Line.median, svg[data-svg-scope="s-76ea1c69"] .Segment.median { stroke: #98c379; stroke-width: 1.5px; opacity: 0.88 }
+            svg[data-svg-scope="s-76ea1c69"] .Line.golden, svg[data-svg-scope="s-76ea1c69"] .Segment.golden, svg[data-svg-scope="s-76ea1c69"] .Circle.golden { stroke: #e5c07b; stroke-width: 1.85px }
+            svg[data-svg-scope="s-76ea1c69"] .Circle.circumcircle { stroke: #e06c75; stroke-width: 1.55px }
+            svg[data-svg-scope="s-76ea1c69"] .Circle.ninepoint { stroke: #61afef; stroke-width: 1.65px }
+            svg[data-svg-scope="s-76ea1c69"] .Circle.incircle { stroke: #e5c07b; stroke-width: 1.55px }
+            svg[data-svg-scope="s-76ea1c69"] .callout-box { fill: rgba(24, 28, 36, 0.88); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1px; rx: 3px }
+            svg[data-svg-scope="s-76ea1c69"] .callout-box.spread-box { stroke: #e5c07b }
+            svg[data-svg-scope="s-76ea1c69"] .callout-box.paradigm-box { stroke: #c678dd }
+            svg[data-svg-scope="s-76ea1c69"] .callout-text { fill: #eceff4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-76ea1c69"] .element-group { cursor: pointer }
+            svg[data-svg-scope="s-76ea1c69"] .element-group.svg-hovered .Line, svg[data-svg-scope="s-76ea1c69"] .element-group.svg-hovered .Segment, svg[data-svg-scope="s-76ea1c69"] .element-group.svg-hovered .Circle, svg[data-svg-scope="s-76ea1c69"] .element-group.svg-hovered .Polygon { stroke: #00e5ff !important; stroke-width: 2.8px !important; opacity: 1.0 !important; filter: drop-shadow(0 0 5px rgba(0, 229, 255, 0.75)) }
+            svg[data-svg-scope="s-76ea1c69"] .element-group.svg-hovered .Point { fill: #00e5ff !important; filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.9)) }
+            svg[data-svg-scope="s-76ea1c69"] .svg-control-btn { cursor: pointer }
+            svg[data-svg-scope="s-76ea1c69"] .svg-control-btn rect { fill: rgba(30, 34, 42, 0.85); stroke: #5c6370; stroke-width: 1px; vector-effect: non-scaling-stroke; rx: 3px }
+            svg[data-svg-scope="s-76ea1c69"] .svg-control-btn:hover rect { fill: rgba(55, 62, 76, 0.95); stroke: #00e5ff }
+            svg[data-svg-scope="s-76ea1c69"] .svg-control-btn text { fill: #e5e9f0; font-family: sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-76ea1c69"] svg.hide-labels .labels-layer, svg[data-svg-scope="s-76ea1c69"] svg.hide-labels .callouts-layer { display: none }
+            svg[data-svg-scope="s-76ea1c69"] svg.hide-guides .guide { display: none }
+          </style>
+          <g class="svg-viewport">
+            <g class="polygons-layer">
+            <g class="element-group"><polygon class="Polygon " points="0.0000,-0.0000 2.0000,-0.0000 1.0000,-1.7321"><title>&lt; A B F &gt;</title></polygon></g>
+            </g>
+            <g class="circles-layer">
+            <g class="element-group"><circle class="Circle " cx="0.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( A B ) (Q = 4)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="2.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( B A ) (Q = 4)</title></circle></g>
+            </g>
+            <g class="lines-layer">
+            <g class="element-group"><line class="Line " x1="-13.7500" y1="-0.0000" x2="13.7500" y2="-0.0000"><title>[ A B ]</title></line></g>
+            <g class="element-group"><path class="Segment " d="M 0.0000,-0.0000 L 0.5000,-0.8660 L 1.0000,-1.7321" data-quadrance="4"><title>/ A F / (Q = 4)</title></path></g>
+            <g class="element-group"><path class="Segment " d="M 2.0000,-0.0000 L 1.5000,-0.8660 L 1.0000,-1.7321" data-quadrance="4"><title>/ B F / (Q = 4)</title></path></g>
+            </g>
+            <g class="points-layer">
+            <g class="element-group"><circle class="Point given" cx="0.0000" cy="-0.0000" r="0.1107" data-latex-xy="(0, 0)" data-exact-xy="[0, 0]"><title>A = [0, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="2.0000" cy="-0.0000" r="0.1107" data-latex-xy="(2, 0)" data-exact-xy="[2, 0]"><title>B = [2, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="1.0000" cy="-1.7321" r="0.1107" data-latex-xy="(1, \sqrt{3})" data-exact-xy="[1, sqrt(3)]"><title>F = [1, sqrt(3)]</title></circle></g>
+            </g>
+            <g class="callouts-layer">
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-0.6353" y="-2.6225" width="3.2707" height="0.2449" /><text class="callout-text" x="1.0000" y="-2.5000" font-size="0.1580">System E: F = intersect_same_side</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-3.2775" y="-1.6225" width="3.5551" height="0.2449" /><text class="callout-text" x="-1.5000" y="-1.5000" font-size="0.1580">Tarski: Cong A B A F /\ Cong B A B F</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="2.0543" y="-1.6225" width="2.8915" height="0.2449" /><text class="callout-text" x="3.5000" y="-1.5000" font-size="0.1580">Mathlib4: dist F A = dist A B</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-2.6613" y="1.1275" width="2.3227" height="0.2449" /><text class="callout-text" x="-1.5000" y="1.2500" font-size="0.1580">2DCGA: C = P1 ^ P2 ^ P3</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="2.2913" y="1.1275" width="2.4175" height="0.2449" /><text class="callout-text" x="3.5000" y="1.2500" font-size="0.1580">CP^2: conic through I, J</text></g>
+            <g class="element-group"><rect class="callout-box spread-box" x="-0.5879" y="2.1275" width="3.1759" height="0.2449" /><text class="callout-text" x="1.0000" y="2.2500" font-size="0.1580">GEOMETOR: Q(A,F)=Q(B,F)=4, s=3/4</text></g>
+            </g>
+            <g class="labels-layer">
+            <g class="element-group"><text class="label-halo" x="0.1461" y="-0.1284" font-family="sans-serif" font-size="0.2195" font-weight="600" stroke="#111318" stroke-width="0.0549" stroke-linejoin="round" fill="none">A</text><text class="label-fill" x="0.1461" y="-0.1284" font-family="sans-serif" font-size="0.2195" font-weight="600" fill="#f0f4f8">A</text></g>
+            <g class="element-group"><text class="label-halo" x="2.1461" y="-0.1284" font-family="sans-serif" font-size="0.2195" font-weight="600" stroke="#111318" stroke-width="0.0549" stroke-linejoin="round" fill="none">B</text><text class="label-fill" x="2.1461" y="-0.1284" font-family="sans-serif" font-size="0.2195" font-weight="600" fill="#f0f4f8">B</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1461" y="-1.8604" font-family="sans-serif" font-size="0.2195" font-weight="600" stroke="#111318" stroke-width="0.0549" stroke-linejoin="round" fill="none">F</text><text class="label-fill" x="1.1461" y="-1.8604" font-family="sans-serif" font-size="0.2195" font-weight="600" fill="#f0f4f8">F</text></g>
+            </g>
+          </g>
+          <g class="svg-controls">
+            <g class="svg-control-btn" data-action="zoom-in"><rect x="1.7735" y="-3.5127" width="0.5013" height="0.3234" /><text x="2.0241" y="-3.3510" style="font-size:0.1455px">+</text></g>
+            <g class="svg-control-btn" data-action="zoom-out"><rect x="2.3330" y="-3.5127" width="0.5013" height="0.3234" /><text x="2.5836" y="-3.3510" style="font-size:0.1455px">−</text></g>
+            <g class="svg-control-btn" data-action="reset"><rect x="2.8924" y="-3.5127" width="0.5013" height="0.3234" /><text x="3.1431" y="-3.3510" style="font-size:0.1455px">⟲</text></g>
+            <g class="svg-control-btn" data-action="labels"><rect x="3.4519" y="-3.5127" width="0.5013" height="0.3234" /><text x="3.7026" y="-3.3510" style="font-size:0.1455px">Lbl</text></g>
+            <g class="svg-control-btn" data-action="guides"><rect x="4.0114" y="-3.5127" width="0.5013" height="0.3234" /><text x="4.2620" y="-3.3510" style="font-size:0.1455px">Gde</text></g>
+          </g>
+          <script>
+        (function() {
+          if (window.__codesSvgInit) return;
+          window.__codesSvgInit = true;
+
+          function initDiagram(svg) {
+            if (svg.dataset.initialized) return;
+            svg.dataset.initialized = "true";
+            const vp = svg.querySelector(".svg-viewport");
+            if (!vp) return;
+
+            let scale = 1, tx = 0, ty = 0;
+            let dragging = false, startX = 0, startY = 0;
+
+            function applyTransform() {
+              vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+            }
+
+            svg.addEventListener("wheel", function(e) {
+              e.preventDefault();
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const mx = vb.x + ((e.clientX - rect.left) / rect.width) * vb.width;
+              const my = vb.y + ((e.clientY - rect.top) / rect.height) * vb.height;
+              const factor = e.deltaY > 0 ? 1 / 1.15 : 1.15;
+              const newScale = Math.min(Math.max(scale * factor, 0.25), 12);
+              tx = mx - (mx - tx) * (newScale / scale);
+              ty = my - (my - ty) * (newScale / scale);
+              scale = newScale;
+              applyTransform();
+            }, { passive: false });
+
+            svg.addEventListener("mousedown", function(e) {
+              if (e.target.closest(".svg-controls")) return;
+              dragging = true;
+              startX = e.clientX;
+              startY = e.clientY;
+            });
+
+            window.addEventListener("mousemove", function(e) {
+              if (!dragging) return;
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const dx = ((e.clientX - startX) / rect.width) * vb.width;
+              const dy = ((e.clientY - startY) / rect.height) * vb.height;
+              startX = e.clientX;
+              startY = e.clientY;
+              tx += dx;
+              ty += dy;
+              applyTransform();
+            });
+
+            window.addEventListener("mouseup", function() {
+              dragging = false;
+            });
+
+            svg.querySelectorAll(".svg-control-btn").forEach(function(btn) {
+              btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                const action = btn.dataset.action;
+                if (action === "zoom-in") { scale = Math.min(scale * 1.25, 12); applyTransform(); }
+                else if (action === "zoom-out") { scale = Math.max(scale / 1.25, 0.25); applyTransform(); }
+                else if (action === "reset") { scale = 1; tx = 0; ty = 0; applyTransform(); }
+                else if (action === "labels") { svg.classList.toggle("hide-labels"); }
+                else if (action === "guides") { svg.classList.toggle("hide-guides"); }
+              });
+            });
+          }
+
+          function setupHoverSync() {
+            document.querySelectorAll("svg.codes-diagram").forEach(initDiagram);
+
+            document.addEventListener("mouseover", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("ref-hovered"));
+            });
+
+            document.addEventListener("mouseout", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("ref-hovered"));
+            });
+          }
+
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", setupHoverSync);
+          } else {
+            setupHoverSync();
+          }
+        })();
+        </script>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="01-equidistant-poles.html">Benchmark 1: Equidistant Poles & Equilateral Triangle</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Construct the equilateral triangle from two congruent circles — testing circle-circle intersection existence and root selection.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="rosetta/02-perpendicular-bisector-midpoint"
+                 data-card-type="article"
+                 data-title="Benchmark 2: Perpendicular Bisector &amp; Midpoint"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Benchmark 2: Perpendicular Bisector &amp; Midpoint Join the two vesica poles to form the perpendicular bisector and midpoint — contrasting synthetic congruence with conformal duals.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="02-perpendicular-bisector-midpoint.html" aria-label="Benchmark 2: Perpendicular Bisector &amp; Midpoint">
+                <svg class="euclid-graphic euclid-thumbnail codes-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="-3.2000 -3.6000 8.4000 7.2000" width="600" height="514.3" data-graphic-id="02-topological-selectors" data-svg-scope="s-cc0d9d4b">
+          <style>
+            svg[data-svg-scope="s-cc0d9d4b"].codes-diagram { user-select: none }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Point, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Point { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Point.given, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Point.given { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .label-halo, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .label-halo { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .label-fill, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .label-fill { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Line, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Line, body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Segment, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Segment { stroke: #4c566a }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .callout-box, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .callout-box { fill: rgba(255, 255, 255, 0.92) }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .callout-text, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .callout-text { fill: #1a1d24 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line, svg[data-svg-scope="s-cc0d9d4b"] .Segment { stroke: #9aa5b4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.35px; fill: none; opacity: 0.84; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle { stroke: #c678dd; vector-effect: non-scaling-stroke; stroke-width: 1.45px; fill: none; opacity: 0.86; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Polygon { fill: rgba(97, 175, 239, 0.09); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1.85px; stroke-linejoin: round; transition: stroke-width 0.15s ease, fill-opacity 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Polygon.golden { fill: rgba(229, 192, 123, 0.14); stroke: #e5c07b }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point { fill: #e5c07b; stroke: #111318; vector-effect: non-scaling-stroke; stroke-width: 1.4px; transition: r 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.given { fill: #ffffff }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.result, svg[data-svg-scope="s-cc0d9d4b"] .Point.center, svg[data-svg-scope="s-cc0d9d4b"] .Point.target { fill: #00e5ff }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.golden { fill: #f0c674 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.midpoint, svg[data-svg-scope="s-cc0d9d4b"] .Point.foot { fill: #98c379 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.guide, svg[data-svg-scope="s-cc0d9d4b"] .Circle.guide, svg[data-svg-scope="s-cc0d9d4b"] .Segment.guide, svg[data-svg-scope="s-cc0d9d4b"] .Point.guide { stroke-dasharray: 4 4; opacity: 0.42; stroke-width: 0.95px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.axis, svg[data-svg-scope="s-cc0d9d4b"] .Segment.axis, svg[data-svg-scope="s-cc0d9d4b"] .Line.euler, svg[data-svg-scope="s-cc0d9d4b"] .Segment.euler { stroke: #e06c75; stroke-width: 1.9px; opacity: 0.94 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.bisector, svg[data-svg-scope="s-cc0d9d4b"] .Segment.bisector, svg[data-svg-scope="s-cc0d9d4b"] .Line.altitude, svg[data-svg-scope="s-cc0d9d4b"] .Segment.altitude, svg[data-svg-scope="s-cc0d9d4b"] .Line.median, svg[data-svg-scope="s-cc0d9d4b"] .Segment.median { stroke: #98c379; stroke-width: 1.5px; opacity: 0.88 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.golden, svg[data-svg-scope="s-cc0d9d4b"] .Segment.golden, svg[data-svg-scope="s-cc0d9d4b"] .Circle.golden { stroke: #e5c07b; stroke-width: 1.85px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle.circumcircle { stroke: #e06c75; stroke-width: 1.55px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle.ninepoint { stroke: #61afef; stroke-width: 1.65px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle.incircle { stroke: #e5c07b; stroke-width: 1.55px }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-box { fill: rgba(24, 28, 36, 0.88); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1px; rx: 3px }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-box.spread-box { stroke: #e5c07b }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-box.paradigm-box { stroke: #c678dd }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-text { fill: #eceff4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-cc0d9d4b"] .element-group { cursor: pointer }
+            svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Line, svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Segment, svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Circle, svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Polygon { stroke: #00e5ff !important; stroke-width: 2.8px !important; opacity: 1.0 !important; filter: drop-shadow(0 0 5px rgba(0, 229, 255, 0.75)) }
+            svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Point { fill: #00e5ff !important; filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.9)) }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn { cursor: pointer }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn rect { fill: rgba(30, 34, 42, 0.85); stroke: #5c6370; stroke-width: 1px; vector-effect: non-scaling-stroke; rx: 3px }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn:hover rect { fill: rgba(55, 62, 76, 0.95); stroke: #00e5ff }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn text { fill: #e5e9f0; font-family: sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-cc0d9d4b"] svg.hide-labels .labels-layer, svg[data-svg-scope="s-cc0d9d4b"] svg.hide-labels .callouts-layer { display: none }
+            svg[data-svg-scope="s-cc0d9d4b"] svg.hide-guides .guide { display: none }
+          </style>
+          <g class="svg-viewport">
+            <g class="polygons-layer">
+            </g>
+            <g class="circles-layer">
+            <g class="element-group"><circle class="Circle " cx="0.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( A B ) (Q = 4)</title></circle></g>
+            <g class="element-group"><circle class="Circle " cx="2.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( B A ) (Q = 4)</title></circle></g>
+            </g>
+            <g class="lines-layer">
+            <g class="element-group"><line class="Line " x1="-15.0000" y1="-0.0000" x2="15.0000" y2="-0.0000"><title>[ A B ]</title></line></g>
+            <g class="element-group"><line class="Line bisector" x1="1.0000" y1="16.7321" x2="1.0000" y2="-13.2679"><title>[ E F ]</title></line></g>
+            </g>
+            <g class="points-layer">
+            <g class="element-group"><circle class="Point given" cx="0.0000" cy="-0.0000" r="0.1208" data-latex-xy="(0, 0)" data-exact-xy="[0, 0]"><title>A = [0, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="2.0000" cy="-0.0000" r="0.1208" data-latex-xy="(2, 0)" data-exact-xy="[2, 0]"><title>B = [2, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="1.0000" cy="-1.7321" r="0.1208" data-latex-xy="(1, \sqrt{3})" data-exact-xy="[1, sqrt(3)]"><title>F = [1, sqrt(3)]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="1.0000" cy="1.7321" r="0.1208" data-latex-xy="(1, - \sqrt{3})" data-exact-xy="[1, -sqrt(3)]"><title>E = [1, -sqrt(3)]</title></circle></g>
+            <g class="element-group"><circle class="Point target" cx="-2.0000" cy="-0.0000" r="0.0966" data-latex-xy="(-2, 0)" data-exact-xy="[-2, 0]"><title>C = [-2, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point target" cx="4.0000" cy="-0.0000" r="0.0966" data-latex-xy="(4, 0)" data-exact-xy="[4, 0]"><title>D = [4, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="1.0000" cy="-0.0000" r="0.0966" data-latex-xy="(1, 0)" data-exact-xy="[1, 0]"><title>M = [1, 0]</title></circle></g>
+            </g>
+            <g class="callouts-layer">
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-0.4737" y="-2.5336" width="2.9475" height="0.2672" /><text class="callout-text" x="1.0000" y="-2.4000" font-size="0.1724">side_of=(A,B,+1) | sameSide</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-0.7323" y="2.2664" width="3.4646" height="0.2672" /><text class="callout-text" x="1.0000" y="2.4000" font-size="0.1724">side_of=(A,B,-1) | opposingSides</text></g>
+            <g class="element-group"><rect class="callout-box spread-box" x="0.2502" y="0.4664" width="1.4996" height="0.2672" /><text class="callout-text" x="1.0000" y="0.6000" font-size="0.1724">between=(A,B)</text></g>
+            <g class="element-group"><rect class="callout-box" x="3.3019" y="-0.9336" width="1.3962" height="0.2672" /><text class="callout-text" x="4.0000" y="-0.8000" font-size="0.1724">beyond=(A,B)</text></g>
+            <g class="element-group"><rect class="callout-box" x="-2.6981" y="-0.9336" width="1.3962" height="0.2672" /><text class="callout-text" x="-2.0000" y="-0.8000" font-size="0.1724">other_than=B</text></g>
+            </g>
+            <g class="labels-layer">
+            <g class="element-group"><text class="label-halo" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">A</text><text class="label-fill" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">A</text></g>
+            <g class="element-group"><text class="label-halo" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">B</text><text class="label-fill" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">B</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="-1.8721" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">F</text><text class="label-fill" x="1.1594" y="-1.8721" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">F</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="1.5920" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">E</text><text class="label-fill" x="1.1594" y="1.5920" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">E</text></g>
+            <g class="element-group"><text class="label-halo" x="-1.8406" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">C</text><text class="label-fill" x="-1.8406" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">C</text></g>
+            <g class="element-group"><text class="label-halo" x="4.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">D</text><text class="label-fill" x="4.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">D</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">M</text><text class="label-fill" x="1.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">M</text></g>
+            </g>
+          </g>
+          <g class="svg-controls">
+            <g class="svg-control-btn" data-action="zoom-in"><rect x="2.1165" y="-3.5047" width="0.5468" height="0.3528" /><text x="2.3899" y="-3.3283" style="font-size:0.1588px">+</text></g>
+            <g class="svg-control-btn" data-action="zoom-out"><rect x="2.7269" y="-3.5047" width="0.5468" height="0.3528" /><text x="3.0003" y="-3.3283" style="font-size:0.1588px">−</text></g>
+            <g class="svg-control-btn" data-action="reset"><rect x="3.3372" y="-3.5047" width="0.5468" height="0.3528" /><text x="3.6106" y="-3.3283" style="font-size:0.1588px">⟲</text></g>
+            <g class="svg-control-btn" data-action="labels"><rect x="3.9476" y="-3.5047" width="0.5468" height="0.3528" /><text x="4.2210" y="-3.3283" style="font-size:0.1588px">Lbl</text></g>
+            <g class="svg-control-btn" data-action="guides"><rect x="4.5579" y="-3.5047" width="0.5468" height="0.3528" /><text x="4.8313" y="-3.3283" style="font-size:0.1588px">Gde</text></g>
+          </g>
+          <script>
+        (function() {
+          if (window.__codesSvgInit) return;
+          window.__codesSvgInit = true;
+
+          function initDiagram(svg) {
+            if (svg.dataset.initialized) return;
+            svg.dataset.initialized = "true";
+            const vp = svg.querySelector(".svg-viewport");
+            if (!vp) return;
+
+            let scale = 1, tx = 0, ty = 0;
+            let dragging = false, startX = 0, startY = 0;
+
+            function applyTransform() {
+              vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+            }
+
+            svg.addEventListener("wheel", function(e) {
+              e.preventDefault();
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const mx = vb.x + ((e.clientX - rect.left) / rect.width) * vb.width;
+              const my = vb.y + ((e.clientY - rect.top) / rect.height) * vb.height;
+              const factor = e.deltaY > 0 ? 1 / 1.15 : 1.15;
+              const newScale = Math.min(Math.max(scale * factor, 0.25), 12);
+              tx = mx - (mx - tx) * (newScale / scale);
+              ty = my - (my - ty) * (newScale / scale);
+              scale = newScale;
+              applyTransform();
+            }, { passive: false });
+
+            svg.addEventListener("mousedown", function(e) {
+              if (e.target.closest(".svg-controls")) return;
+              dragging = true;
+              startX = e.clientX;
+              startY = e.clientY;
+            });
+
+            window.addEventListener("mousemove", function(e) {
+              if (!dragging) return;
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const dx = ((e.clientX - startX) / rect.width) * vb.width;
+              const dy = ((e.clientY - startY) / rect.height) * vb.height;
+              startX = e.clientX;
+              startY = e.clientY;
+              tx += dx;
+              ty += dy;
+              applyTransform();
+            });
+
+            window.addEventListener("mouseup", function() {
+              dragging = false;
+            });
+
+            svg.querySelectorAll(".svg-control-btn").forEach(function(btn) {
+              btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                const action = btn.dataset.action;
+                if (action === "zoom-in") { scale = Math.min(scale * 1.25, 12); applyTransform(); }
+                else if (action === "zoom-out") { scale = Math.max(scale / 1.25, 0.25); applyTransform(); }
+                else if (action === "reset") { scale = 1; tx = 0; ty = 0; applyTransform(); }
+                else if (action === "labels") { svg.classList.toggle("hide-labels"); }
+                else if (action === "guides") { svg.classList.toggle("hide-guides"); }
+              });
+            });
+          }
+
+          function setupHoverSync() {
+            document.querySelectorAll("svg.codes-diagram").forEach(initDiagram);
+
+            document.addEventListener("mouseover", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("ref-hovered"));
+            });
+
+            document.addEventListener("mouseout", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("ref-hovered"));
+            });
+          }
+
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", setupHoverSync);
+          } else {
+            setupHoverSync();
+          }
+        })();
+        </script>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="02-perpendicular-bisector-midpoint.html">Benchmark 2: Perpendicular Bisector & Midpoint</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Join the two vesica poles to form the perpendicular bisector and midpoint — contrasting synthetic congruence with conformal duals.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="rosetta/03-parallel-line"
+                 data-card-type="article"
+                 data-title="Benchmark 3: Parallel Line Through an External Point"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Benchmark 3: Parallel Line Through an External Point Construct the unique Euclidean parallel through an external point — exposing points at infinity and angle axioms.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="03-parallel-line.html" aria-label="Benchmark 3: Parallel Line Through an External Point">
+                <svg class="euclid-graphic euclid-thumbnail codes-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="-3.2000 -3.6000 8.4000 7.2000" width="600" height="514.3" data-graphic-id="02-topological-selectors" data-svg-scope="s-cc0d9d4b">
+          <style>
+            svg[data-svg-scope="s-cc0d9d4b"].codes-diagram { user-select: none }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Point, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Point { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Point.given, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Point.given { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .label-halo, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .label-halo { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .label-fill, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .label-fill { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Line, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Line, body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .Segment, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .Segment { stroke: #4c566a }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .callout-box, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .callout-box { fill: rgba(255, 255, 255, 0.92) }
+            body.light-mode svg[data-svg-scope="s-cc0d9d4b"] .callout-text, [data-theme="light"] svg[data-svg-scope="s-cc0d9d4b"] .callout-text { fill: #1a1d24 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line, svg[data-svg-scope="s-cc0d9d4b"] .Segment { stroke: #9aa5b4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.35px; fill: none; opacity: 0.84; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle { stroke: #c678dd; vector-effect: non-scaling-stroke; stroke-width: 1.45px; fill: none; opacity: 0.86; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Polygon { fill: rgba(97, 175, 239, 0.09); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1.85px; stroke-linejoin: round; transition: stroke-width 0.15s ease, fill-opacity 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Polygon.golden { fill: rgba(229, 192, 123, 0.14); stroke: #e5c07b }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point { fill: #e5c07b; stroke: #111318; vector-effect: non-scaling-stroke; stroke-width: 1.4px; transition: r 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.given { fill: #ffffff }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.result, svg[data-svg-scope="s-cc0d9d4b"] .Point.center, svg[data-svg-scope="s-cc0d9d4b"] .Point.target { fill: #00e5ff }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.golden { fill: #f0c674 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Point.midpoint, svg[data-svg-scope="s-cc0d9d4b"] .Point.foot { fill: #98c379 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.guide, svg[data-svg-scope="s-cc0d9d4b"] .Circle.guide, svg[data-svg-scope="s-cc0d9d4b"] .Segment.guide, svg[data-svg-scope="s-cc0d9d4b"] .Point.guide { stroke-dasharray: 4 4; opacity: 0.42; stroke-width: 0.95px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.axis, svg[data-svg-scope="s-cc0d9d4b"] .Segment.axis, svg[data-svg-scope="s-cc0d9d4b"] .Line.euler, svg[data-svg-scope="s-cc0d9d4b"] .Segment.euler { stroke: #e06c75; stroke-width: 1.9px; opacity: 0.94 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.bisector, svg[data-svg-scope="s-cc0d9d4b"] .Segment.bisector, svg[data-svg-scope="s-cc0d9d4b"] .Line.altitude, svg[data-svg-scope="s-cc0d9d4b"] .Segment.altitude, svg[data-svg-scope="s-cc0d9d4b"] .Line.median, svg[data-svg-scope="s-cc0d9d4b"] .Segment.median { stroke: #98c379; stroke-width: 1.5px; opacity: 0.88 }
+            svg[data-svg-scope="s-cc0d9d4b"] .Line.golden, svg[data-svg-scope="s-cc0d9d4b"] .Segment.golden, svg[data-svg-scope="s-cc0d9d4b"] .Circle.golden { stroke: #e5c07b; stroke-width: 1.85px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle.circumcircle { stroke: #e06c75; stroke-width: 1.55px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle.ninepoint { stroke: #61afef; stroke-width: 1.65px }
+            svg[data-svg-scope="s-cc0d9d4b"] .Circle.incircle { stroke: #e5c07b; stroke-width: 1.55px }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-box { fill: rgba(24, 28, 36, 0.88); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1px; rx: 3px }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-box.spread-box { stroke: #e5c07b }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-box.paradigm-box { stroke: #c678dd }
+            svg[data-svg-scope="s-cc0d9d4b"] .callout-text { fill: #eceff4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-cc0d9d4b"] .element-group { cursor: pointer }
+            svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Line, svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Segment, svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Circle, svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Polygon { stroke: #00e5ff !important; stroke-width: 2.8px !important; opacity: 1.0 !important; filter: drop-shadow(0 0 5px rgba(0, 229, 255, 0.75)) }
+            svg[data-svg-scope="s-cc0d9d4b"] .element-group.svg-hovered .Point { fill: #00e5ff !important; filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.9)) }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn { cursor: pointer }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn rect { fill: rgba(30, 34, 42, 0.85); stroke: #5c6370; stroke-width: 1px; vector-effect: non-scaling-stroke; rx: 3px }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn:hover rect { fill: rgba(55, 62, 76, 0.95); stroke: #00e5ff }
+            svg[data-svg-scope="s-cc0d9d4b"] .svg-control-btn text { fill: #e5e9f0; font-family: sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-cc0d9d4b"] svg.hide-labels .labels-layer, svg[data-svg-scope="s-cc0d9d4b"] svg.hide-labels .callouts-layer { display: none }
+            svg[data-svg-scope="s-cc0d9d4b"] svg.hide-guides .guide { display: none }
+          </style>
+          <g class="svg-viewport">
+            <g class="polygons-layer">
+            </g>
+            <g class="circles-layer">
+            <g class="element-group"><circle class="Circle " cx="0.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( A B ) (Q = 4)</title></circle></g>
+            <g class="element-group"><circle class="Circle " cx="2.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( B A ) (Q = 4)</title></circle></g>
+            </g>
+            <g class="lines-layer">
+            <g class="element-group"><line class="Line " x1="-15.0000" y1="-0.0000" x2="15.0000" y2="-0.0000"><title>[ A B ]</title></line></g>
+            <g class="element-group"><line class="Line bisector" x1="1.0000" y1="16.7321" x2="1.0000" y2="-13.2679"><title>[ E F ]</title></line></g>
+            </g>
+            <g class="points-layer">
+            <g class="element-group"><circle class="Point given" cx="0.0000" cy="-0.0000" r="0.1208" data-latex-xy="(0, 0)" data-exact-xy="[0, 0]"><title>A = [0, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="2.0000" cy="-0.0000" r="0.1208" data-latex-xy="(2, 0)" data-exact-xy="[2, 0]"><title>B = [2, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="1.0000" cy="-1.7321" r="0.1208" data-latex-xy="(1, \sqrt{3})" data-exact-xy="[1, sqrt(3)]"><title>F = [1, sqrt(3)]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="1.0000" cy="1.7321" r="0.1208" data-latex-xy="(1, - \sqrt{3})" data-exact-xy="[1, -sqrt(3)]"><title>E = [1, -sqrt(3)]</title></circle></g>
+            <g class="element-group"><circle class="Point target" cx="-2.0000" cy="-0.0000" r="0.0966" data-latex-xy="(-2, 0)" data-exact-xy="[-2, 0]"><title>C = [-2, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point target" cx="4.0000" cy="-0.0000" r="0.0966" data-latex-xy="(4, 0)" data-exact-xy="[4, 0]"><title>D = [4, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="1.0000" cy="-0.0000" r="0.0966" data-latex-xy="(1, 0)" data-exact-xy="[1, 0]"><title>M = [1, 0]</title></circle></g>
+            </g>
+            <g class="callouts-layer">
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-0.4737" y="-2.5336" width="2.9475" height="0.2672" /><text class="callout-text" x="1.0000" y="-2.4000" font-size="0.1724">side_of=(A,B,+1) | sameSide</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-0.7323" y="2.2664" width="3.4646" height="0.2672" /><text class="callout-text" x="1.0000" y="2.4000" font-size="0.1724">side_of=(A,B,-1) | opposingSides</text></g>
+            <g class="element-group"><rect class="callout-box spread-box" x="0.2502" y="0.4664" width="1.4996" height="0.2672" /><text class="callout-text" x="1.0000" y="0.6000" font-size="0.1724">between=(A,B)</text></g>
+            <g class="element-group"><rect class="callout-box" x="3.3019" y="-0.9336" width="1.3962" height="0.2672" /><text class="callout-text" x="4.0000" y="-0.8000" font-size="0.1724">beyond=(A,B)</text></g>
+            <g class="element-group"><rect class="callout-box" x="-2.6981" y="-0.9336" width="1.3962" height="0.2672" /><text class="callout-text" x="-2.0000" y="-0.8000" font-size="0.1724">other_than=B</text></g>
+            </g>
+            <g class="labels-layer">
+            <g class="element-group"><text class="label-halo" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">A</text><text class="label-fill" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">A</text></g>
+            <g class="element-group"><text class="label-halo" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">B</text><text class="label-fill" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">B</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="-1.8721" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">F</text><text class="label-fill" x="1.1594" y="-1.8721" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">F</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="1.5920" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">E</text><text class="label-fill" x="1.1594" y="1.5920" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">E</text></g>
+            <g class="element-group"><text class="label-halo" x="-1.8406" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">C</text><text class="label-fill" x="-1.8406" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">C</text></g>
+            <g class="element-group"><text class="label-halo" x="4.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">D</text><text class="label-fill" x="4.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">D</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">M</text><text class="label-fill" x="1.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">M</text></g>
+            </g>
+          </g>
+          <g class="svg-controls">
+            <g class="svg-control-btn" data-action="zoom-in"><rect x="2.1165" y="-3.5047" width="0.5468" height="0.3528" /><text x="2.3899" y="-3.3283" style="font-size:0.1588px">+</text></g>
+            <g class="svg-control-btn" data-action="zoom-out"><rect x="2.7269" y="-3.5047" width="0.5468" height="0.3528" /><text x="3.0003" y="-3.3283" style="font-size:0.1588px">−</text></g>
+            <g class="svg-control-btn" data-action="reset"><rect x="3.3372" y="-3.5047" width="0.5468" height="0.3528" /><text x="3.6106" y="-3.3283" style="font-size:0.1588px">⟲</text></g>
+            <g class="svg-control-btn" data-action="labels"><rect x="3.9476" y="-3.5047" width="0.5468" height="0.3528" /><text x="4.2210" y="-3.3283" style="font-size:0.1588px">Lbl</text></g>
+            <g class="svg-control-btn" data-action="guides"><rect x="4.5579" y="-3.5047" width="0.5468" height="0.3528" /><text x="4.8313" y="-3.3283" style="font-size:0.1588px">Gde</text></g>
+          </g>
+          <script>
+        (function() {
+          if (window.__codesSvgInit) return;
+          window.__codesSvgInit = true;
+
+          function initDiagram(svg) {
+            if (svg.dataset.initialized) return;
+            svg.dataset.initialized = "true";
+            const vp = svg.querySelector(".svg-viewport");
+            if (!vp) return;
+
+            let scale = 1, tx = 0, ty = 0;
+            let dragging = false, startX = 0, startY = 0;
+
+            function applyTransform() {
+              vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+            }
+
+            svg.addEventListener("wheel", function(e) {
+              e.preventDefault();
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const mx = vb.x + ((e.clientX - rect.left) / rect.width) * vb.width;
+              const my = vb.y + ((e.clientY - rect.top) / rect.height) * vb.height;
+              const factor = e.deltaY > 0 ? 1 / 1.15 : 1.15;
+              const newScale = Math.min(Math.max(scale * factor, 0.25), 12);
+              tx = mx - (mx - tx) * (newScale / scale);
+              ty = my - (my - ty) * (newScale / scale);
+              scale = newScale;
+              applyTransform();
+            }, { passive: false });
+
+            svg.addEventListener("mousedown", function(e) {
+              if (e.target.closest(".svg-controls")) return;
+              dragging = true;
+              startX = e.clientX;
+              startY = e.clientY;
+            });
+
+            window.addEventListener("mousemove", function(e) {
+              if (!dragging) return;
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const dx = ((e.clientX - startX) / rect.width) * vb.width;
+              const dy = ((e.clientY - startY) / rect.height) * vb.height;
+              startX = e.clientX;
+              startY = e.clientY;
+              tx += dx;
+              ty += dy;
+              applyTransform();
+            });
+
+            window.addEventListener("mouseup", function() {
+              dragging = false;
+            });
+
+            svg.querySelectorAll(".svg-control-btn").forEach(function(btn) {
+              btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                const action = btn.dataset.action;
+                if (action === "zoom-in") { scale = Math.min(scale * 1.25, 12); applyTransform(); }
+                else if (action === "zoom-out") { scale = Math.max(scale / 1.25, 0.25); applyTransform(); }
+                else if (action === "reset") { scale = 1; tx = 0; ty = 0; applyTransform(); }
+                else if (action === "labels") { svg.classList.toggle("hide-labels"); }
+                else if (action === "guides") { svg.classList.toggle("hide-guides"); }
+              });
+            });
+          }
+
+          function setupHoverSync() {
+            document.querySelectorAll("svg.codes-diagram").forEach(initDiagram);
+
+            document.addEventListener("mouseover", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("ref-hovered"));
+            });
+
+            document.addEventListener("mouseout", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("ref-hovered"));
+            });
+          }
+
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", setupHoverSync);
+          } else {
+            setupHoverSync();
+          }
+        })();
+        </script>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="03-parallel-line.html">Benchmark 3: Parallel Line Through an External Point</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Construct the unique Euclidean parallel through an external point — exposing points at infinity and angle axioms.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="rosetta/04-pythagoras"
+                 data-card-type="article"
+                 data-title="Benchmark 4: Pythagorean Theorem &amp; Right-Triangle Orthogonality"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Benchmark 4: Pythagorean Theorem &amp; Right-Triangle Orthogonality Right-triangle quadrance identity and Bride’s Chair area proof — exposing expressiveness cliffs across formal engines.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="04-pythagoras.html" aria-label="Benchmark 4: Pythagorean Theorem &amp; Right-Triangle Orthogonality">
+                <svg class="euclid-graphic euclid-thumbnail codes-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="-1.5200 -3.9200 6.4400 5.5400" width="600" height="516.1" data-graphic-id="04-torsor-oangle-spread" data-svg-scope="s-5ee6afb2">
+          <style>
+            svg[data-svg-scope="s-5ee6afb2"].codes-diagram { user-select: none }
+            body.light-mode svg[data-svg-scope="s-5ee6afb2"] .Point, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .Point { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-5ee6afb2"] .Point.given, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .Point.given { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-5ee6afb2"] .label-halo, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .label-halo { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-5ee6afb2"] .label-fill, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .label-fill { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-5ee6afb2"] .Line, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .Line, body.light-mode svg[data-svg-scope="s-5ee6afb2"] .Segment, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .Segment { stroke: #4c566a }
+            body.light-mode svg[data-svg-scope="s-5ee6afb2"] .callout-box, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .callout-box { fill: rgba(255, 255, 255, 0.92) }
+            body.light-mode svg[data-svg-scope="s-5ee6afb2"] .callout-text, [data-theme="light"] svg[data-svg-scope="s-5ee6afb2"] .callout-text { fill: #1a1d24 }
+            svg[data-svg-scope="s-5ee6afb2"] .Line, svg[data-svg-scope="s-5ee6afb2"] .Segment { stroke: #9aa5b4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.35px; fill: none; opacity: 0.84; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-5ee6afb2"] .Circle { stroke: #c678dd; vector-effect: non-scaling-stroke; stroke-width: 1.45px; fill: none; opacity: 0.86; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-5ee6afb2"] .Polygon { fill: rgba(97, 175, 239, 0.09); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1.85px; stroke-linejoin: round; transition: stroke-width 0.15s ease, fill-opacity 0.15s ease }
+            svg[data-svg-scope="s-5ee6afb2"] .Polygon.golden { fill: rgba(229, 192, 123, 0.14); stroke: #e5c07b }
+            svg[data-svg-scope="s-5ee6afb2"] .Point { fill: #e5c07b; stroke: #111318; vector-effect: non-scaling-stroke; stroke-width: 1.4px; transition: r 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-5ee6afb2"] .Point.given { fill: #ffffff }
+            svg[data-svg-scope="s-5ee6afb2"] .Point.result, svg[data-svg-scope="s-5ee6afb2"] .Point.center, svg[data-svg-scope="s-5ee6afb2"] .Point.target { fill: #00e5ff }
+            svg[data-svg-scope="s-5ee6afb2"] .Point.golden { fill: #f0c674 }
+            svg[data-svg-scope="s-5ee6afb2"] .Point.midpoint, svg[data-svg-scope="s-5ee6afb2"] .Point.foot { fill: #98c379 }
+            svg[data-svg-scope="s-5ee6afb2"] .Line.guide, svg[data-svg-scope="s-5ee6afb2"] .Circle.guide, svg[data-svg-scope="s-5ee6afb2"] .Segment.guide, svg[data-svg-scope="s-5ee6afb2"] .Point.guide { stroke-dasharray: 4 4; opacity: 0.42; stroke-width: 0.95px }
+            svg[data-svg-scope="s-5ee6afb2"] .Line.axis, svg[data-svg-scope="s-5ee6afb2"] .Segment.axis, svg[data-svg-scope="s-5ee6afb2"] .Line.euler, svg[data-svg-scope="s-5ee6afb2"] .Segment.euler { stroke: #e06c75; stroke-width: 1.9px; opacity: 0.94 }
+            svg[data-svg-scope="s-5ee6afb2"] .Line.bisector, svg[data-svg-scope="s-5ee6afb2"] .Segment.bisector, svg[data-svg-scope="s-5ee6afb2"] .Line.altitude, svg[data-svg-scope="s-5ee6afb2"] .Segment.altitude, svg[data-svg-scope="s-5ee6afb2"] .Line.median, svg[data-svg-scope="s-5ee6afb2"] .Segment.median { stroke: #98c379; stroke-width: 1.5px; opacity: 0.88 }
+            svg[data-svg-scope="s-5ee6afb2"] .Line.golden, svg[data-svg-scope="s-5ee6afb2"] .Segment.golden, svg[data-svg-scope="s-5ee6afb2"] .Circle.golden { stroke: #e5c07b; stroke-width: 1.85px }
+            svg[data-svg-scope="s-5ee6afb2"] .Circle.circumcircle { stroke: #e06c75; stroke-width: 1.55px }
+            svg[data-svg-scope="s-5ee6afb2"] .Circle.ninepoint { stroke: #61afef; stroke-width: 1.65px }
+            svg[data-svg-scope="s-5ee6afb2"] .Circle.incircle { stroke: #e5c07b; stroke-width: 1.55px }
+            svg[data-svg-scope="s-5ee6afb2"] .callout-box { fill: rgba(24, 28, 36, 0.88); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1px; rx: 3px }
+            svg[data-svg-scope="s-5ee6afb2"] .callout-box.spread-box { stroke: #e5c07b }
+            svg[data-svg-scope="s-5ee6afb2"] .callout-box.paradigm-box { stroke: #c678dd }
+            svg[data-svg-scope="s-5ee6afb2"] .callout-text { fill: #eceff4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-5ee6afb2"] .element-group { cursor: pointer }
+            svg[data-svg-scope="s-5ee6afb2"] .element-group.svg-hovered .Line, svg[data-svg-scope="s-5ee6afb2"] .element-group.svg-hovered .Segment, svg[data-svg-scope="s-5ee6afb2"] .element-group.svg-hovered .Circle, svg[data-svg-scope="s-5ee6afb2"] .element-group.svg-hovered .Polygon { stroke: #00e5ff !important; stroke-width: 2.8px !important; opacity: 1.0 !important; filter: drop-shadow(0 0 5px rgba(0, 229, 255, 0.75)) }
+            svg[data-svg-scope="s-5ee6afb2"] .element-group.svg-hovered .Point { fill: #00e5ff !important; filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.9)) }
+            svg[data-svg-scope="s-5ee6afb2"] .svg-control-btn { cursor: pointer }
+            svg[data-svg-scope="s-5ee6afb2"] .svg-control-btn rect { fill: rgba(30, 34, 42, 0.85); stroke: #5c6370; stroke-width: 1px; vector-effect: non-scaling-stroke; rx: 3px }
+            svg[data-svg-scope="s-5ee6afb2"] .svg-control-btn:hover rect { fill: rgba(55, 62, 76, 0.95); stroke: #00e5ff }
+            svg[data-svg-scope="s-5ee6afb2"] .svg-control-btn text { fill: #e5e9f0; font-family: sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-5ee6afb2"] svg.hide-labels .labels-layer, svg[data-svg-scope="s-5ee6afb2"] svg.hide-labels .callouts-layer { display: none }
+            svg[data-svg-scope="s-5ee6afb2"] svg.hide-guides .guide { display: none }
+          </style>
+          <g class="svg-viewport">
+            <g class="polygons-layer">
+            <g class="element-group"><polygon class="Polygon " points="0.0000,-0.0000 4.0000,-0.0000 1.0000,-3.0000"><title>&lt; A B C &gt;</title></polygon></g>
+            </g>
+            <g class="circles-layer">
+            <g class="element-group"><circle class="Circle guide" cx="1.0000" cy="-3.0000" r="3.1623" data-quadrance="10"><title>( C A ) (Q = 10)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="0.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( A D ) (Q = 4)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="2.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( D A ) (Q = 4)</title></circle></g>
+            </g>
+            <g class="lines-layer">
+            <g class="element-group"><line class="Line guide" x1="-11.5000" y1="-0.0000" x2="11.5000" y2="-0.0000"><title>[ A B ]</title></line></g>
+            <g class="element-group"><line class="Line bisector" x1="1.0000" y1="-13.2321" x2="1.0000" y2="9.7679"><title>[ C H ]</title></line></g>
+            <g class="element-group"><path class="Segment axis" d="M 0.0000,-0.0000 L 2.0000,-0.0000 L 4.0000,-0.0000" data-quadrance="16"><title>/ A B / (Q = 16)</title></path></g>
+            <g class="element-group"><path class="Segment golden" d="M 0.0000,-0.0000 L 0.5000,-1.5000 L 1.0000,-3.0000" data-quadrance="10"><title>/ A C / (Q = 10)</title></path></g>
+            <g class="element-group"><path class="Segment " d="M 4.0000,-0.0000 L 2.5000,-1.5000 L 1.0000,-3.0000" data-quadrance="18"><title>/ B C / (Q = 18)</title></path></g>
+            <g class="element-group"><path class="Segment altitude" d="M 1.0000,-3.0000 L 1.0000,-1.5000 L 1.0000,-0.0000" data-quadrance="9"><title>/ C H / (Q = 9)</title></path></g>
+            </g>
+            <g class="points-layer">
+            <g class="element-group"><circle class="Point given" cx="0.0000" cy="-0.0000" r="0.0926" data-latex-xy="(0, 0)" data-exact-xy="[0, 0]"><title>A = [0, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="4.0000" cy="-0.0000" r="0.0926" data-latex-xy="(4, 0)" data-exact-xy="[4, 0]"><title>B = [4, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="1.0000" cy="-3.0000" r="0.0926" data-latex-xy="(1, 3)" data-exact-xy="[1, 3]"><title>C = [1, 3]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="1.0000" cy="-0.0000" r="0.0741" data-latex-xy="(1, 0)" data-exact-xy="[1, 0]"><title>H = [1, 0]</title></circle></g>
+            </g>
+            <g class="callouts-layer">
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-1.6506" y="-1.7024" width="2.1012" height="0.2048" /><text class="callout-text" x="-0.6000" y="-1.6000" font-size="0.1321">v = C -v A = (1, 3), Q=10</text></g>
+            <g class="element-group"><rect class="callout-box" x="0.9494" y="0.5976" width="2.1012" height="0.2048" /><text class="callout-text" x="2.0000" y="0.7000" font-size="0.1321">u = B -v A = (4, 0), Q=16</text></g>
+            <g class="element-group"><rect class="callout-box spread-box" x="2.0701" y="-2.3024" width="2.2597" height="0.2048" /><text class="callout-text" x="3.2000" y="-2.2000" font-size="0.1321">s(BAC) = 9/10 | S_A = 4 &gt; 0</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="0.4719" y="-1.1024" width="2.6562" height="0.2048" /><text class="callout-text" x="1.8000" y="-1.0000" font-size="0.1321">oangle mod 2pi vs eqangle mod pi</text></g>
+            </g>
+            <g class="labels-layer">
+            <g class="element-group"><text class="label-halo" x="0.1222" y="-0.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" stroke="#111318" stroke-width="0.0459" stroke-linejoin="round" fill="none">A</text><text class="label-fill" x="0.1222" y="-0.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" fill="#f0f4f8">A</text></g>
+            <g class="element-group"><text class="label-halo" x="4.1222" y="-0.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" stroke="#111318" stroke-width="0.0459" stroke-linejoin="round" fill="none">B</text><text class="label-fill" x="4.1222" y="-0.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" fill="#f0f4f8">B</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1222" y="-3.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" stroke="#111318" stroke-width="0.0459" stroke-linejoin="round" fill="none">C</text><text class="label-fill" x="1.1222" y="-3.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" fill="#f0f4f8">C</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1222" y="-0.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" stroke="#111318" stroke-width="0.0459" stroke-linejoin="round" fill="none">H</text><text class="label-fill" x="1.1222" y="-0.1074" font-family="sans-serif" font-size="0.1835" font-weight="600" fill="#f0f4f8">H</text></g>
+            </g>
+          </g>
+          <g class="svg-controls">
+            <g class="svg-control-btn" data-action="zoom-in"><rect x="2.5560" y="-3.8470" width="0.4192" height="0.2705" /><text x="2.7656" y="-3.7117" style="font-size:0.1217px">+</text></g>
+            <g class="svg-control-btn" data-action="zoom-out"><rect x="3.0239" y="-3.8470" width="0.4192" height="0.2705" /><text x="3.2336" y="-3.7117" style="font-size:0.1217px">−</text></g>
+            <g class="svg-control-btn" data-action="reset"><rect x="3.4919" y="-3.8470" width="0.4192" height="0.2705" /><text x="3.7015" y="-3.7117" style="font-size:0.1217px">⟲</text></g>
+            <g class="svg-control-btn" data-action="labels"><rect x="3.9598" y="-3.8470" width="0.4192" height="0.2705" /><text x="4.1694" y="-3.7117" style="font-size:0.1217px">Lbl</text></g>
+            <g class="svg-control-btn" data-action="guides"><rect x="4.4277" y="-3.8470" width="0.4192" height="0.2705" /><text x="4.6373" y="-3.7117" style="font-size:0.1217px">Gde</text></g>
+          </g>
+          <script>
+        (function() {
+          if (window.__codesSvgInit) return;
+          window.__codesSvgInit = true;
+
+          function initDiagram(svg) {
+            if (svg.dataset.initialized) return;
+            svg.dataset.initialized = "true";
+            const vp = svg.querySelector(".svg-viewport");
+            if (!vp) return;
+
+            let scale = 1, tx = 0, ty = 0;
+            let dragging = false, startX = 0, startY = 0;
+
+            function applyTransform() {
+              vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+            }
+
+            svg.addEventListener("wheel", function(e) {
+              e.preventDefault();
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const mx = vb.x + ((e.clientX - rect.left) / rect.width) * vb.width;
+              const my = vb.y + ((e.clientY - rect.top) / rect.height) * vb.height;
+              const factor = e.deltaY > 0 ? 1 / 1.15 : 1.15;
+              const newScale = Math.min(Math.max(scale * factor, 0.25), 12);
+              tx = mx - (mx - tx) * (newScale / scale);
+              ty = my - (my - ty) * (newScale / scale);
+              scale = newScale;
+              applyTransform();
+            }, { passive: false });
+
+            svg.addEventListener("mousedown", function(e) {
+              if (e.target.closest(".svg-controls")) return;
+              dragging = true;
+              startX = e.clientX;
+              startY = e.clientY;
+            });
+
+            window.addEventListener("mousemove", function(e) {
+              if (!dragging) return;
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const dx = ((e.clientX - startX) / rect.width) * vb.width;
+              const dy = ((e.clientY - startY) / rect.height) * vb.height;
+              startX = e.clientX;
+              startY = e.clientY;
+              tx += dx;
+              ty += dy;
+              applyTransform();
+            });
+
+            window.addEventListener("mouseup", function() {
+              dragging = false;
+            });
+
+            svg.querySelectorAll(".svg-control-btn").forEach(function(btn) {
+              btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                const action = btn.dataset.action;
+                if (action === "zoom-in") { scale = Math.min(scale * 1.25, 12); applyTransform(); }
+                else if (action === "zoom-out") { scale = Math.max(scale / 1.25, 0.25); applyTransform(); }
+                else if (action === "reset") { scale = 1; tx = 0; ty = 0; applyTransform(); }
+                else if (action === "labels") { svg.classList.toggle("hide-labels"); }
+                else if (action === "guides") { svg.classList.toggle("hide-guides"); }
+              });
+            });
+          }
+
+          function setupHoverSync() {
+            document.querySelectorAll("svg.codes-diagram").forEach(initDiagram);
+
+            document.addEventListener("mouseover", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("ref-hovered"));
+            });
+
+            document.addEventListener("mouseout", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("ref-hovered"));
+            });
+          }
+
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", setupHoverSync);
+          } else {
+            setupHoverSync();
+          }
+        })();
+        </script>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="04-pythagoras.html">Benchmark 4: Pythagorean Theorem & Right-Triangle Orthogonality</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Right-triangle quadrance identity and Bride’s Chair area proof — exposing expressiveness cliffs across formal engines.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="rosetta/05-triangle-centers"
+                 data-card-type="article"
+                 data-title="Benchmark 5: Classical Triangle Centers X(1)-X(5) &amp; Euler Line"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Benchmark 5: Classical Triangle Centers X(1)-X(5) &amp; Euler Line Construct incenter, centroid, circumcenter, orthocenter, and nine-point center and verify Euler line collinearity.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="05-triangle-centers.html" aria-label="Benchmark 5: Classical Triangle Centers X(1)-X(5) &amp; Euler Line">
+                <svg class="euclid-graphic euclid-thumbnail codes-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="-4.3750 -15.5000 22.7500 22.7500" width="600" height="600" data-graphic-id="08-rosetta-centers-euler" data-svg-scope="s-6628186f">
+          <style>
+            svg[data-svg-scope="s-6628186f"].codes-diagram { user-select: none }
+            body.light-mode svg[data-svg-scope="s-6628186f"] .Point, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .Point { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-6628186f"] .Point.given, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .Point.given { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-6628186f"] .label-halo, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .label-halo { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-6628186f"] .label-fill, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .label-fill { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-6628186f"] .Line, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .Line, body.light-mode svg[data-svg-scope="s-6628186f"] .Segment, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .Segment { stroke: #4c566a }
+            body.light-mode svg[data-svg-scope="s-6628186f"] .callout-box, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .callout-box { fill: rgba(255, 255, 255, 0.92) }
+            body.light-mode svg[data-svg-scope="s-6628186f"] .callout-text, [data-theme="light"] svg[data-svg-scope="s-6628186f"] .callout-text { fill: #1a1d24 }
+            svg[data-svg-scope="s-6628186f"] .Line, svg[data-svg-scope="s-6628186f"] .Segment { stroke: #9aa5b4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.35px; fill: none; opacity: 0.84; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-6628186f"] .Circle { stroke: #c678dd; vector-effect: non-scaling-stroke; stroke-width: 1.45px; fill: none; opacity: 0.86; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-6628186f"] .Polygon { fill: rgba(97, 175, 239, 0.09); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1.85px; stroke-linejoin: round; transition: stroke-width 0.15s ease, fill-opacity 0.15s ease }
+            svg[data-svg-scope="s-6628186f"] .Polygon.golden { fill: rgba(229, 192, 123, 0.14); stroke: #e5c07b }
+            svg[data-svg-scope="s-6628186f"] .Point { fill: #e5c07b; stroke: #111318; vector-effect: non-scaling-stroke; stroke-width: 1.4px; transition: r 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-6628186f"] .Point.given { fill: #ffffff }
+            svg[data-svg-scope="s-6628186f"] .Point.result, svg[data-svg-scope="s-6628186f"] .Point.center, svg[data-svg-scope="s-6628186f"] .Point.target { fill: #00e5ff }
+            svg[data-svg-scope="s-6628186f"] .Point.golden { fill: #f0c674 }
+            svg[data-svg-scope="s-6628186f"] .Point.midpoint, svg[data-svg-scope="s-6628186f"] .Point.foot { fill: #98c379 }
+            svg[data-svg-scope="s-6628186f"] .Line.guide, svg[data-svg-scope="s-6628186f"] .Circle.guide, svg[data-svg-scope="s-6628186f"] .Segment.guide, svg[data-svg-scope="s-6628186f"] .Point.guide { stroke-dasharray: 4 4; opacity: 0.42; stroke-width: 0.95px }
+            svg[data-svg-scope="s-6628186f"] .Line.axis, svg[data-svg-scope="s-6628186f"] .Segment.axis, svg[data-svg-scope="s-6628186f"] .Line.euler, svg[data-svg-scope="s-6628186f"] .Segment.euler { stroke: #e06c75; stroke-width: 1.9px; opacity: 0.94 }
+            svg[data-svg-scope="s-6628186f"] .Line.bisector, svg[data-svg-scope="s-6628186f"] .Segment.bisector, svg[data-svg-scope="s-6628186f"] .Line.altitude, svg[data-svg-scope="s-6628186f"] .Segment.altitude, svg[data-svg-scope="s-6628186f"] .Line.median, svg[data-svg-scope="s-6628186f"] .Segment.median { stroke: #98c379; stroke-width: 1.5px; opacity: 0.88 }
+            svg[data-svg-scope="s-6628186f"] .Line.golden, svg[data-svg-scope="s-6628186f"] .Segment.golden, svg[data-svg-scope="s-6628186f"] .Circle.golden { stroke: #e5c07b; stroke-width: 1.85px }
+            svg[data-svg-scope="s-6628186f"] .Circle.circumcircle { stroke: #e06c75; stroke-width: 1.55px }
+            svg[data-svg-scope="s-6628186f"] .Circle.ninepoint { stroke: #61afef; stroke-width: 1.65px }
+            svg[data-svg-scope="s-6628186f"] .Circle.incircle { stroke: #e5c07b; stroke-width: 1.55px }
+            svg[data-svg-scope="s-6628186f"] .callout-box { fill: rgba(24, 28, 36, 0.88); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1px; rx: 3px }
+            svg[data-svg-scope="s-6628186f"] .callout-box.spread-box { stroke: #e5c07b }
+            svg[data-svg-scope="s-6628186f"] .callout-box.paradigm-box { stroke: #c678dd }
+            svg[data-svg-scope="s-6628186f"] .callout-text { fill: #eceff4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-6628186f"] .element-group { cursor: pointer }
+            svg[data-svg-scope="s-6628186f"] .element-group.svg-hovered .Line, svg[data-svg-scope="s-6628186f"] .element-group.svg-hovered .Segment, svg[data-svg-scope="s-6628186f"] .element-group.svg-hovered .Circle, svg[data-svg-scope="s-6628186f"] .element-group.svg-hovered .Polygon { stroke: #00e5ff !important; stroke-width: 2.8px !important; opacity: 1.0 !important; filter: drop-shadow(0 0 5px rgba(0, 229, 255, 0.75)) }
+            svg[data-svg-scope="s-6628186f"] .element-group.svg-hovered .Point { fill: #00e5ff !important; filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.9)) }
+            svg[data-svg-scope="s-6628186f"] .svg-control-btn { cursor: pointer }
+            svg[data-svg-scope="s-6628186f"] .svg-control-btn rect { fill: rgba(30, 34, 42, 0.85); stroke: #5c6370; stroke-width: 1px; vector-effect: non-scaling-stroke; rx: 3px }
+            svg[data-svg-scope="s-6628186f"] .svg-control-btn:hover rect { fill: rgba(55, 62, 76, 0.95); stroke: #00e5ff }
+            svg[data-svg-scope="s-6628186f"] .svg-control-btn text { fill: #e5e9f0; font-family: sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-6628186f"] svg.hide-labels .labels-layer, svg[data-svg-scope="s-6628186f"] svg.hide-labels .callouts-layer { display: none }
+            svg[data-svg-scope="s-6628186f"] svg.hide-guides .guide { display: none }
+          </style>
+          <g class="svg-viewport">
+            <g class="polygons-layer">
+            <g class="element-group"><polygon class="Polygon " points="0.0000,-0.0000 14.0000,-0.0000 5.0000,-12.0000"><title>&lt; A B C &gt;</title></polygon></g>
+            </g>
+            <g class="circles-layer">
+            <g class="element-group"><circle class="Circle guide" cx="14.0000" cy="-0.0000" r="15.0000" data-quadrance="225"><title>( B C ) (Q = 225)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="5.0000" cy="-12.0000" r="15.0000" data-quadrance="225"><title>( C B ) (Q = 225)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="0.0000" cy="-0.0000" r="13.0000" data-quadrance="169"><title>( A C ) (Q = 169)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="5.0000" cy="-12.0000" r="13.0000" data-quadrance="169"><title>( C A ) (Q = 169)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="0.0000" cy="-0.0000" r="14.0000" data-quadrance="196"><title>( A B ) (Q = 196)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="14.0000" cy="-0.0000" r="14.0000" data-quadrance="196"><title>( B A ) (Q = 196)</title></circle></g>
+            <g class="element-group"><circle class="Circle circumcircle" cx="7.0000" cy="-4.1250" r="8.1250" data-quadrance="4225/64"><title>( X3 A ) (Q = 4225/64)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="0.0000" cy="-0.0000" r="10.0000" data-quadrance="100"><title>( A J ) (Q = 100)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="10.0000" cy="-0.0000" r="10.0000" data-quadrance="100"><title>( J A ) (Q = 100)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="14.0000" cy="-0.0000" r="16.8000" data-quadrance="7056/25"><title>( B M ) (Q = 7056/25)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="3.9200" cy="-13.4400" r="16.8000" data-quadrance="7056/25"><title>( M B ) (Q = 7056/25)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="7.0000" cy="-4.1250" r="2.0349" data-quadrance="265/64"><title>( X3 X4 ) (Q = 265/64)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="5.0000" cy="-3.7500" r="2.0349" data-quadrance="265/64"><title>( X4 X3 ) (Q = 265/64)</title></circle></g>
+            <g class="element-group"><circle class="Circle ninepoint" cx="6.0000" cy="-3.9375" r="4.0625" data-quadrance="4225/256"><title>( X5 Mc ) (Q = 4225/256)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="5.0000" cy="-12.0000" r="14.4222" data-quadrance="208"><title>( C R ) (Q = 208)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="13.0000" cy="-0.0000" r="14.4222" data-quadrance="208"><title>( R C ) (Q = 208)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="0.0000" cy="-0.0000" r="12.5220" data-quadrance="784/5"><title>( A U ) (Q = 784/5)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="5.6000" cy="-11.2000" r="12.5220" data-quadrance="784/5"><title>( U A ) (Q = 784/5)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="6.0000" cy="-4.0000" r="4.1231" data-quadrance="17"><title>( X1 Hc ) (Q = 17)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="5.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( Hc Mc ) (Q = 4)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="7.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( Mc Hc ) (Q = 4)</title></circle></g>
+            <g class="element-group"><circle class="Circle incircle" cx="6.0000" cy="-4.0000" r="4.0000" data-quadrance="16"><title>( X1 Tc ) (Q = 16)</title></circle></g>
+            </g>
+            <g class="lines-layer">
+            <g class="element-group"><line class="Line guide" x1="38.3750" y1="32.5000" x2="-10.3750" y2="-32.5000"><title>[ B C ]</title></line></g>
+            <g class="element-group"><line class="Line bisector guide" x1="-33.3923" y1="26.1692" x2="31.6077" y2="-22.5808"><title>[ D E ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-15.6250" y1="37.5000" x2="15.6250" y2="-37.5000"><title>[ A C ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-45.3923" y1="-25.9551" x2="29.6077" y2="5.2949"><title>[ F G ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-40.6250" y1="-0.0000" x2="40.6250" y2="-0.0000"><title>[ A B ]</title></line></g>
+            <g class="element-group"><line class="Line bisector guide" x1="7.0000" y1="-52.7494" x2="7.0000" y2="28.5006"><title>[ H I ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-34.3480" y1="21.6935" x2="34.3480" y2="-21.6935"><title>[ A Ma ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="50.0175" y1="18.7917" x2="-22.0175" y2="-18.7917"><title>[ B Mb ]</title></line></g>
+            <g class="element-group"><line class="Line bisector guide" x1="5.0000" y1="-49.2853" x2="5.0000" y2="31.9647"><title>[ K L ]</title></line></g>
+            <g class="element-group"><line class="Line bisector guide" x1="-35.1794" y1="26.3845" x2="29.8206" y2="-22.3655"><title>[ N O ]</title></line></g>
+            <g class="element-group"><line class="Line guide euler" x1="46.9292" y1="-11.6117" x2="-32.9292" y2="3.3617"><title>[ X3 X4 ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="13.8115" y1="37.7237" x2="-1.1620" y2="-42.1346"><title>[ P Q ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-17.5347" y1="-45.8020" x2="27.5347" y2="21.8020"><title>[ C R ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="53.1943" y1="-35.4629" x2="-14.4097" y2="9.6065"><title>[ S T ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-18.1681" y1="36.3361" x2="18.1681" y2="-36.3361"><title>[ A U ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-43.2356" y1="-28.6178" x2="29.4366" y2="7.7183"><title>[ V W ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="6.0000" y1="-42.3571" x2="6.0000" y2="38.8929"><title>[ X Y ]</title></line></g>
+            </g>
+            <g class="points-layer">
+            <g class="element-group"><circle class="Point given" cx="0.0000" cy="-0.0000" r="0.3270" data-latex-xy="(0, 0)" data-exact-xy="[0, 0]"><title>A = [0, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="14.0000" cy="-0.0000" r="0.3270" data-latex-xy="(14, 0)" data-exact-xy="[14, 0]"><title>B = [14, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="5.0000" cy="-12.0000" r="0.3270" data-latex-xy="(5, 12)" data-exact-xy="[5, 12]"><title>C = [5, 12]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="9.5000" cy="-6.0000" r="0.2616" data-latex-xy="(\frac{19}{2}, 6)" data-exact-xy="[19/2, 6]"><title>Ma = [19/2, 6]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="2.5000" cy="-6.0000" r="0.2616" data-latex-xy="(\frac{5}{2}, 6)" data-exact-xy="[5/2, 6]"><title>Mb = [5/2, 6]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="7.0000" cy="-0.0000" r="0.2616" data-latex-xy="(7, 0)" data-exact-xy="[7, 0]"><title>Mc = [7, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="6.3333" cy="-4.0000" r="0.3270" data-latex-xy="(\frac{19}{3}, 4)" data-exact-xy="[19/3, 4]"><title>X2 = [19/3, 4]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="7.0000" cy="-4.1250" r="0.3270" data-latex-xy="(7, \frac{33}{8})" data-exact-xy="[7, 33/8]"><title>X3 = [7, 33/8]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="5.0000" cy="-0.0000" r="0.2616" data-latex-xy="(5, 0)" data-exact-xy="[5, 0]"><title>Hc = [5, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="5.0000" cy="-3.7500" r="0.3270" data-latex-xy="(5, \frac{15}{4})" data-exact-xy="[5, 15/4]"><title>X4 = [5, 15/4]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="6.0000" cy="-3.9375" r="0.2616" data-latex-xy="(6, \frac{63}{16})" data-exact-xy="[6, 63/16]"><title>X5 = [6, 63/16]</title></circle></g>
+            <g class="element-group"><circle class="Point golden" cx="6.0000" cy="-4.0000" r="0.2616" data-latex-xy="(6, 4)" data-exact-xy="[6, 4]"><title>X1 = [6, 4]</title></circle></g>
+            </g>
+            <g class="callouts-layer">
+            <g class="element-group"><rect class="callout-box" x="1.8882" y="1.8882" width="10.2236" height="0.7236" /><text class="callout-text" x="7.0000" y="2.2500" font-size="0.4668">Heronian 13-14-15: X1..X5 all in Q!</text></g>
+            <g class="element-group"><rect class="callout-box spread-box" x="6.8084" y="-9.8618" width="9.3833" height="0.7236" /><text class="callout-text" x="11.5000" y="-9.5000" font-size="0.4668">Euler Line: X4 - X3 = 3(X2 - X3)</text></g>
+            </g>
+            <g class="labels-layer">
+            <g class="element-group"><text class="label-halo" x="0.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">A</text><text class="label-fill" x="0.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">A</text></g>
+            <g class="element-group"><text class="label-halo" x="14.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">B</text><text class="label-fill" x="14.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">B</text></g>
+            <g class="element-group"><text class="label-halo" x="5.4317" y="-12.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">C</text><text class="label-fill" x="5.4317" y="-12.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">C</text></g>
+            <g class="element-group"><text class="label-halo" x="9.9317" y="-6.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">Ma</text><text class="label-fill" x="9.9317" y="-6.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">Ma</text></g>
+            <g class="element-group"><text class="label-halo" x="2.9317" y="-6.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">Mb</text><text class="label-fill" x="2.9317" y="-6.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">Mb</text></g>
+            <g class="element-group"><text class="label-halo" x="7.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">Mc</text><text class="label-fill" x="7.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">Mc</text></g>
+            <g class="element-group"><text class="label-halo" x="6.7650" y="-4.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">X2</text><text class="label-fill" x="6.7650" y="-4.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">X2</text></g>
+            <g class="element-group"><text class="label-halo" x="7.4317" y="-4.5044" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">X3</text><text class="label-fill" x="7.4317" y="-4.5044" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">X3</text></g>
+            <g class="element-group"><text class="label-halo" x="5.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">Hc</text><text class="label-fill" x="5.4317" y="-0.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">Hc</text></g>
+            <g class="element-group"><text class="label-halo" x="5.4317" y="-4.1294" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">X4</text><text class="label-fill" x="5.4317" y="-4.1294" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">X4</text></g>
+            <g class="element-group"><text class="label-halo" x="6.4317" y="-4.3169" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">X5</text><text class="label-fill" x="6.4317" y="-4.3169" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">X5</text></g>
+            <g class="element-group"><text class="label-halo" x="6.4317" y="-4.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" stroke="#111318" stroke-width="0.1621" stroke-linejoin="round" fill="none">X1</text><text class="label-fill" x="6.4317" y="-4.3794" font-family="sans-serif" font-size="0.6484" font-weight="600" fill="#f0f4f8">X1</text></g>
+            </g>
+          </g>
+          <g class="svg-controls">
+            <g class="svg-control-btn" data-action="zoom-in"><rect x="10.0239" y="-15.2420" width="1.4810" height="0.9555" /><text x="10.7644" y="-14.7643" style="font-size:0.4300px">+</text></g>
+            <g class="svg-control-btn" data-action="zoom-out"><rect x="11.6769" y="-15.2420" width="1.4810" height="0.9555" /><text x="12.4175" y="-14.7643" style="font-size:0.4300px">−</text></g>
+            <g class="svg-control-btn" data-action="reset"><rect x="13.3300" y="-15.2420" width="1.4810" height="0.9555" /><text x="14.0705" y="-14.7643" style="font-size:0.4300px">⟲</text></g>
+            <g class="svg-control-btn" data-action="labels"><rect x="14.9830" y="-15.2420" width="1.4810" height="0.9555" /><text x="15.7235" y="-14.7643" style="font-size:0.4300px">Lbl</text></g>
+            <g class="svg-control-btn" data-action="guides"><rect x="16.6360" y="-15.2420" width="1.4810" height="0.9555" /><text x="17.3765" y="-14.7643" style="font-size:0.4300px">Gde</text></g>
+          </g>
+          <script>
+        (function() {
+          if (window.__codesSvgInit) return;
+          window.__codesSvgInit = true;
+
+          function initDiagram(svg) {
+            if (svg.dataset.initialized) return;
+            svg.dataset.initialized = "true";
+            const vp = svg.querySelector(".svg-viewport");
+            if (!vp) return;
+
+            let scale = 1, tx = 0, ty = 0;
+            let dragging = false, startX = 0, startY = 0;
+
+            function applyTransform() {
+              vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+            }
+
+            svg.addEventListener("wheel", function(e) {
+              e.preventDefault();
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const mx = vb.x + ((e.clientX - rect.left) / rect.width) * vb.width;
+              const my = vb.y + ((e.clientY - rect.top) / rect.height) * vb.height;
+              const factor = e.deltaY > 0 ? 1 / 1.15 : 1.15;
+              const newScale = Math.min(Math.max(scale * factor, 0.25), 12);
+              tx = mx - (mx - tx) * (newScale / scale);
+              ty = my - (my - ty) * (newScale / scale);
+              scale = newScale;
+              applyTransform();
+            }, { passive: false });
+
+            svg.addEventListener("mousedown", function(e) {
+              if (e.target.closest(".svg-controls")) return;
+              dragging = true;
+              startX = e.clientX;
+              startY = e.clientY;
+            });
+
+            window.addEventListener("mousemove", function(e) {
+              if (!dragging) return;
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const dx = ((e.clientX - startX) / rect.width) * vb.width;
+              const dy = ((e.clientY - startY) / rect.height) * vb.height;
+              startX = e.clientX;
+              startY = e.clientY;
+              tx += dx;
+              ty += dy;
+              applyTransform();
+            });
+
+            window.addEventListener("mouseup", function() {
+              dragging = false;
+            });
+
+            svg.querySelectorAll(".svg-control-btn").forEach(function(btn) {
+              btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                const action = btn.dataset.action;
+                if (action === "zoom-in") { scale = Math.min(scale * 1.25, 12); applyTransform(); }
+                else if (action === "zoom-out") { scale = Math.max(scale / 1.25, 0.25); applyTransform(); }
+                else if (action === "reset") { scale = 1; tx = 0; ty = 0; applyTransform(); }
+                else if (action === "labels") { svg.classList.toggle("hide-labels"); }
+                else if (action === "guides") { svg.classList.toggle("hide-guides"); }
+              });
+            });
+          }
+
+          function setupHoverSync() {
+            document.querySelectorAll("svg.codes-diagram").forEach(initDiagram);
+
+            document.addEventListener("mouseover", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("ref-hovered"));
+            });
+
+            document.addEventListener("mouseout", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("ref-hovered"));
+            });
+          }
+
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", setupHoverSync);
+          } else {
+            setupHoverSync();
+          }
+        })();
+        </script>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="05-triangle-centers.html">Benchmark 5: Classical Triangle Centers X(1)-X(5) & Euler Line</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Construct incenter, centroid, circumcenter, orthocenter, and nine-point center and verify Euler line collinearity.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="rosetta/06-circle-power-inversion-polar"
+                 data-card-type="article"
+                 data-title="Benchmark 6: Circle Power, Radical Axis, Inversion &amp; Pole-Polar"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Benchmark 6: Circle Power, Radical Axis, Inversion &amp; Pole-Polar Steiner power, radical axis, circle inversion, La Hire reciprocity, and harmonic conjugates.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="06-circle-power-inversion-polar.html" aria-label="Benchmark 6: Circle Power, Radical Axis, Inversion &amp; Pole-Polar">
+                <svg class="euclid-graphic euclid-thumbnail codes-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="-3.2000 -3.8000 8.4000 7.4000" width="600" height="528.6" data-graphic-id="06-pga-cga-inversion" data-svg-scope="s-13bd6bb9">
+          <style>
+            svg[data-svg-scope="s-13bd6bb9"].codes-diagram { user-select: none }
+            body.light-mode svg[data-svg-scope="s-13bd6bb9"] .Point, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .Point { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-13bd6bb9"] .Point.given, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .Point.given { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-13bd6bb9"] .label-halo, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .label-halo { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-13bd6bb9"] .label-fill, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .label-fill { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-13bd6bb9"] .Line, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .Line, body.light-mode svg[data-svg-scope="s-13bd6bb9"] .Segment, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .Segment { stroke: #4c566a }
+            body.light-mode svg[data-svg-scope="s-13bd6bb9"] .callout-box, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .callout-box { fill: rgba(255, 255, 255, 0.92) }
+            body.light-mode svg[data-svg-scope="s-13bd6bb9"] .callout-text, [data-theme="light"] svg[data-svg-scope="s-13bd6bb9"] .callout-text { fill: #1a1d24 }
+            svg[data-svg-scope="s-13bd6bb9"] .Line, svg[data-svg-scope="s-13bd6bb9"] .Segment { stroke: #9aa5b4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.35px; fill: none; opacity: 0.84; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-13bd6bb9"] .Circle { stroke: #c678dd; vector-effect: non-scaling-stroke; stroke-width: 1.45px; fill: none; opacity: 0.86; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-13bd6bb9"] .Polygon { fill: rgba(97, 175, 239, 0.09); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1.85px; stroke-linejoin: round; transition: stroke-width 0.15s ease, fill-opacity 0.15s ease }
+            svg[data-svg-scope="s-13bd6bb9"] .Polygon.golden { fill: rgba(229, 192, 123, 0.14); stroke: #e5c07b }
+            svg[data-svg-scope="s-13bd6bb9"] .Point { fill: #e5c07b; stroke: #111318; vector-effect: non-scaling-stroke; stroke-width: 1.4px; transition: r 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-13bd6bb9"] .Point.given { fill: #ffffff }
+            svg[data-svg-scope="s-13bd6bb9"] .Point.result, svg[data-svg-scope="s-13bd6bb9"] .Point.center, svg[data-svg-scope="s-13bd6bb9"] .Point.target { fill: #00e5ff }
+            svg[data-svg-scope="s-13bd6bb9"] .Point.golden { fill: #f0c674 }
+            svg[data-svg-scope="s-13bd6bb9"] .Point.midpoint, svg[data-svg-scope="s-13bd6bb9"] .Point.foot { fill: #98c379 }
+            svg[data-svg-scope="s-13bd6bb9"] .Line.guide, svg[data-svg-scope="s-13bd6bb9"] .Circle.guide, svg[data-svg-scope="s-13bd6bb9"] .Segment.guide, svg[data-svg-scope="s-13bd6bb9"] .Point.guide { stroke-dasharray: 4 4; opacity: 0.42; stroke-width: 0.95px }
+            svg[data-svg-scope="s-13bd6bb9"] .Line.axis, svg[data-svg-scope="s-13bd6bb9"] .Segment.axis, svg[data-svg-scope="s-13bd6bb9"] .Line.euler, svg[data-svg-scope="s-13bd6bb9"] .Segment.euler { stroke: #e06c75; stroke-width: 1.9px; opacity: 0.94 }
+            svg[data-svg-scope="s-13bd6bb9"] .Line.bisector, svg[data-svg-scope="s-13bd6bb9"] .Segment.bisector, svg[data-svg-scope="s-13bd6bb9"] .Line.altitude, svg[data-svg-scope="s-13bd6bb9"] .Segment.altitude, svg[data-svg-scope="s-13bd6bb9"] .Line.median, svg[data-svg-scope="s-13bd6bb9"] .Segment.median { stroke: #98c379; stroke-width: 1.5px; opacity: 0.88 }
+            svg[data-svg-scope="s-13bd6bb9"] .Line.golden, svg[data-svg-scope="s-13bd6bb9"] .Segment.golden, svg[data-svg-scope="s-13bd6bb9"] .Circle.golden { stroke: #e5c07b; stroke-width: 1.85px }
+            svg[data-svg-scope="s-13bd6bb9"] .Circle.circumcircle { stroke: #e06c75; stroke-width: 1.55px }
+            svg[data-svg-scope="s-13bd6bb9"] .Circle.ninepoint { stroke: #61afef; stroke-width: 1.65px }
+            svg[data-svg-scope="s-13bd6bb9"] .Circle.incircle { stroke: #e5c07b; stroke-width: 1.55px }
+            svg[data-svg-scope="s-13bd6bb9"] .callout-box { fill: rgba(24, 28, 36, 0.88); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1px; rx: 3px }
+            svg[data-svg-scope="s-13bd6bb9"] .callout-box.spread-box { stroke: #e5c07b }
+            svg[data-svg-scope="s-13bd6bb9"] .callout-box.paradigm-box { stroke: #c678dd }
+            svg[data-svg-scope="s-13bd6bb9"] .callout-text { fill: #eceff4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-13bd6bb9"] .element-group { cursor: pointer }
+            svg[data-svg-scope="s-13bd6bb9"] .element-group.svg-hovered .Line, svg[data-svg-scope="s-13bd6bb9"] .element-group.svg-hovered .Segment, svg[data-svg-scope="s-13bd6bb9"] .element-group.svg-hovered .Circle, svg[data-svg-scope="s-13bd6bb9"] .element-group.svg-hovered .Polygon { stroke: #00e5ff !important; stroke-width: 2.8px !important; opacity: 1.0 !important; filter: drop-shadow(0 0 5px rgba(0, 229, 255, 0.75)) }
+            svg[data-svg-scope="s-13bd6bb9"] .element-group.svg-hovered .Point { fill: #00e5ff !important; filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.9)) }
+            svg[data-svg-scope="s-13bd6bb9"] .svg-control-btn { cursor: pointer }
+            svg[data-svg-scope="s-13bd6bb9"] .svg-control-btn rect { fill: rgba(30, 34, 42, 0.85); stroke: #5c6370; stroke-width: 1px; vector-effect: non-scaling-stroke; rx: 3px }
+            svg[data-svg-scope="s-13bd6bb9"] .svg-control-btn:hover rect { fill: rgba(55, 62, 76, 0.95); stroke: #00e5ff }
+            svg[data-svg-scope="s-13bd6bb9"] .svg-control-btn text { fill: #e5e9f0; font-family: sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-13bd6bb9"] svg.hide-labels .labels-layer, svg[data-svg-scope="s-13bd6bb9"] svg.hide-labels .callouts-layer { display: none }
+            svg[data-svg-scope="s-13bd6bb9"] svg.hide-guides .guide { display: none }
+          </style>
+          <g class="svg-viewport">
+            <g class="polygons-layer">
+            </g>
+            <g class="circles-layer">
+            <g class="element-group"><circle class="Circle circumcircle" cx="0.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( O R0 ) (Q = 4)</title></circle></g>
+            <g class="element-group"><circle class="Circle guide" cx="2.0000" cy="-0.0000" r="2.0000" data-quadrance="4"><title>( R0 O ) (Q = 4)</title></circle></g>
+            </g>
+            <g class="lines-layer">
+            <g class="element-group"><line class="Line axis" x1="-15.0000" y1="-0.0000" x2="15.0000" y2="-0.0000"><title>[ O P ]</title></line></g>
+            <g class="element-group"><line class="Line bisector" x1="1.0000" y1="-16.7321" x2="1.0000" y2="13.2679"><title>[ T1 T2 ]</title></line></g>
+            <g class="element-group"><path class="Segment golden" d="M 4.0000,-0.0000 L 2.5000,-0.8660 L 1.0000,-1.7321" data-quadrance="12"><title>/ P T1 / (Q = 12)</title></path></g>
+            <g class="element-group"><path class="Segment golden" d="M 4.0000,-0.0000 L 2.5000,0.8660 L 1.0000,1.7321" data-quadrance="12"><title>/ P T2 / (Q = 12)</title></path></g>
+            </g>
+            <g class="points-layer">
+            <g class="element-group"><circle class="Point given" cx="0.0000" cy="-0.0000" r="0.1208" data-latex-xy="(0, 0)" data-exact-xy="[0, 0]"><title>O = [0, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="2.0000" cy="-0.0000" r="0.0966" data-latex-xy="(2, 0)" data-exact-xy="[2, 0]"><title>R0 = [2, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="4.0000" cy="-0.0000" r="0.1208" data-latex-xy="(4, 0)" data-exact-xy="[4, 0]"><title>P = [4, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point target" cx="1.0000" cy="-1.7321" r="0.0966" data-latex-xy="(1, \sqrt{3})" data-exact-xy="[1, sqrt(3)]"><title>T1 = [1, sqrt(3)]</title></circle></g>
+            <g class="element-group"><circle class="Point target" cx="1.0000" cy="1.7321" r="0.0966" data-latex-xy="(1, - \sqrt{3})" data-exact-xy="[1, -sqrt(3)]"><title>T2 = [1, -sqrt(3)]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="1.0000" cy="-0.0000" r="0.1208" data-latex-xy="(1, 0)" data-exact-xy="[1, 0]"><title>P1 = [1, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point midpoint" cx="-2.0000" cy="-0.0000" r="0.0966" data-latex-xy="(-2, 0)" data-exact-xy="[-2, 0]"><title>R1 = [-2, 0]</title></circle></g>
+            </g>
+            <g class="callouts-layer">
+            <g class="element-group"><rect class="callout-box paradigm-box" x="-0.5772" y="-2.7336" width="3.1543" height="0.2672" /><text class="callout-text" x="1.0000" y="-2.6000" font-size="0.1724">CP^2 Polar: l = C * P (x = 1)</text></g>
+            <g class="element-group"><rect class="callout-box paradigm-box" x="0.4677" y="2.2664" width="3.4646" height="0.2672" /><text class="callout-text" x="2.2000" y="2.4000" font-size="0.1724">2DCGA Inversion: P1 = Omega &gt;&gt; P</text></g>
+            <g class="element-group"><rect class="callout-box spread-box" x="0.1194" y="0.5664" width="3.3612" height="0.2672" /><text class="callout-text" x="1.8000" y="0.7000" font-size="0.1724">(R1, R0; P1, P) = -1 (harmonic)</text></g>
+            </g>
+            <g class="labels-layer">
+            <g class="element-group"><text class="label-halo" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">O</text><text class="label-fill" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">O</text></g>
+            <g class="element-group"><text class="label-halo" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">R0</text><text class="label-fill" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">R0</text></g>
+            <g class="element-group"><text class="label-halo" x="4.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">P</text><text class="label-fill" x="4.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">P</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="-1.8721" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">T1</text><text class="label-fill" x="1.1594" y="-1.8721" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">T1</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="1.5920" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">T2</text><text class="label-fill" x="1.1594" y="1.5920" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">T2</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">P1</text><text class="label-fill" x="1.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">P1</text></g>
+            <g class="element-group"><text class="label-halo" x="-1.8406" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">R1</text><text class="label-fill" x="-1.8406" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">R1</text></g>
+            </g>
+          </g>
+          <g class="svg-controls">
+            <g class="svg-control-btn" data-action="zoom-in"><rect x="2.1165" y="-3.7047" width="0.5468" height="0.3528" /><text x="2.3899" y="-3.5283" style="font-size:0.1588px">+</text></g>
+            <g class="svg-control-btn" data-action="zoom-out"><rect x="2.7269" y="-3.7047" width="0.5468" height="0.3528" /><text x="3.0003" y="-3.5283" style="font-size:0.1588px">−</text></g>
+            <g class="svg-control-btn" data-action="reset"><rect x="3.3372" y="-3.7047" width="0.5468" height="0.3528" /><text x="3.6106" y="-3.5283" style="font-size:0.1588px">⟲</text></g>
+            <g class="svg-control-btn" data-action="labels"><rect x="3.9476" y="-3.7047" width="0.5468" height="0.3528" /><text x="4.2210" y="-3.5283" style="font-size:0.1588px">Lbl</text></g>
+            <g class="svg-control-btn" data-action="guides"><rect x="4.5579" y="-3.7047" width="0.5468" height="0.3528" /><text x="4.8313" y="-3.5283" style="font-size:0.1588px">Gde</text></g>
+          </g>
+          <script>
+        (function() {
+          if (window.__codesSvgInit) return;
+          window.__codesSvgInit = true;
+
+          function initDiagram(svg) {
+            if (svg.dataset.initialized) return;
+            svg.dataset.initialized = "true";
+            const vp = svg.querySelector(".svg-viewport");
+            if (!vp) return;
+
+            let scale = 1, tx = 0, ty = 0;
+            let dragging = false, startX = 0, startY = 0;
+
+            function applyTransform() {
+              vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+            }
+
+            svg.addEventListener("wheel", function(e) {
+              e.preventDefault();
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const mx = vb.x + ((e.clientX - rect.left) / rect.width) * vb.width;
+              const my = vb.y + ((e.clientY - rect.top) / rect.height) * vb.height;
+              const factor = e.deltaY > 0 ? 1 / 1.15 : 1.15;
+              const newScale = Math.min(Math.max(scale * factor, 0.25), 12);
+              tx = mx - (mx - tx) * (newScale / scale);
+              ty = my - (my - ty) * (newScale / scale);
+              scale = newScale;
+              applyTransform();
+            }, { passive: false });
+
+            svg.addEventListener("mousedown", function(e) {
+              if (e.target.closest(".svg-controls")) return;
+              dragging = true;
+              startX = e.clientX;
+              startY = e.clientY;
+            });
+
+            window.addEventListener("mousemove", function(e) {
+              if (!dragging) return;
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const dx = ((e.clientX - startX) / rect.width) * vb.width;
+              const dy = ((e.clientY - startY) / rect.height) * vb.height;
+              startX = e.clientX;
+              startY = e.clientY;
+              tx += dx;
+              ty += dy;
+              applyTransform();
+            });
+
+            window.addEventListener("mouseup", function() {
+              dragging = false;
+            });
+
+            svg.querySelectorAll(".svg-control-btn").forEach(function(btn) {
+              btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                const action = btn.dataset.action;
+                if (action === "zoom-in") { scale = Math.min(scale * 1.25, 12); applyTransform(); }
+                else if (action === "zoom-out") { scale = Math.max(scale / 1.25, 0.25); applyTransform(); }
+                else if (action === "reset") { scale = 1; tx = 0; ty = 0; applyTransform(); }
+                else if (action === "labels") { svg.classList.toggle("hide-labels"); }
+                else if (action === "guides") { svg.classList.toggle("hide-guides"); }
+              });
+            });
+          }
+
+          function setupHoverSync() {
+            document.querySelectorAll("svg.codes-diagram").forEach(initDiagram);
+
+            document.addEventListener("mouseover", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("ref-hovered"));
+            });
+
+            document.addEventListener("mouseout", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("ref-hovered"));
+            });
+          }
+
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", setupHoverSync);
+          } else {
+            setupHoverSync();
+          }
+        })();
+        </script>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="06-circle-power-inversion-polar.html">Benchmark 6: Circle Power, Radical Axis, Inversion & Pole-Polar</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Steiner power, radical axis, circle inversion, La Hire reciprocity, and harmonic conjugates.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="rosetta/07-projective-harmonic"
+                 data-card-type="article"
+                 data-title="Benchmark 7: Projective Collinearity, Cross-Ratio &amp; Pappus Hexagon"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Benchmark 7: Projective Collinearity, Cross-Ratio &amp; Pappus Hexagon Pappus hexagon collinearity and projective cross-ratio invariance separating projective-native engines from metric ones.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="07-projective-harmonic.html" aria-label="Benchmark 7: Projective Collinearity, Cross-Ratio &amp; Pappus Hexagon">
+                <svg class="euclid-graphic euclid-thumbnail codes-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="-1.2000 -5.2000 8.4000 7.2000" width="600" height="514.3" data-graphic-id="09-rosetta-pappus-harmonic" data-svg-scope="s-fd0d416b">
+          <style>
+            svg[data-svg-scope="s-fd0d416b"].codes-diagram { user-select: none }
+            body.light-mode svg[data-svg-scope="s-fd0d416b"] .Point, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .Point { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-fd0d416b"] .Point.given, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .Point.given { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-fd0d416b"] .label-halo, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .label-halo { stroke: #fbfbfd !important }
+            body.light-mode svg[data-svg-scope="s-fd0d416b"] .label-fill, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .label-fill { fill: #1a1d24 !important }
+            body.light-mode svg[data-svg-scope="s-fd0d416b"] .Line, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .Line, body.light-mode svg[data-svg-scope="s-fd0d416b"] .Segment, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .Segment { stroke: #4c566a }
+            body.light-mode svg[data-svg-scope="s-fd0d416b"] .callout-box, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .callout-box { fill: rgba(255, 255, 255, 0.92) }
+            body.light-mode svg[data-svg-scope="s-fd0d416b"] .callout-text, [data-theme="light"] svg[data-svg-scope="s-fd0d416b"] .callout-text { fill: #1a1d24 }
+            svg[data-svg-scope="s-fd0d416b"] .Line, svg[data-svg-scope="s-fd0d416b"] .Segment { stroke: #9aa5b4; stroke-linecap: round; vector-effect: non-scaling-stroke; stroke-width: 1.35px; fill: none; opacity: 0.84; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-fd0d416b"] .Circle { stroke: #c678dd; vector-effect: non-scaling-stroke; stroke-width: 1.45px; fill: none; opacity: 0.86; transition: stroke-width 0.15s ease, opacity 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-fd0d416b"] .Polygon { fill: rgba(97, 175, 239, 0.09); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1.85px; stroke-linejoin: round; transition: stroke-width 0.15s ease, fill-opacity 0.15s ease }
+            svg[data-svg-scope="s-fd0d416b"] .Polygon.golden { fill: rgba(229, 192, 123, 0.14); stroke: #e5c07b }
+            svg[data-svg-scope="s-fd0d416b"] .Point { fill: #e5c07b; stroke: #111318; vector-effect: non-scaling-stroke; stroke-width: 1.4px; transition: r 0.15s ease, filter 0.15s ease }
+            svg[data-svg-scope="s-fd0d416b"] .Point.given { fill: #ffffff }
+            svg[data-svg-scope="s-fd0d416b"] .Point.result, svg[data-svg-scope="s-fd0d416b"] .Point.center, svg[data-svg-scope="s-fd0d416b"] .Point.target { fill: #00e5ff }
+            svg[data-svg-scope="s-fd0d416b"] .Point.golden { fill: #f0c674 }
+            svg[data-svg-scope="s-fd0d416b"] .Point.midpoint, svg[data-svg-scope="s-fd0d416b"] .Point.foot { fill: #98c379 }
+            svg[data-svg-scope="s-fd0d416b"] .Line.guide, svg[data-svg-scope="s-fd0d416b"] .Circle.guide, svg[data-svg-scope="s-fd0d416b"] .Segment.guide, svg[data-svg-scope="s-fd0d416b"] .Point.guide { stroke-dasharray: 4 4; opacity: 0.42; stroke-width: 0.95px }
+            svg[data-svg-scope="s-fd0d416b"] .Line.axis, svg[data-svg-scope="s-fd0d416b"] .Segment.axis, svg[data-svg-scope="s-fd0d416b"] .Line.euler, svg[data-svg-scope="s-fd0d416b"] .Segment.euler { stroke: #e06c75; stroke-width: 1.9px; opacity: 0.94 }
+            svg[data-svg-scope="s-fd0d416b"] .Line.bisector, svg[data-svg-scope="s-fd0d416b"] .Segment.bisector, svg[data-svg-scope="s-fd0d416b"] .Line.altitude, svg[data-svg-scope="s-fd0d416b"] .Segment.altitude, svg[data-svg-scope="s-fd0d416b"] .Line.median, svg[data-svg-scope="s-fd0d416b"] .Segment.median { stroke: #98c379; stroke-width: 1.5px; opacity: 0.88 }
+            svg[data-svg-scope="s-fd0d416b"] .Line.golden, svg[data-svg-scope="s-fd0d416b"] .Segment.golden, svg[data-svg-scope="s-fd0d416b"] .Circle.golden { stroke: #e5c07b; stroke-width: 1.85px }
+            svg[data-svg-scope="s-fd0d416b"] .Circle.circumcircle { stroke: #e06c75; stroke-width: 1.55px }
+            svg[data-svg-scope="s-fd0d416b"] .Circle.ninepoint { stroke: #61afef; stroke-width: 1.65px }
+            svg[data-svg-scope="s-fd0d416b"] .Circle.incircle { stroke: #e5c07b; stroke-width: 1.55px }
+            svg[data-svg-scope="s-fd0d416b"] .callout-box { fill: rgba(24, 28, 36, 0.88); stroke: #61afef; vector-effect: non-scaling-stroke; stroke-width: 1px; rx: 3px }
+            svg[data-svg-scope="s-fd0d416b"] .callout-box.spread-box { stroke: #e5c07b }
+            svg[data-svg-scope="s-fd0d416b"] .callout-box.paradigm-box { stroke: #c678dd }
+            svg[data-svg-scope="s-fd0d416b"] .callout-text { fill: #eceff4; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-fd0d416b"] .element-group { cursor: pointer }
+            svg[data-svg-scope="s-fd0d416b"] .element-group.svg-hovered .Line, svg[data-svg-scope="s-fd0d416b"] .element-group.svg-hovered .Segment, svg[data-svg-scope="s-fd0d416b"] .element-group.svg-hovered .Circle, svg[data-svg-scope="s-fd0d416b"] .element-group.svg-hovered .Polygon { stroke: #00e5ff !important; stroke-width: 2.8px !important; opacity: 1.0 !important; filter: drop-shadow(0 0 5px rgba(0, 229, 255, 0.75)) }
+            svg[data-svg-scope="s-fd0d416b"] .element-group.svg-hovered .Point { fill: #00e5ff !important; filter: drop-shadow(0 0 6px rgba(0, 229, 255, 0.9)) }
+            svg[data-svg-scope="s-fd0d416b"] .svg-control-btn { cursor: pointer }
+            svg[data-svg-scope="s-fd0d416b"] .svg-control-btn rect { fill: rgba(30, 34, 42, 0.85); stroke: #5c6370; stroke-width: 1px; vector-effect: non-scaling-stroke; rx: 3px }
+            svg[data-svg-scope="s-fd0d416b"] .svg-control-btn:hover rect { fill: rgba(55, 62, 76, 0.95); stroke: #00e5ff }
+            svg[data-svg-scope="s-fd0d416b"] .svg-control-btn text { fill: #e5e9f0; font-family: sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; pointer-events: none }
+            svg[data-svg-scope="s-fd0d416b"] svg.hide-labels .labels-layer, svg[data-svg-scope="s-fd0d416b"] svg.hide-labels .callouts-layer { display: none }
+            svg[data-svg-scope="s-fd0d416b"] svg.hide-guides .guide { display: none }
+          </style>
+          <g class="svg-viewport">
+            <g class="polygons-layer">
+            </g>
+            <g class="circles-layer">
+            </g>
+            <g class="lines-layer">
+            <g class="element-group"><line class="Line " x1="-15.0000" y1="-0.0000" x2="15.0000" y2="-0.0000"><title>[ O C1 ]</title></line></g>
+            <g class="element-group"><line class="Line " x1="-10.6066" y1="10.6066" x2="10.6066" y2="-10.6066"><title>[ O C2 ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-0.9417" y1="14.7087" x2="4.9417" y2="-14.7087"><title>[ A1 B2 ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-12.4164" y1="-7.7082" x2="14.4164" y2="5.7082"><title>[ A2 B1 ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-4.7082" y1="13.4164" x2="8.7082" y2="-13.4164"><title>[ A1 C2 ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-13.7087" y1="-3.9417" x2="15.7087" y2="1.9417"><title>[ A2 C1 ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-0.6380" y1="14.5521" x2="6.6380" y2="-14.5521"><title>[ B1 C2 ]</title></line></g>
+            <g class="element-group"><line class="Line guide" x1="-9.7060" y1="-11.2186" x2="14.7060" y2="6.2186"><title>[ B2 C1 ]</title></line></g>
+            <g class="element-group"><line class="Line axis" x1="-8.5157" y1="10.1521" x2="12.6975" y2="-11.0611"><title>[ X Z ]</title></line></g>
+            </g>
+            <g class="points-layer">
+            <g class="element-group"><circle class="Point given" cx="0.0000" cy="-0.0000" r="0.1208" data-latex-xy="(0, 0)" data-exact-xy="[0, 0]"><title>O = [0, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="2.0000" cy="-0.0000" r="0.1208" data-latex-xy="(2, 0)" data-exact-xy="[2, 0]"><title>A1 = [2, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="3.0000" cy="-0.0000" r="0.1208" data-latex-xy="(3, 0)" data-exact-xy="[3, 0]"><title>B1 = [3, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="6.0000" cy="-0.0000" r="0.1208" data-latex-xy="(6, 0)" data-exact-xy="[6, 0]"><title>C1 = [6, 0]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="1.0000" cy="-1.0000" r="0.1208" data-latex-xy="(1, 1)" data-exact-xy="[1, 1]"><title>A2 = [1, 1]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="2.5000" cy="-2.5000" r="0.1208" data-latex-xy="(\frac{5}{2}, \frac{5}{2})" data-exact-xy="[5/2, 5/2]"><title>B2 = [5/2, 5/2]</title></circle></g>
+            <g class="element-group"><circle class="Point given" cx="4.0000" cy="-4.0000" r="0.1208" data-latex-xy="(4, 4)" data-exact-xy="[4, 4]"><title>C2 = [4, 4]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="2.0909" cy="-0.4545" r="0.1208" data-latex-xy="(\frac{23}{11}, \frac{5}{11})" data-exact-xy="[23/11, 5/11]"><title>X = [23/11, 5/11]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="2.3636" cy="-0.7273" r="0.1208" data-latex-xy="(\frac{26}{11}, \frac{8}{11})" data-exact-xy="[26/11, 8/11]"><title>Y = [26/11, 8/11]</title></circle></g>
+            <g class="element-group"><circle class="Point result" cx="3.4545" cy="-1.8182" r="0.1208" data-latex-xy="(\frac{38}{11}, \frac{20}{11})" data-exact-xy="[38/11, 20/11]"><title>Z = [38/11, 20/11]</title></circle></g>
+            </g>
+            <g class="callouts-layer">
+            <g class="element-group"><rect class="callout-box paradigm-box" x="2.9228" y="-2.3336" width="3.1543" height="0.2672" /><text class="callout-text" x="4.5000" y="-2.2000" font-size="0.1724">Pappus Axis: det[X, Y, Z] = 0</text></g>
+            <g class="element-group"><rect class="callout-box spread-box" x="0.9574" y="0.6664" width="4.0851" height="0.2672" /><text class="callout-text" x="3.0000" y="0.8000" font-size="0.1724">Harmonic Range: CR(O, B1; A1, C1) = -1</text></g>
+            </g>
+            <g class="labels-layer">
+            <g class="element-group"><text class="label-halo" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">O</text><text class="label-fill" x="0.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">O</text></g>
+            <g class="element-group"><text class="label-halo" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">A1</text><text class="label-fill" x="2.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">A1</text></g>
+            <g class="element-group"><text class="label-halo" x="3.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">B1</text><text class="label-fill" x="3.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">B1</text></g>
+            <g class="element-group"><text class="label-halo" x="6.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">C1</text><text class="label-fill" x="6.1594" y="-0.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">C1</text></g>
+            <g class="element-group"><text class="label-halo" x="1.1594" y="-1.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">A2</text><text class="label-fill" x="1.1594" y="-1.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">A2</text></g>
+            <g class="element-group"><text class="label-halo" x="2.6594" y="-2.6401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">B2</text><text class="label-fill" x="2.6594" y="-2.6401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">B2</text></g>
+            <g class="element-group"><text class="label-halo" x="4.1594" y="-4.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">C2</text><text class="label-fill" x="4.1594" y="-4.1401" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">C2</text></g>
+            <g class="element-group"><text class="label-halo" x="2.2503" y="-0.5946" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">X</text><text class="label-fill" x="2.2503" y="-0.5946" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">X</text></g>
+            <g class="element-group"><text class="label-halo" x="2.5230" y="-0.8673" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">Y</text><text class="label-fill" x="2.5230" y="-0.8673" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">Y</text></g>
+            <g class="element-group"><text class="label-halo" x="3.6139" y="-1.9583" font-family="sans-serif" font-size="0.2394" font-weight="600" stroke="#111318" stroke-width="0.0599" stroke-linejoin="round" fill="none">Z</text><text class="label-fill" x="3.6139" y="-1.9583" font-family="sans-serif" font-size="0.2394" font-weight="600" fill="#f0f4f8">Z</text></g>
+            </g>
+          </g>
+          <g class="svg-controls">
+            <g class="svg-control-btn" data-action="zoom-in"><rect x="4.1165" y="-5.1047" width="0.5468" height="0.3528" /><text x="4.3899" y="-4.9283" style="font-size:0.1588px">+</text></g>
+            <g class="svg-control-btn" data-action="zoom-out"><rect x="4.7269" y="-5.1047" width="0.5468" height="0.3528" /><text x="5.0003" y="-4.9283" style="font-size:0.1588px">−</text></g>
+            <g class="svg-control-btn" data-action="reset"><rect x="5.3372" y="-5.1047" width="0.5468" height="0.3528" /><text x="5.6106" y="-4.9283" style="font-size:0.1588px">⟲</text></g>
+            <g class="svg-control-btn" data-action="labels"><rect x="5.9476" y="-5.1047" width="0.5468" height="0.3528" /><text x="6.2210" y="-4.9283" style="font-size:0.1588px">Lbl</text></g>
+            <g class="svg-control-btn" data-action="guides"><rect x="6.5579" y="-5.1047" width="0.5468" height="0.3528" /><text x="6.8313" y="-4.9283" style="font-size:0.1588px">Gde</text></g>
+          </g>
+          <script>
+        (function() {
+          if (window.__codesSvgInit) return;
+          window.__codesSvgInit = true;
+
+          function initDiagram(svg) {
+            if (svg.dataset.initialized) return;
+            svg.dataset.initialized = "true";
+            const vp = svg.querySelector(".svg-viewport");
+            if (!vp) return;
+
+            let scale = 1, tx = 0, ty = 0;
+            let dragging = false, startX = 0, startY = 0;
+
+            function applyTransform() {
+              vp.setAttribute("transform", `translate(${tx},${ty}) scale(${scale})`);
+            }
+
+            svg.addEventListener("wheel", function(e) {
+              e.preventDefault();
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const mx = vb.x + ((e.clientX - rect.left) / rect.width) * vb.width;
+              const my = vb.y + ((e.clientY - rect.top) / rect.height) * vb.height;
+              const factor = e.deltaY > 0 ? 1 / 1.15 : 1.15;
+              const newScale = Math.min(Math.max(scale * factor, 0.25), 12);
+              tx = mx - (mx - tx) * (newScale / scale);
+              ty = my - (my - ty) * (newScale / scale);
+              scale = newScale;
+              applyTransform();
+            }, { passive: false });
+
+            svg.addEventListener("mousedown", function(e) {
+              if (e.target.closest(".svg-controls")) return;
+              dragging = true;
+              startX = e.clientX;
+              startY = e.clientY;
+            });
+
+            window.addEventListener("mousemove", function(e) {
+              if (!dragging) return;
+              const rect = svg.getBoundingClientRect();
+              const vb = svg.viewBox.baseVal;
+              const dx = ((e.clientX - startX) / rect.width) * vb.width;
+              const dy = ((e.clientY - startY) / rect.height) * vb.height;
+              startX = e.clientX;
+              startY = e.clientY;
+              tx += dx;
+              ty += dy;
+              applyTransform();
+            });
+
+            window.addEventListener("mouseup", function() {
+              dragging = false;
+            });
+
+            svg.querySelectorAll(".svg-control-btn").forEach(function(btn) {
+              btn.addEventListener("click", function(e) {
+                e.stopPropagation();
+                const action = btn.dataset.action;
+                if (action === "zoom-in") { scale = Math.min(scale * 1.25, 12); applyTransform(); }
+                else if (action === "zoom-out") { scale = Math.max(scale / 1.25, 0.25); applyTransform(); }
+                else if (action === "reset") { scale = 1; tx = 0; ty = 0; applyTransform(); }
+                else if (action === "labels") { svg.classList.toggle("hide-labels"); }
+                else if (action === "guides") { svg.classList.toggle("hide-guides"); }
+              });
+            });
+          }
+
+          function setupHoverSync() {
+            document.querySelectorAll("svg.codes-diagram").forEach(initDiagram);
+
+            document.addEventListener("mouseover", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.add("ref-hovered"));
+            });
+
+            document.addEventListener("mouseout", function(e) {
+              const refEl = e.target.closest("[data-ref]");
+              if (!refEl) return;
+              const ref = refEl.dataset.ref;
+              if (!ref) return;
+              document.querySelectorAll(`.element-group[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("svg-hovered"));
+              document.querySelectorAll(`.geom-ref[data-ref="${CSS.escape(ref)}"]`).forEach(el => el.classList.remove("ref-hovered"));
+            });
+          }
+
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", setupHoverSync);
+          } else {
+            setupHoverSync();
+          }
+        })();
+        </script>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="07-projective-harmonic.html">Benchmark 7: Projective Collinearity, Cross-Ratio & Pappus Hexagon</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Pappus hexagon collinearity and projective cross-ratio invariance separating projective-native engines from metric ones.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
 
       </div>
       <footer class="book-footer">
@@ -232,9 +1708,9 @@
       <ul>
         <li><a href="../hierarchy/index.html"  >Hierarchy</a></li>
         <li><a href="../changelog.html"  >Changelog</a></li>
-        <li><a href="../syntax/index.html"  >Syntax Field Guide & Symbol Decoder</a></li>
-        <li><a href="#" class="is-active" aria-selected="true" aria-current="page">Rosetta Stone Benchmarks</a></li>
-        <li><a href="../opus/index.html"  >Opus Coverage Matrix (69 Topics x 11 Systems)</a></li>
+        <li><a href="../syntax/index.html"  >Syntax</a></li>
+        <li><a href="#" class="is-active" aria-selected="true" aria-current="page">Rosetta</a></li>
+        <li><a href="../opus/index.html"  >Opus</a></li>
         <li><a href="https://github.com/geometor/codes" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://github.com/geometor/codes/issues" target="_blank" rel="noopener">Support</a></li>
       </ul>
@@ -256,6 +1732,7 @@
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/codes/codes.js?v=2fc1b9c9"></script>
   <script src="../_static/js/search_highlight.js"></script>

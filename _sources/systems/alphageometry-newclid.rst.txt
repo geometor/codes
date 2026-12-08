@@ -1,3 +1,7 @@
+:order: 4
+:kicker: Neuro-Symbolic Clause DD + AR · Python / C++
+:description: Deductive database plus linear angle-ratio engine paired with language-model auxiliary construction search.
+
 .. _system-alphageometry:
 
 ================================================================

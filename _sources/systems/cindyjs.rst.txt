@@ -1,3 +1,7 @@
+:order: 7
+:kicker: Complex Projective & Riemann Tracing · JS
+:description: Interactive dynamic geometry with Schwartz-Zippel randomized proving and homotopy continuation.
+
 .. _system-cindyjs:
 
 ======================================================================

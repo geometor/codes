@@ -1,3 +1,7 @@
+:order: 9
+:kicker: Pointer-Free Visual Pseudocode · Chromatic SVG
+:description: Oliver Byrne's 1847 color-coded visual proof language eliminating vertex letter pointers across Books I-VI.
+
 .. _system-byrne-1847:
 
 ====================================================================

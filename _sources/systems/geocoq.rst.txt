@@ -1,3 +1,7 @@
+:order: 2
+:kicker: Point-Only Synthetic Axiomatics · Coq Kernel
+:description: Machine-checked Coq formalization of Tarski's, Hilbert's, and Euclid's point-only axioms.
+
 .. _system-geocoq:
 
 =========================================================

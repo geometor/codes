@@ -1,3 +1,7 @@
+:order: 1
+:kicker: Diagrammatic System E + SMT · Lean 4 + Z3/CVC5
+:description: Formal System E embedded in Lean 4 with diagrammatic topology axioms and SMT oracle discharge.
+
 .. _system-leaneuclid:
 
 ==============================

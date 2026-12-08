@@ -1,3 +1,7 @@
+:order: 6
+:kicker: Covariant Clifford Multivector Calculi · SymPy
+:description: Projective and Conformal Geometric Algebra symbolic engines (kingdon and galgebra).
+
 .. _system-pga-cga:
 
 =======================================================================

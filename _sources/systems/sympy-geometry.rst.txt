@@ -1,3 +1,7 @@
+:order: 8
+:kicker: Affine Cartesian Symbolic CAS · SymPy 1.14
+:description: General-purpose exact Cartesian analytic geometry module in Python SymPy.
+
 .. _system-sympy:
 
 ========================================================================
