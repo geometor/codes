@@ -1,4 +1,6 @@
 :order: 6
+:kicker: Benchmark 6 · Power, Inversion & Polarity
+:description: Steiner power, radical axis, circle inversion, La Hire reciprocity, and harmonic conjugates.
 
 .. _rosetta-06-circle-power-inversion-polar:
 

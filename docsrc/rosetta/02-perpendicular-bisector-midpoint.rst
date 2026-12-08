@@ -1,4 +1,6 @@
 :order: 2
+:kicker: Benchmark 2 · Vesica Poles
+:description: Join the two vesica poles to form the perpendicular bisector and midpoint — contrasting synthetic congruence with conformal duals.
 
 .. _rosetta-02-perpendicular-bisector-midpoint:
 

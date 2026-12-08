@@ -1,3 +1,7 @@
+:order: 2
+:kicker: Level L5 · Lean 4 Kernel
+:description: Geometry defined from real inner-product spaces with every theorem kernel-checked in Lean's logic alone.
+
 .. role:: raw-html(raw)
    :format: html
 

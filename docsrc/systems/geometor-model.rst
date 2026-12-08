@@ -1,3 +1,7 @@
+:order: 10
+:kicker: Exact Constructive Symbolic DAG · SymPy ANP
+:description: Float-free radical-tower constructive geometry engine with exact rational trigonometry and ETC verification.
+
 .. _system-geometor:
 
 ========================================================================

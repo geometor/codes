@@ -1,3 +1,7 @@
+:order: 11
+:kicker: Level L1 · Symbolic CAS
+:description: Exact Cartesian coordinate predicates evaluated via SymPy algebraic simplification.
+
 .. role:: raw-html(raw)
    :format: html
 

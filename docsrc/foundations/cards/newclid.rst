@@ -1,3 +1,7 @@
+:order: 6
+:kicker: Level L3 · DDARN + SymPy
+:description: Curated rule deduction descended from AlphaGeometry with symbolic arithmetic and numeric diagram checks.
+
 .. role:: raw-html(raw)
    :format: html
 

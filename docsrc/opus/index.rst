@@ -1,5 +1,6 @@
 :navigation: footer
 :order: 50
+:nav_title: Opus
 
 .. _opus-index:
 

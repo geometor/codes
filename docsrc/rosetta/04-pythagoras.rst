@@ -1,4 +1,6 @@
 :order: 4
+:kicker: Benchmark 4 · Euclid I.47
+:description: Right-triangle quadrance identity and Bride's Chair area proof — exposing expressiveness cliffs across formal engines.
 
 .. _rosetta-04-pythagoras:
 

@@ -1,3 +1,7 @@
+:order: 9
+:kicker: Level L2 · Clifford Algebra
+:description: Clifford multivector expansion reduces identities universally to zero symbolically without division.
+
 .. role:: raw-html(raw)
    :format: html
 

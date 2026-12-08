@@ -1,3 +1,7 @@
+:order: 5
+:kicker: Level L3 · Lean 4 + SMT Oracle
+:description: Lean kernel checks System E rule applications while premise discharge relies on an SMT_VERIF oracle axiom.
+
 .. role:: raw-html(raw)
    :format: html
 

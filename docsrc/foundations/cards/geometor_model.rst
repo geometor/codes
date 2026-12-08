@@ -1,3 +1,7 @@
+:order: 10
+:kicker: Level L1 · Exact Symbolic DAG
+:description: Exact algebraic coordinates from ruler-and-compass intersections with asserted relations proved to zero.
+
 .. role:: raw-html(raw)
    :format: html
 

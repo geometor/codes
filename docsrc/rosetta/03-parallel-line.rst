@@ -1,4 +1,6 @@
 :order: 3
+:kicker: Benchmark 3 · Parallel Postulate
+:description: Construct the unique Euclidean parallel through an external point — exposing points at infinity and angle axioms.
 
 .. _rosetta-03-parallel-line:
 

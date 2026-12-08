@@ -1,3 +1,7 @@
+:order: 3
+:kicker: Level L4 · Coq Kernel
+:description: Coq kernel verification over Tarski, Hilbert, and Euclid axiom systems with mutual interpretation proofs.
+
 .. role:: raw-html(raw)
    :format: html
 

@@ -1,3 +1,7 @@
+:order: 7
+:kicker: Level L2 · Wu / Gröbner Prover
+:description: Hypothesis polynomials reduce the conclusion to zero generically under printed non-degeneracy conditions.
+
 .. role:: raw-html(raw)
    :format: html
 

@@ -1,3 +1,7 @@
+:order: 8
+:kicker: Level L2 · GA Multivectors
+:description: Multivector identities simplify symbolically to zero over arbitrary metrics via SymPy.
+
 .. role:: raw-html(raw)
    :format: html
 
