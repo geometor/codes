@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" type="text/css" href="../_static/codes/codes.css?v=f4f20763" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
@@ -115,7 +115,7 @@
         <h2>1. Architecture of <code class="docutils literal notranslate"><span class="pre">DD</span> <span class="pre">+</span> <span class="pre">AR</span></code><a class="headerlink" href="#architecture-of-dd-ar" title="Link to this heading">¶</a></h2>
         <p><a class="person-ref" id="occ-person-trinh-1" href="../people/trinh.html" data-person="trinh" title="Trinh: Lead author of DeepMind’s AlphaGeometry (Nature, 2024), coupling symbolic DD+AR saturation with neural auxiliary-point synthesis on…">Trieu H. Trinh</a> et al.’s <code class="docutils literal notranslate"><span class="pre">AlphaGeometry</span></code> splits Olympiad theorem proving into two halves:</p>
         <ol class="arabic simple">
-        <li><p><strong>Deterministic Symbolic Closure (`DD + AR`)</strong>: Forward-chaining <a class="term-ref glossary-term" id="occ-term-deductive-database-1" href="../glossary.html#term-deductive-database" data-term="deductive-database" title="Glossary: Foundational terms, logical paradigms, and algebraic invariants referenced across GEOMETOR Codes.">Deductive Database</a> saturation over <cite>43</cite> Horn rules (<cite>dd.py</cite>) interleaved with sparse <cite>Fraction</cite> Gaussian elimination (<cite>ar.py</cite>) across three linear tables:</p>
+        <li><p><strong>Deterministic Symbolic Closure (`DD + AR`)</strong>: Forward-chaining <a class="term-ref glossary-term" id="occ-term-deductive-database-1" href="../glossary.html#term-Deductive-Database" data-term="deductive-database" title="Glossary: Foundational terms, logical paradigms, and algebraic invariants referenced across GEOMETOR Codes.">Deductive Database</a> saturation over <cite>43</cite> Horn rules (<cite>dd.py</cite>) interleaved with sparse <cite>Fraction</cite> Gaussian elimination (<cite>ar.py</cite>) across three linear tables:</p>
         <ul class="simple">
         <li><p><code class="docutils literal notranslate"><span class="pre">AngleTable</span></code> — directed line angles modulo <span class="math notranslate nohighlight">\(\pi\)</span> (<cite>d(AB) - d(CD)</cite>), making cyclic quadrilateral and parallel-angle chasing linear algebra;</p></li>
         <li><p><code class="docutils literal notranslate"><span class="pre">RatioTable</span></code> — logarithmic segment lengths (<cite>log|AB| - log|CD|</cite>), turning multiplicative <code class="docutils literal notranslate"><span class="pre">eqratio</span></code> proportions into linear equations;</p></li>
@@ -253,7 +253,7 @@
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../_static/codes/codes.js?v=2fc1b9c9"></script>

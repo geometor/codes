@@ -2480,7 +2480,8 @@
       "description": "Deductive database plus linear angle-ratio engine paired with language-model auxiliary construction search.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "AlphaGeometry, Newclid & Yuclid: Neuro-Symbolic Clause DD + AR",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-alphageometry"
       ]
@@ -2496,7 +2497,8 @@
       "description": "Oliver Byrne’s 1847 color-coded visual proof language eliminating vertex letter pointers across Books I-VI.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "Oliver Byrne (1847) & Rougeux (2018): Pointer-Free Visual Pseudocode",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-byrne-1847"
       ]
@@ -2512,7 +2514,8 @@
       "description": "Interactive dynamic geometry with Schwartz-Zippel randomized proving and homotopy continuation.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "CindyJS: Complex Projective \\mathbb{CP}^2, Cayley–Klein & PSLQ",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-cindyjs"
       ]
@@ -2528,7 +2531,8 @@
       "description": "Machine-checked Coq formalization of Tarski’s, Hilbert’s, and Euclid’s point-only axioms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "GeoCoq: Tarski, Hilbert, Euclid & 34 Parallel Postulates",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-geocoq"
       ]
@@ -2577,7 +2581,8 @@
       "description": "GDD, Full-Angle, Area Method, Wu’s Method, and Gröbner basis automated theorem provers.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "Java Geometry Expert (JGEX) & Chou–Gao–Zhang’s Area Method",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-jgex"
       ]
@@ -2593,7 +2598,8 @@
       "description": "Formal System E embedded in Lean 4 with diagrammatic topology axioms and SMT oracle discharge.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "LeanEuclid & Formal System E",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-leaneuclid"
       ]
@@ -2609,7 +2615,8 @@
       "description": "General n-dimensional real inner-product and affine-space geometry verified in Lean 4.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "Lean 4 Mathlib: Dimension-Polymorphic Affine Torsors",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-mathlib4"
       ]
@@ -2625,7 +2632,8 @@
       "description": "Projective and Conformal Geometric Algebra symbolic engines (kingdon and galgebra).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "Projective & Conformal Geometric Algebra (kingdon vs galgebra)",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-pga-cga"
       ]
@@ -2641,7 +2649,8 @@
       "description": "General-purpose exact Cartesian analytic geometry module in Python SymPy.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/codes/_static/medallion.svg",
-      "image_alt": "SymPy Geometry (1.14.0): Symbolic CAS Architecture & Live Bug Audit",
+      "image": "https://geometor.github.io/codes/_static/figures/08-rosetta-centers-euler.svg",
+      "image_alt": "Systems",
       "labels": [
         "system-sympy"
       ]
